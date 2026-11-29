@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1c4ed8">
+  <title>SignBridge — ISL Library Verification</title>
+  <link rel="icon" href="assets/icons/app-icon-192.png" type="image/png">
+  <link rel="stylesheet" href="assets/styles/library-verification.css">
+</head>
+<body>
+  <main class="dashboard">
+    <header class="dashboard-header">
+      <a class="back-link" href="index.html">← SignBridge</a>
+      <p class="eyebrow">Development-only tool</p>
+      <h1>ISL library verification</h1>
+      <p class="warning" role="note">
+        Verify playback and sign relevance separately. An iframe loading only means its preview page responded;
+        it does not prove that the video played or shows the correct sign. Mark a result only after manually checking it.
+      </p>
+      <p class="list-note">
+        HELLO, THANK-YOU, PLEASE, and HELP start with playback marked verified based on the previously reported manual checks.
+        Their sign relevance remains unchecked here.
+      </p>
+      <p id="storageNotice" class="notice" role="status" aria-live="polite"></p>
+    </header>
+
+    <section class="audit-panel" aria-labelledby="auditTitle">
+      <div>
+        <h2 id="auditTitle">Automatic access audit</h2>
+        <p>
+          Checks Drive preview-frame responses only. It cannot inspect cross-origin player details,
+          prove that media plays, capture video frames, or validate ISL meaning.
+        </p>
+      </div>
+      <div class="audit-actions">
+        <button id="startAudit" class="export-button" type="button">Start Full Audit</button>
+        <button id="exportJson" type="button">Export JSON report</button>
+      </div>
+      <progress id="auditProgress" max="135" value="0" aria-label="Automatic audit progress"></progress>
+      <p id="auditStatus" role="status" aria-live="polite">Audit has not run yet.</p>
+      <dl id="auditStats" class="progress-stats"></dl>
+    </section>
+
+    <section class="progress-panel" aria-labelledby="progressTitle">
+      <h2 id="progressTitle">Verification progress</h2>
+      <dl id="progressStats" class="progress-stats"></dl>
+    </section>
+
+    <section class="navigation-panel" aria-label="Sign navigation">
+      <button id="previousSign" type="button">← Previous</button>
+      <label for="signSelector">Go to sign</label>
+      <select id="signSelector"></select>
+      <span id="position" aria-live="polite"></span>
+      <button id="nextSign" type="button">Next →</button>
+      <button id="exportCsv" class="export-button" type="button">Export CSV</button>
+      <button id="exportAuditCsv" type="button">Export audit CSV</button>
+    </section>
+
+    <section aria-labelledby="libraryTitle">
+      <h2 id="libraryTitle">All library entries</h2>
+      <p class="list-note">All 135 entries are listed below. Load an individual preview only when needed; the automatic audit uses at most three temporary frames at once.</p>
+      <div id="signList" class="sign-list"></div>
+    </section>
+  </main>
+
+  <script src="assets/scripts/sign-library.js"></script>
+  <script type="module" src="assets/scripts/library-verification.js"></script>
+</body>
+</html>

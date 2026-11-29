@@ -24,7 +24,7 @@ Because the source dataset is crowdsourced with no listed individual photographe
 
 ## ISLRTC Dictionary videos (Drive)
 
-The user-provided [ISL Dictionary Google Drive folder](https://drive.google.com/drive/folders/1U-Pr4r1-cupgNOOq9NH_uTsQnPSVEKco) contains an `ISLRTC 300` subfolder under `New 2500 ISL Dictionary Videos`. Each curated ISLRTC entry in `sign-library.js` uses the individual Drive file ID matched against its exact video filename. These videos are embedded and linked from Drive; they are not downloaded or mirrored into the app.
+The project records the user-provided [ISL Dictionary Google Drive folder](https://drive.google.com/drive/folders/1U-Pr4r1-cupgNOOq9NH_uTsQnPSVEKco) as containing an `ISLRTC 300` subfolder under `New 2500 ISL Dictionary Videos`. The `driveSource: 'islrtc'` metadata identifies entries attributed to that collection. These IDs and attribution are project-supplied metadata, not independent proof of current file access, ownership, or authenticity. Sharing settings can change, so do not promise public availability; videos are linked from Drive and are not downloaded or mirrored into the app.
 
 The app has more curated video terms than it displays as examples. The home screen shows four featured word suggestions and four sentence suggestions; users can type any supported word or sentence to look up other curated entries.
 
@@ -32,6 +32,14 @@ The folder is identified as an ISLRTC dictionary collection by its supplied sour
 
 ## Community ISL Dictionary videos (Drive)
 
-Some curated entries in `sign-library.js` (currently: HELLO, THANK-YOU, PLEASE, HELP, WAIT, YES, NO, SORRY, NAME, WATER, FOOD, DOCTOR) carry a `driveVideoId` field pointing to a specific whole-word sign video in a community-shared "ISL Dictionary" Google Drive folder, organized alphabetically with one video per word/phrase. Only the exact video file matching each curated word was linked — the folder itself is not downloaded, mirrored, or hosted; the app embeds/links to it live via Drive's file preview and view URLs.
+Some curated entries in `sign-library.js` (currently: HELLO, THANK-YOU, PLEASE, HELP, WAIT, YES, NO, SORRY, NAME, WATER, FOOD, DOCTOR) carry `driveSource: 'community'` metadata for a community-shared "ISL Dictionary" Google Drive folder, organized alphabetically with one video per word/phrase. The app links to Drive's file viewer; IDs and matching filenames do not guarantee that every user has access. Do not describe these items as public unless sharing access is independently confirmed.
 
-This is a **shared/found resource of unclear ownership and authorship**, not ISLRTC's official dictionary. Treat it the same as the fingerspelling images: useful, unverified, and clearly labeled in the UI as community-sourced rather than official. Do not add further entries from this source without exact name-match verification, and do not present it as ISLRTC-equivalent.
+This is a **shared/found resource of unclear ownership and authorship**, not ISLRTC's official dictionary. Treat it the same as the fingerspelling images: useful, unverified, and clearly labeled in the UI as community-sourced rather than official. Do not add further entries from this source without exact name-match verification, and do not present it as ISLRTC-equivalent. Availability is not guaranteed. If a Drive item cannot be opened, the UI offers an official dictionary search as a separate fallback; that search is not a verified substitute for the source video.
+
+### Anonymous link check — 2026-10-21
+
+In a browser showing a Google Drive **Sign in** link, the four target `/view` pages loaded Drive viewer pages with the expected filenames and video previews. This shows they were viewable without signing in from that browser at the time of the check, not that access is guaranteed for every user or will remain available. The browser also opened the WAIT community item; it showed its expected filename and preview. An ISLRTC-attributed ACCOMMODATION item loaded its Drive viewer/player but remained black during the capture. No account settings or sharing permissions were inspected, and no Drive API or Network panel was available. Video contents were not independently validated for ISL accuracy.
+
+## Limits of automated checks
+
+Automated checks can validate record structure and how a source URL is formed. They do not confirm that a file is accessible, a video plays, or a sign is linguistically accurate. Human semantic review by Deaf ISL users or qualified interpreters remains necessary for all 135 entries. Detailed generated audit reports are maintained in the project repository and are not part of the public website.

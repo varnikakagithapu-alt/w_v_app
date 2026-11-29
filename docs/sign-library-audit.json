@@ -1,0 +1,2568 @@
+{
+  "reportDate": "2026-11-29",
+  "scope": "Schema and URL construction only. No external URLs were opened by this generator.",
+  "counts": {
+    "totalEntries": 135,
+    "uniqueDriveIds": 135,
+    "islrtcAttributed": 123,
+    "communityAttributed": 12,
+    "ownerReportedPlayback": 4,
+    "independentlyPlaybackVerified": 0,
+    "structurallyInvalid": 0,
+    "duplicateDriveIds": 0,
+    "duplicateGlosses": 0
+  },
+  "entries": [
+    {
+      "gloss": "HELLO",
+      "aliases": {
+        "en": [
+          "hello",
+          "hi",
+          "namaste"
+        ],
+        "hi": [
+          "नमस्ते"
+        ],
+        "te": [
+          "హలో"
+        ],
+        "kn": [
+          "ನಮಸ್ಕಾರ"
+        ],
+        "ta": [
+          "வணக்கம்"
+        ]
+      },
+      "category": "Greeting",
+      "videoId": "1q25_z8OFiFiWlSAKuESn4mw9Cytpxmr3",
+      "sourceAttribution": "community",
+      "previewUrl": "https://drive.google.com/file/d/1q25_z8OFiFiWlSAKuESn4mw9Cytpxmr3/preview",
+      "sourceUrl": "https://drive.google.com/file/d/1q25_z8OFiFiWlSAKuESn4mw9Cytpxmr3/view",
+      "structureStatus": "PASS_SCHEMA_ONLY",
+      "sourceAccessStatus": "OWNER_REPORTED_DIRECT_PLAYBACK; NOT_INDEPENDENTLY_RETESTED",
+      "embeddedPlaybackStatus": "NOT_TESTED",
+      "semanticStatus": "NEEDS_DEAF_ISL_USER_OR_QUALIFIED_INTERPRETER_REVIEW"
+    },
+    {
+      "gloss": "THANK-YOU",
+      "aliases": {
+        "en": [
+          "thank you",
+          "thankyou",
+          "thanks",
+          "thank"
+        ],
+        "hi": [
+          "धन्यवाद"
+        ],
+        "te": [
+          "ధన్యవాదాలు"
+        ],
+        "kn": [
+          "ಧನ್ಯವಾದ"
+        ],
+        "ta": [
+          "நன்றி"
+        ]
+      },
+      "category": "Courtesy",
+      "videoId": "1cZR2VpPZqc_DUKYBQAk2VBi_nkv9RcKG",
+      "sourceAttribution": "community",
+      "previewUrl": "https://drive.google.com/file/d/1cZR2VpPZqc_DUKYBQAk2VBi_nkv9RcKG/preview",
+      "sourceUrl": "https://drive.google.com/file/d/1cZR2VpPZqc_DUKYBQAk2VBi_nkv9RcKG/view",
+      "structureStatus": "PASS_SCHEMA_ONLY",
+      "sourceAccessStatus": "OWNER_REPORTED_DIRECT_PLAYBACK; NOT_INDEPENDENTLY_RETESTED",
+      "embeddedPlaybackStatus": "NOT_TESTED",
+      "semanticStatus": "NEEDS_DEAF_ISL_USER_OR_QUALIFIED_INTERPRETER_REVIEW"
+    },
+    {
+      "gloss": "PLEASE",
+      "aliases": {
+        "en": [
+          "please"
+        ],
+        "hi": [
+          "कृपया"
+        ],
+        "te": [
+          "దయచేసి"
+        ],
+        "kn": [
+          "ದಯವಿಟ್ಟು"
+        ],
+        "ta": [
+          "தயவுசெய்து"
+        ]
+      },
+      "category": "Courtesy",
+      "videoId": "12PBqhCNHBw2uG8UArKmyoMeNFGjor3mH",
+      "sourceAttribution": "community",
+      "previewUrl": "https://drive.google.com/file/d/12PBqhCNHBw2uG8UArKmyoMeNFGjor3mH/preview",
+      "sourceUrl": "https://drive.google.com/file/d/12PBqhCNHBw2uG8UArKmyoMeNFGjor3mH/view",
+      "structureStatus": "PASS_SCHEMA_ONLY",
+      "sourceAccessStatus": "OWNER_REPORTED_DIRECT_PLAYBACK; NOT_INDEPENDENTLY_RETESTED",
+      "embeddedPlaybackStatus": "NOT_TESTED",
+      "semanticStatus": "NEEDS_DEAF_ISL_USER_OR_QUALIFIED_INTERPRETER_REVIEW"
+    },
+    {
+      "gloss": "HELP",
+      "aliases": {
+        "en": [
+          "help"
+        ],
+        "hi": [
+          "मदद"
+        ],
+        "te": [
+          "సహాయం"
+        ],
+        "kn": [
+          "ಸಹಾಯ"
+        ],
+        "ta": [
+          "உதவி"
+        ]
+      },
+      "category": "Everyday communication",
+      "videoId": "1gOcGWvH7K9KADpVCQL27auAbzFl3OrG8",
+      "sourceAttribution": "community",
+      "previewUrl": "https://drive.google.com/file/d/1gOcGWvH7K9KADpVCQL27auAbzFl3OrG8/preview",
+      "sourceUrl": "https://drive.google.com/file/d/1gOcGWvH7K9KADpVCQL27auAbzFl3OrG8/view",
+      "structureStatus": "PASS_SCHEMA_ONLY",
+      "sourceAccessStatus": "OWNER_REPORTED_DIRECT_PLAYBACK; NOT_INDEPENDENTLY_RETESTED",
+      "embeddedPlaybackStatus": "NOT_TESTED",
+      "semanticStatus": "NEEDS_DEAF_ISL_USER_OR_QUALIFIED_INTERPRETER_REVIEW"
+    },
+    {
+      "gloss": "WAIT",
+      "aliases": {
+        "en": [
+          "wait"
+        ],
+        "hi": [
+          "रुको",
+          "रुकिए"
+        ],
+        "te": [
+          "వేచి ఉండండి"
+        ],
+        "kn": [
+          "ನಿರೀಕ್ಷಿಸಿ"
+        ],
+        "ta": [
+          "காத்திருங்கள்"
+        ]
+      },
+      "category": "Everyday communication",
+      "videoId": "1qqlZY5T1veySKq7r2P6biwplUyg_iPJx",
+      "sourceAttribution": "community",
+      "previewUrl": "https://drive.google.com/file/d/1qqlZY5T1veySKq7r2P6biwplUyg_iPJx/preview",
+      "sourceUrl": "https://drive.google.com/file/d/1qqlZY5T1veySKq7r2P6biwplUyg_iPJx/view",
+      "structureStatus": "PASS_SCHEMA_ONLY",
+      "sourceAccessStatus": "NOT_TESTED",
+      "embeddedPlaybackStatus": "NOT_TESTED",
+      "semanticStatus": "NEEDS_DEAF_ISL_USER_OR_QUALIFIED_INTERPRETER_REVIEW"
+    },
+    {
+      "gloss": "YES",
+      "aliases": {
+        "en": [
+          "yes"
+        ],
+        "hi": [
+          "हाँ",
+          "हां"
+        ],
+        "te": [
+          "అవును"
+        ],
+        "kn": [
+          "ಹೌದು"
+        ],
+        "ta": [
+          "ஆம்"
+        ]
+      },
+      "category": "Response",
+      "videoId": "1ToFfcA-AgdD_oqMiehMzCqBVJaByymfh",
+      "sourceAttribution": "community",
+      "previewUrl": "https://drive.google.com/file/d/1ToFfcA-AgdD_oqMiehMzCqBVJaByymfh/preview",
+      "sourceUrl": "https://drive.google.com/file/d/1ToFfcA-AgdD_oqMiehMzCqBVJaByymfh/view",
+      "structureStatus": "PASS_SCHEMA_ONLY",
+      "sourceAccessStatus": "NOT_TESTED",
+      "embeddedPlaybackStatus": "NOT_TESTED",
+      "semanticStatus": "NEEDS_DEAF_ISL_USER_OR_QUALIFIED_INTERPRETER_REVIEW"
+    },
+    {
+      "gloss": "NO",
+      "aliases": {
+        "en": [
+          "no"
+        ],
+        "hi": [
+          "नहीं"
+        ],
+        "te": [
+          "లేదు"
+        ],
+        "kn": [
+          "ಇಲ್ಲ"
+        ],
+        "ta": [
+          "இல்லை"
+        ]
+      },
+      "category": "Response",
+      "videoId": "1agT05yoJYmPO1i1X4pH_5Xc8rJUBK4mR",
+      "sourceAttribution": "community",
+      "previewUrl": "https://drive.google.com/file/d/1agT05yoJYmPO1i1X4pH_5Xc8rJUBK4mR/preview",
+      "sourceUrl": "https://drive.google.com/file/d/1agT05yoJYmPO1i1X4pH_5Xc8rJUBK4mR/view",
+      "structureStatus": "PASS_SCHEMA_ONLY",
+      "sourceAccessStatus": "NOT_TESTED",
+      "embeddedPlaybackStatus": "NOT_TESTED",
+      "semanticStatus": "NEEDS_DEAF_ISL_USER_OR_QUALIFIED_INTERPRETER_REVIEW"
+    },
+    {
+      "gloss": "SORRY",
+      "aliases": {
+        "en": [
+          "sorry"
+        ],
+        "hi": [
+          "माफ़",
+          "माफ"
+        ],
+        "te": [
+          "క్షమించండి"
+        ],
+        "kn": [
+          "ಕ್ಷಮಿಸಿ"
+        ],
+        "ta": [
+          "மன்னிக்கவும்"
+        ]
+      },
+      "category": "Courtesy",
+      "videoId": "11Rg-S5AWw_6tiFSW-vysz8D-uVJBiSkM",
+      "sourceAttribution": "community",
+      "previewUrl": "https://drive.google.com/file/d/11Rg-S5AWw_6tiFSW-vysz8D-uVJBiSkM/preview",
+      "sourceUrl": "https://drive.google.com/file/d/11Rg-S5AWw_6tiFSW-vysz8D-uVJBiSkM/view",
+      "structureStatus": "PASS_SCHEMA_ONLY",
+      "sourceAccessStatus": "NOT_TESTED",
+      "embeddedPlaybackStatus": "NOT_TESTED",
+      "semanticStatus": "NEEDS_DEAF_ISL_USER_OR_QUALIFIED_INTERPRETER_REVIEW"
+    },
+    {
+      "gloss": "NAME",
+      "aliases": {
+        "en": [
+          "name"
+        ],
+        "hi": [
+          "नाम"
+        ],
+        "te": [
+          "పేరు"
+        ],
+        "kn": [
+          "ಹೆಸರು"
+        ],
+        "ta": [
+          "பெயர்"
+        ]
+      },
+      "category": "People and relations",
+      "videoId": "1A3IyV8n35GhQVGO04vOesYpKUEwHV24C",
+      "sourceAttribution": "community",
+      "previewUrl": "https://drive.google.com/file/d/1A3IyV8n35GhQVGO04vOesYpKUEwHV24C/preview",
+      "sourceUrl": "https://drive.google.com/file/d/1A3IyV8n35GhQVGO04vOesYpKUEwHV24C/view",
+      "structureStatus": "PASS_SCHEMA_ONLY",
+      "sourceAccessStatus": "NOT_TESTED",
+      "embeddedPlaybackStatus": "NOT_TESTED",
+      "semanticStatus": "NEEDS_DEAF_ISL_USER_OR_QUALIFIED_INTERPRETER_REVIEW"
+    },
+    {
+      "gloss": "WATER",
+      "aliases": {
+        "en": [
+          "water"
+        ],
+        "hi": [
+          "पानी"
+        ],
+        "te": [
+          "నీరు"
+        ],
+        "kn": [
+          "ನೀರು"
+        ],
+        "ta": [
+          "தண்ணீர்"
+        ]
+      },
+      "category": "Food and drink",
+      "videoId": "1TXFmAS2vWOZNcWepZ6CcaEXtslDWc_El",
+      "sourceAttribution": "community",
+      "previewUrl": "https://drive.google.com/file/d/1TXFmAS2vWOZNcWepZ6CcaEXtslDWc_El/preview",
+      "sourceUrl": "https://drive.google.com/file/d/1TXFmAS2vWOZNcWepZ6CcaEXtslDWc_El/view",
+      "structureStatus": "PASS_SCHEMA_ONLY",
+      "sourceAccessStatus": "NOT_TESTED",
+      "embeddedPlaybackStatus": "NOT_TESTED",
+      "semanticStatus": "NEEDS_DEAF_ISL_USER_OR_QUALIFIED_INTERPRETER_REVIEW"
+    },
+    {
+      "gloss": "FOOD",
+      "aliases": {
+        "en": [
+          "food"
+        ],
+        "hi": [
+          "खाना",
+          "भोजन"
+        ],
+        "te": [
+          "ఆహారం"
+        ],
+        "kn": [
+          "ಆಹಾರ"
+        ],
+        "ta": [
+          "உணவு"
+        ]
+      },
+      "category": "Food and drink",
+      "videoId": "1w9fTPt3KklYVD9U0Xjk1yJ5-zPxB-w4j",
+      "sourceAttribution": "community",
+      "previewUrl": "https://drive.google.com/file/d/1w9fTPt3KklYVD9U0Xjk1yJ5-zPxB-w4j/preview",
+      "sourceUrl": "https://drive.google.com/file/d/1w9fTPt3KklYVD9U0Xjk1yJ5-zPxB-w4j/view",
+      "structureStatus": "PASS_SCHEMA_ONLY",
+      "sourceAccessStatus": "NOT_TESTED",
+      "embeddedPlaybackStatus": "NOT_TESTED",
+      "semanticStatus": "NEEDS_DEAF_ISL_USER_OR_QUALIFIED_INTERPRETER_REVIEW"
+    },
+    {
+      "gloss": "DOCTOR",
+      "aliases": {
+        "en": [
+          "doctor"
+        ],
+        "hi": [
+          "डॉक्टर"
+        ],
+        "te": [
+          "వైద్యుడు"
+        ],
+        "kn": [
+          "ಡಾಕ್ಟರ್"
+        ],
+        "ta": [
+          "மருத்துவர்"
+        ]
+      },
+      "category": "Medical",
+      "videoId": "1vv8ufp1Egd_YymtXKaRsJp8lV_31K6c1",
+      "sourceAttribution": "community",
+      "previewUrl": "https://drive.google.com/file/d/1vv8ufp1Egd_YymtXKaRsJp8lV_31K6c1/preview",
+      "sourceUrl": "https://drive.google.com/file/d/1vv8ufp1Egd_YymtXKaRsJp8lV_31K6c1/view",
+      "structureStatus": "PASS_SCHEMA_ONLY",
+      "sourceAccessStatus": "NOT_TESTED",
+      "embeddedPlaybackStatus": "NOT_TESTED",
+      "semanticStatus": "NEEDS_DEAF_ISL_USER_OR_QUALIFIED_INTERPRETER_REVIEW"
+    },
+    {
+      "gloss": "ACCOMMODATION",
+      "aliases": {
+        "en": [
+          "accommodation"
+        ],
+        "hi": [
+          "आवास"
+        ],
+        "te": [
+          "వసతి"
+        ],
+        "kn": [
+          "ವಸತಿ"
+        ],
+        "ta": [
+          "தங்குமிடம்"
+        ]
+      },
+      "category": "Everyday communication",
+      "videoId": "1GqkD5PGX7scEax6DjMlIJ9gS9uvjKt-9",
+      "sourceAttribution": "islrtc",
+      "previewUrl": "https://drive.google.com/file/d/1GqkD5PGX7scEax6DjMlIJ9gS9uvjKt-9/preview",
+      "sourceUrl": "https://drive.google.com/file/d/1GqkD5PGX7scEax6DjMlIJ9gS9uvjKt-9/view",
+      "structureStatus": "PASS_SCHEMA_ONLY",
+      "sourceAccessStatus": "NOT_TESTED",
+      "embeddedPlaybackStatus": "NOT_TESTED",
+      "semanticStatus": "NEEDS_DEAF_ISL_USER_OR_QUALIFIED_INTERPRETER_REVIEW"
+    },
+    {
+      "gloss": "AGENT",
+      "aliases": {
+        "en": [
+          "agent"
+        ],
+        "hi": [
+          "एजेंट"
+        ],
+        "te": [
+          "ఏజెంట్"
+        ],
+        "kn": [
+          "ಏಜೆಂಟ್"
+        ],
+        "ta": [
+          "முகவர்"
+        ]
+      },
+      "category": "People and relations",
+      "videoId": "10S-AELxDuBE8Yi0dw9V7HD6sRujgwTeC",
+      "sourceAttribution": "islrtc",
+      "previewUrl": "https://drive.google.com/file/d/10S-AELxDuBE8Yi0dw9V7HD6sRujgwTeC/preview",
+      "sourceUrl": "https://drive.google.com/file/d/10S-AELxDuBE8Yi0dw9V7HD6sRujgwTeC/view",
+      "structureStatus": "PASS_SCHEMA_ONLY",
+      "sourceAccessStatus": "NOT_TESTED",
+      "embeddedPlaybackStatus": "NOT_TESTED",
+      "semanticStatus": "NEEDS_DEAF_ISL_USER_OR_QUALIFIED_INTERPRETER_REVIEW"
+    },
+    {
+      "gloss": "BANYAN",
+      "aliases": {
+        "en": [
+          "banyan"
+        ],
+        "hi": [
+          "बरगद"
+        ],
+        "te": [
+          "మర్రి చెట్టు"
+        ],
+        "kn": [
+          "ಆಲದ ಮರ"
+        ],
+        "ta": [
+          "ஆலமரம்"
+        ]
+      },
+      "category": "Nature",
+      "videoId": "12L_XhudKNAe1WaJoGx4V5yKYj2WvV-hf",
+      "sourceAttribution": "islrtc",
+      "previewUrl": "https://drive.google.com/file/d/12L_XhudKNAe1WaJoGx4V5yKYj2WvV-hf/preview",
+      "sourceUrl": "https://drive.google.com/file/d/12L_XhudKNAe1WaJoGx4V5yKYj2WvV-hf/view",
+      "structureStatus": "PASS_SCHEMA_ONLY",
+      "sourceAccessStatus": "NOT_TESTED",
+      "embeddedPlaybackStatus": "NOT_TESTED",
+      "semanticStatus": "NEEDS_DEAF_ISL_USER_OR_QUALIFIED_INTERPRETER_REVIEW"
+    },
+    {
+      "gloss": "CHILD",
+      "aliases": {
+        "en": [
+          "child"
+        ],
+        "hi": [
+          "बच्चा",
+          "बच्ची"
+        ],
+        "te": [
+          "పిల్లవాడు",
+          "పిల్ల"
+        ],
+        "kn": [
+          "ಮಗು"
+        ],
+        "ta": [
+          "குழந்தை"
+        ]
+      },
+      "category": "People and relations",
+      "videoId": "1jQAVkIz4qGy1mTJSq_wiXKyL4J_QZUI6",
+      "sourceAttribution": "islrtc",
+      "previewUrl": "https://drive.google.com/file/d/1jQAVkIz4qGy1mTJSq_wiXKyL4J_QZUI6/preview",
+      "sourceUrl": "https://drive.google.com/file/d/1jQAVkIz4qGy1mTJSq_wiXKyL4J_QZUI6/view",
+      "structureStatus": "PASS_SCHEMA_ONLY",
+      "sourceAccessStatus": "NOT_TESTED",
+      "embeddedPlaybackStatus": "NOT_TESTED",
+      "semanticStatus": "NEEDS_DEAF_ISL_USER_OR_QUALIFIED_INTERPRETER_REVIEW"
+    },
+    {
+      "gloss": "CLERK",
+      "aliases": {
+        "en": [
+          "clerk"
+        ],
+        "hi": [
+          "लिपिक"
+        ],
+        "te": [
+          "గుమాస్తా"
+        ],
+        "kn": [
+          "ಗುಮಾಸ್ತ"
+        ],
+        "ta": [
+          "எழுத்தர்"
+        ]
+      },
+      "category": "Work and education",
+      "videoId": "1qw61wIhxV9boTFSsTSoznwC6qIDDc25O",
+      "sourceAttribution": "islrtc",
+      "previewUrl": "https://drive.google.com/file/d/1qw61wIhxV9boTFSsTSoznwC6qIDDc25O/preview",
+      "sourceUrl": "https://drive.google.com/file/d/1qw61wIhxV9boTFSsTSoznwC6qIDDc25O/view",
+      "structureStatus": "PASS_SCHEMA_ONLY",
+      "sourceAccessStatus": "NOT_TESTED",
+      "embeddedPlaybackStatus": "NOT_TESTED",
+      "semanticStatus": "NEEDS_DEAF_ISL_USER_OR_QUALIFIED_INTERPRETER_REVIEW"
+    },
+    {
+      "gloss": "CONSUMER",
+      "aliases": {
+        "en": [
+          "consumer"
+        ],
+        "hi": [
+          "उपभोक्ता"
+        ],
+        "te": [
+          "వినియోగదారుడు"
+        ],
+        "kn": [
+          "ಗ್ರಾಹಕ"
+        ],
+        "ta": [
+          "நுகர்வோர்"
+        ]
+      },
+      "category": "Everyday communication",
+      "videoId": "1VflFyqHVhXJfnsvEFuoq3nf9ngzmNR19",
+      "sourceAttribution": "islrtc",
+      "previewUrl": "https://drive.google.com/file/d/1VflFyqHVhXJfnsvEFuoq3nf9ngzmNR19/preview",
+      "sourceUrl": "https://drive.google.com/file/d/1VflFyqHVhXJfnsvEFuoq3nf9ngzmNR19/view",
+      "structureStatus": "PASS_SCHEMA_ONLY",
+      "sourceAccessStatus": "NOT_TESTED",
+      "embeddedPlaybackStatus": "NOT_TESTED",
+      "semanticStatus": "NEEDS_DEAF_ISL_USER_OR_QUALIFIED_INTERPRETER_REVIEW"
+    },
+    {
+      "gloss": "COURT",
+      "aliases": {
+        "en": [
+          "court"
+        ],
+        "hi": [
+          "अदालत",
+          "न्यायालय"
+        ],
+        "te": [
+          "న్యాయస్థానం"
+        ],
+        "kn": [
+          "ನ್ಯಾಯಾಲಯ"
+        ],
+        "ta": [
+          "நீதிமன்றம்"
+        ]
+      },
+      "category": "Law and government",
+      "videoId": "1FxZj6emSHjk3jhQyUjhG2VaxhF6oc32F",
+      "sourceAttribution": "islrtc",
+      "previewUrl": "https://drive.google.com/file/d/1FxZj6emSHjk3jhQyUjhG2VaxhF6oc32F/preview",
+      "sourceUrl": "https://drive.google.com/file/d/1FxZj6emSHjk3jhQyUjhG2VaxhF6oc32F/view",
+      "structureStatus": "PASS_SCHEMA_ONLY",
+      "sourceAccessStatus": "NOT_TESTED",
+      "embeddedPlaybackStatus": "NOT_TESTED",
+      "semanticStatus": "NEEDS_DEAF_ISL_USER_OR_QUALIFIED_INTERPRETER_REVIEW"
+    },
+    {
+      "gloss": "FAMILY",
+      "aliases": {
+        "en": [
+          "family"
+        ]
+      },
+      "category": "People and relations",
+      "videoId": "1Sqzzm0srC_RpT1PgdhE4nUKzSX1ZtAky",
+      "sourceAttribution": "islrtc",
+      "previewUrl": "https://drive.google.com/file/d/1Sqzzm0srC_RpT1PgdhE4nUKzSX1ZtAky/preview",
+      "sourceUrl": "https://drive.google.com/file/d/1Sqzzm0srC_RpT1PgdhE4nUKzSX1ZtAky/view",
+      "structureStatus": "PASS_SCHEMA_ONLY",
+      "sourceAccessStatus": "NOT_TESTED",
+      "embeddedPlaybackStatus": "NOT_TESTED",
+      "semanticStatus": "NEEDS_DEAF_ISL_USER_OR_QUALIFIED_INTERPRETER_REVIEW"
+    },
+    {
+      "gloss": "HOLIDAY",
+      "aliases": {
+        "en": [
+          "holiday"
+        ]
+      },
+      "category": "Everyday communication",
+      "videoId": "1eSBpDnQ5VZitn134jS5TF-JUsJZM4it_",
+      "sourceAttribution": "islrtc",
+      "previewUrl": "https://drive.google.com/file/d/1eSBpDnQ5VZitn134jS5TF-JUsJZM4it_/preview",
+      "sourceUrl": "https://drive.google.com/file/d/1eSBpDnQ5VZitn134jS5TF-JUsJZM4it_/view",
+      "structureStatus": "PASS_SCHEMA_ONLY",
+      "sourceAccessStatus": "NOT_TESTED",
+      "embeddedPlaybackStatus": "NOT_TESTED",
+      "semanticStatus": "NEEDS_DEAF_ISL_USER_OR_QUALIFIED_INTERPRETER_REVIEW"
+    },
+    {
+      "gloss": "HONEST",
+      "aliases": {
+        "en": [
+          "honest"
+        ]
+      },
+      "category": "People and relations",
+      "videoId": "1Kuw0kDmONBIFA_c7GKRAoPvWxD2qtA7L",
+      "sourceAttribution": "islrtc",
+      "previewUrl": "https://drive.google.com/file/d/1Kuw0kDmONBIFA_c7GKRAoPvWxD2qtA7L/preview",
+      "sourceUrl": "https://drive.google.com/file/d/1Kuw0kDmONBIFA_c7GKRAoPvWxD2qtA7L/view",
+      "structureStatus": "PASS_SCHEMA_ONLY",
+      "sourceAccessStatus": "NOT_TESTED",
+      "embeddedPlaybackStatus": "NOT_TESTED",
+      "semanticStatus": "NEEDS_DEAF_ISL_USER_OR_QUALIFIED_INTERPRETER_REVIEW"
+    },
+    {
+      "gloss": "HORSE",
+      "aliases": {
+        "en": [
+          "horse"
+        ]
+      },
+      "category": "Animals",
+      "videoId": "1wcgKUayEBcaWUYysmuHs82oN-BTmNfxE",
+      "sourceAttribution": "islrtc",
+      "previewUrl": "https://drive.google.com/file/d/1wcgKUayEBcaWUYysmuHs82oN-BTmNfxE/preview",
+      "sourceUrl": "https://drive.google.com/file/d/1wcgKUayEBcaWUYysmuHs82oN-BTmNfxE/view",
+      "structureStatus": "PASS_SCHEMA_ONLY",
+      "sourceAccessStatus": "NOT_TESTED",
+      "embeddedPlaybackStatus": "NOT_TESTED",
+      "semanticStatus": "NEEDS_DEAF_ISL_USER_OR_QUALIFIED_INTERPRETER_REVIEW"
+    },
+    {
+      "gloss": "HOSPITAL",
+      "aliases": {
+        "en": [
+          "hospital"
+        ]
+      },
+      "category": "Medical",
+      "videoId": "1lzZ6ZxgpZs2ASRXR0otkK5AKG14dVqkL",
+      "sourceAttribution": "islrtc",
+      "previewUrl": "https://drive.google.com/file/d/1lzZ6ZxgpZs2ASRXR0otkK5AKG14dVqkL/preview",
+      "sourceUrl": "https://drive.google.com/file/d/1lzZ6ZxgpZs2ASRXR0otkK5AKG14dVqkL/view",
+      "structureStatus": "PASS_SCHEMA_ONLY",
+      "sourceAccessStatus": "NOT_TESTED",
+      "embeddedPlaybackStatus": "NOT_TESTED",
+      "semanticStatus": "NEEDS_DEAF_ISL_USER_OR_QUALIFIED_INTERPRETER_REVIEW"
+    },
+    {
+      "gloss": "I DON'T UNDERSTAND",
+      "aliases": {
+        "en": [
+          "i don't understand"
+        ]
+      },
+      "category": "Everyday communication",
+      "videoId": "1EncwoA4Amj1qL1BokkEh4ReTc4UYbGQn",
+      "sourceAttribution": "islrtc",
+      "previewUrl": "https://drive.google.com/file/d/1EncwoA4Amj1qL1BokkEh4ReTc4UYbGQn/preview",
+      "sourceUrl": "https://drive.google.com/file/d/1EncwoA4Amj1qL1BokkEh4ReTc4UYbGQn/view",
+      "structureStatus": "PASS_SCHEMA_ONLY",
+      "sourceAccessStatus": "NOT_TESTED",
+      "embeddedPlaybackStatus": "NOT_TESTED",
+      "semanticStatus": "NEEDS_DEAF_ISL_USER_OR_QUALIFIED_INTERPRETER_REVIEW"
+    },
+    {
+      "gloss": "I KNOW",
+      "aliases": {
+        "en": [
+          "i know"
+        ]
+      },
+      "category": "Everyday communication",
+      "videoId": "1BnCmUS5lI-2eZqLR9Tr0J5k-bAmyeeyj",
+      "sourceAttribution": "islrtc",
+      "previewUrl": "https://drive.google.com/file/d/1BnCmUS5lI-2eZqLR9Tr0J5k-bAmyeeyj/preview",
+      "sourceUrl": "https://drive.google.com/file/d/1BnCmUS5lI-2eZqLR9Tr0J5k-bAmyeeyj/view",
+      "structureStatus": "PASS_SCHEMA_ONLY",
+      "sourceAccessStatus": "NOT_TESTED",
+      "embeddedPlaybackStatus": "NOT_TESTED",
+      "semanticStatus": "NEEDS_DEAF_ISL_USER_OR_QUALIFIED_INTERPRETER_REVIEW"
+    },
+    {
+      "gloss": "CRICKET",
+      "aliases": {
+        "en": [
+          "cricket"
+        ]
+      },
+      "category": "Sports and recreation",
+      "videoId": "1CO1TVdV65fO2VfJsK2K2aPQqFQ-pj4Sj",
+      "sourceAttribution": "islrtc",
+      "previewUrl": "https://drive.google.com/file/d/1CO1TVdV65fO2VfJsK2K2aPQqFQ-pj4Sj/preview",
+      "sourceUrl": "https://drive.google.com/file/d/1CO1TVdV65fO2VfJsK2K2aPQqFQ-pj4Sj/view",
+      "structureStatus": "PASS_SCHEMA_ONLY",
+      "sourceAccessStatus": "NOT_TESTED",
+      "embeddedPlaybackStatus": "NOT_TESTED",
+      "semanticStatus": "NEEDS_DEAF_ISL_USER_OR_QUALIFIED_INTERPRETER_REVIEW"
+    },
+    {
+      "gloss": "DENTIST",
+      "aliases": {
+        "en": [
+          "dentist"
+        ]
+      },
+      "category": "Medical",
+      "videoId": "1MNCccDSBqhYJkt32JCrpdnbyF-jZomgf",
+      "sourceAttribution": "islrtc",
+      "previewUrl": "https://drive.google.com/file/d/1MNCccDSBqhYJkt32JCrpdnbyF-jZomgf/preview",
+      "sourceUrl": "https://drive.google.com/file/d/1MNCccDSBqhYJkt32JCrpdnbyF-jZomgf/view",
+      "structureStatus": "PASS_SCHEMA_ONLY",
+      "sourceAccessStatus": "NOT_TESTED",
+      "embeddedPlaybackStatus": "NOT_TESTED",
+      "semanticStatus": "NEEDS_DEAF_ISL_USER_OR_QUALIFIED_INTERPRETER_REVIEW"
+    },
+    {
+      "gloss": "DIWALI",
+      "aliases": {
+        "en": [
+          "diwali"
+        ]
+      },
+      "category": "Festivals",
+      "videoId": "1tEUWzjiaJMfg6l8YAjQeBBY7ZAijCSUZ",
+      "sourceAttribution": "islrtc",
+      "previewUrl": "https://drive.google.com/file/d/1tEUWzjiaJMfg6l8YAjQeBBY7ZAijCSUZ/preview",
+      "sourceUrl": "https://drive.google.com/file/d/1tEUWzjiaJMfg6l8YAjQeBBY7ZAijCSUZ/view",
+      "structureStatus": "PASS_SCHEMA_ONLY",
+      "sourceAccessStatus": "NOT_TESTED",
+      "embeddedPlaybackStatus": "NOT_TESTED",
+      "semanticStatus": "NEEDS_DEAF_ISL_USER_OR_QUALIFIED_INTERPRETER_REVIEW"
+    },
+    {
+      "gloss": "EGG",
+      "aliases": {
+        "en": [
+          "egg"
+        ]
+      },
+      "category": "Food and drink",
+      "videoId": "1rlU8Y5TKKjso2xt5k1oZWcxOizYt1iPD",
+      "sourceAttribution": "islrtc",
+      "previewUrl": "https://drive.google.com/file/d/1rlU8Y5TKKjso2xt5k1oZWcxOizYt1iPD/preview",
+      "sourceUrl": "https://drive.google.com/file/d/1rlU8Y5TKKjso2xt5k1oZWcxOizYt1iPD/view",
+      "structureStatus": "PASS_SCHEMA_ONLY",
+      "sourceAccessStatus": "NOT_TESTED",
+      "embeddedPlaybackStatus": "NOT_TESTED",
+      "semanticStatus": "NEEDS_DEAF_ISL_USER_OR_QUALIFIED_INTERPRETER_REVIEW"
+    },
+    {
+      "gloss": "FESTIVAL",
+      "aliases": {
+        "en": [
+          "festival"
+        ]
+      },
+      "category": "Events and celebrations",
+      "videoId": "1Kd4Aqa6lNgd5Mo_k0B83PH98rBhWt1r3",
+      "sourceAttribution": "islrtc",
+      "previewUrl": "https://drive.google.com/file/d/1Kd4Aqa6lNgd5Mo_k0B83PH98rBhWt1r3/preview",
+      "sourceUrl": "https://drive.google.com/file/d/1Kd4Aqa6lNgd5Mo_k0B83PH98rBhWt1r3/view",
+      "structureStatus": "PASS_SCHEMA_ONLY",
+      "sourceAccessStatus": "NOT_TESTED",
+      "embeddedPlaybackStatus": "NOT_TESTED",
+      "semanticStatus": "NEEDS_DEAF_ISL_USER_OR_QUALIFIED_INTERPRETER_REVIEW"
+    },
+    {
+      "gloss": "GAME",
+      "aliases": {
+        "en": [
+          "game"
+        ]
+      },
+      "category": "Sports and recreation",
+      "videoId": "1U8sIM75btYOqlujpbSYaF18V_oN98zjG",
+      "sourceAttribution": "islrtc",
+      "previewUrl": "https://drive.google.com/file/d/1U8sIM75btYOqlujpbSYaF18V_oN98zjG/preview",
+      "sourceUrl": "https://drive.google.com/file/d/1U8sIM75btYOqlujpbSYaF18V_oN98zjG/view",
+      "structureStatus": "PASS_SCHEMA_ONLY",
+      "sourceAccessStatus": "NOT_TESTED",
+      "embeddedPlaybackStatus": "NOT_TESTED",
+      "semanticStatus": "NEEDS_DEAF_ISL_USER_OR_QUALIFIED_INTERPRETER_REVIEW"
+    },
+    {
+      "gloss": "HEART",
+      "aliases": {
+        "en": [
+          "heart"
+        ]
+      },
+      "category": "Health",
+      "videoId": "1adxJMTWcyz2ATscbXNQiHVTYR3OZgJH6",
+      "sourceAttribution": "islrtc",
+      "previewUrl": "https://drive.google.com/file/d/1adxJMTWcyz2ATscbXNQiHVTYR3OZgJH6/preview",
+      "sourceUrl": "https://drive.google.com/file/d/1adxJMTWcyz2ATscbXNQiHVTYR3OZgJH6/view",
+      "structureStatus": "PASS_SCHEMA_ONLY",
+      "sourceAccessStatus": "NOT_TESTED",
+      "embeddedPlaybackStatus": "NOT_TESTED",
+      "semanticStatus": "NEEDS_DEAF_ISL_USER_OR_QUALIFIED_INTERPRETER_REVIEW"
+    },
+    {
+      "gloss": "HEN",
+      "aliases": {
+        "en": [
+          "hen"
+        ]
+      },
+      "category": "Animals",
+      "videoId": "1EUUTeM88XST391rQQsHFtHBS7mCssJL1",
+      "sourceAttribution": "islrtc",
+      "previewUrl": "https://drive.google.com/file/d/1EUUTeM88XST391rQQsHFtHBS7mCssJL1/preview",
+      "sourceUrl": "https://drive.google.com/file/d/1EUUTeM88XST391rQQsHFtHBS7mCssJL1/view",
+      "structureStatus": "PASS_SCHEMA_ONLY",
+      "sourceAccessStatus": "NOT_TESTED",
+      "embeddedPlaybackStatus": "NOT_TESTED",
+      "semanticStatus": "NEEDS_DEAF_ISL_USER_OR_QUALIFIED_INTERPRETER_REVIEW"
+    },
+    {
+      "gloss": "TOMATO",
+      "aliases": {
+        "en": [
+          "tomato"
+        ]
+      },
+      "category": "Food and drink",
+      "videoId": "1zlJ9-F9GJt0pJN0H3kRWcUAl-M0NwZ9f",
+      "sourceAttribution": "islrtc",
+      "previewUrl": "https://drive.google.com/file/d/1zlJ9-F9GJt0pJN0H3kRWcUAl-M0NwZ9f/preview",
+      "sourceUrl": "https://drive.google.com/file/d/1zlJ9-F9GJt0pJN0H3kRWcUAl-M0NwZ9f/view",
+      "structureStatus": "PASS_SCHEMA_ONLY",
+      "sourceAccessStatus": "NOT_TESTED",
+      "embeddedPlaybackStatus": "NOT_TESTED",
+      "semanticStatus": "NEEDS_DEAF_ISL_USER_OR_QUALIFIED_INTERPRETER_REVIEW"
+    },
+    {
+      "gloss": "ABANDONMENT",
+      "aliases": {
+        "en": [
+          "abandonment"
+        ]
+      },
+      "category": "Everyday communication",
+      "videoId": "19IIt1uGpdmxzGk-T6LD-KSekNbnNzAW3",
+      "sourceAttribution": "islrtc",
+      "previewUrl": "https://drive.google.com/file/d/19IIt1uGpdmxzGk-T6LD-KSekNbnNzAW3/preview",
+      "sourceUrl": "https://drive.google.com/file/d/19IIt1uGpdmxzGk-T6LD-KSekNbnNzAW3/view",
+      "structureStatus": "PASS_SCHEMA_ONLY",
+      "sourceAccessStatus": "NOT_TESTED",
+      "embeddedPlaybackStatus": "NOT_TESTED",
+      "semanticStatus": "NEEDS_DEAF_ISL_USER_OR_QUALIFIED_INTERPRETER_REVIEW"
+    },
+    {
+      "gloss": "ACUPRESSURE",
+      "aliases": {
+        "en": [
+          "acupressure"
+        ]
+      },
+      "category": "Health",
+      "videoId": "1VnUIiH_AgHiVIe1Oh7QVwta6SuntdQn4",
+      "sourceAttribution": "islrtc",
+      "previewUrl": "https://drive.google.com/file/d/1VnUIiH_AgHiVIe1Oh7QVwta6SuntdQn4/preview",
+      "sourceUrl": "https://drive.google.com/file/d/1VnUIiH_AgHiVIe1Oh7QVwta6SuntdQn4/view",
+      "structureStatus": "PASS_SCHEMA_ONLY",
+      "sourceAccessStatus": "NOT_TESTED",
+      "embeddedPlaybackStatus": "NOT_TESTED",
+      "semanticStatus": "NEEDS_DEAF_ISL_USER_OR_QUALIFIED_INTERPRETER_REVIEW"
+    },
+    {
+      "gloss": "AFGHANISTAN",
+      "aliases": {
+        "en": [
+          "afghanistan"
+        ]
+      },
+      "category": "Countries and places",
+      "videoId": "1mvlFWK_kWfamkCkVQLpkZB4TTAGFAV6j",
+      "sourceAttribution": "islrtc",
+      "previewUrl": "https://drive.google.com/file/d/1mvlFWK_kWfamkCkVQLpkZB4TTAGFAV6j/preview",
+      "sourceUrl": "https://drive.google.com/file/d/1mvlFWK_kWfamkCkVQLpkZB4TTAGFAV6j/view",
+      "structureStatus": "PASS_SCHEMA_ONLY",
+      "sourceAccessStatus": "NOT_TESTED",
+      "embeddedPlaybackStatus": "NOT_TESTED",
+      "semanticStatus": "NEEDS_DEAF_ISL_USER_OR_QUALIFIED_INTERPRETER_REVIEW"
+    },
+    {
+      "gloss": "AGREEMENT & CONTRACT",
+      "aliases": {
+        "en": [
+          "agreement & contract",
+          "agreement and contract"
+        ]
+      },
+      "category": "Law and government",
+      "videoId": "1E5H2Lfpl9ziX6ttAIsmTyoVyEujHGVn3",
+      "sourceAttribution": "islrtc",
+      "previewUrl": "https://drive.google.com/file/d/1E5H2Lfpl9ziX6ttAIsmTyoVyEujHGVn3/preview",
+      "sourceUrl": "https://drive.google.com/file/d/1E5H2Lfpl9ziX6ttAIsmTyoVyEujHGVn3/view",
+      "structureStatus": "PASS_SCHEMA_ONLY",
+      "sourceAccessStatus": "NOT_TESTED",
+      "embeddedPlaybackStatus": "NOT_TESTED",
+      "semanticStatus": "NEEDS_DEAF_ISL_USER_OR_QUALIFIED_INTERPRETER_REVIEW"
+    },
+    {
+      "gloss": "AIDS",
+      "aliases": {
+        "en": [
+          "aids"
+        ]
+      },
+      "category": "Health",
+      "videoId": "1ZYBcS-4vv_P7DYwcugeW2FcymTbmHaHy",
+      "sourceAttribution": "islrtc",
+      "previewUrl": "https://drive.google.com/file/d/1ZYBcS-4vv_P7DYwcugeW2FcymTbmHaHy/preview",
+      "sourceUrl": "https://drive.google.com/file/d/1ZYBcS-4vv_P7DYwcugeW2FcymTbmHaHy/view",
+      "structureStatus": "PASS_SCHEMA_ONLY",
+      "sourceAccessStatus": "NOT_TESTED",
+      "embeddedPlaybackStatus": "NOT_TESTED",
+      "semanticStatus": "NEEDS_DEAF_ISL_USER_OR_QUALIFIED_INTERPRETER_REVIEW"
+    },
+    {
+      "gloss": "AIRSPACE",
+      "aliases": {
+        "en": [
+          "airspace"
+        ]
+      },
+      "category": "Travel and transportation",
+      "videoId": "12kqhwplSlnlUIiNwfvvbphREMf9qIx-x",
+      "sourceAttribution": "islrtc",
+      "previewUrl": "https://drive.google.com/file/d/12kqhwplSlnlUIiNwfvvbphREMf9qIx-x/preview",
+      "sourceUrl": "https://drive.google.com/file/d/12kqhwplSlnlUIiNwfvvbphREMf9qIx-x/view",
+      "structureStatus": "PASS_SCHEMA_ONLY",
+      "sourceAccessStatus": "NOT_TESTED",
+      "embeddedPlaybackStatus": "NOT_TESTED",
+      "semanticStatus": "NEEDS_DEAF_ISL_USER_OR_QUALIFIED_INTERPRETER_REVIEW"
+    },
+    {
+      "gloss": "ALL-ROUNDER",
+      "aliases": {
+        "en": [
+          "all rounder",
+          "all-rounder"
+        ]
+      },
+      "category": "Sports and recreation",
+      "videoId": "1N-mZkSRhtARPHGvssi5oRtzXCPexj950",
+      "sourceAttribution": "islrtc",
+      "previewUrl": "https://drive.google.com/file/d/1N-mZkSRhtARPHGvssi5oRtzXCPexj950/preview",
+      "sourceUrl": "https://drive.google.com/file/d/1N-mZkSRhtARPHGvssi5oRtzXCPexj950/view",
+      "structureStatus": "PASS_SCHEMA_ONLY",
+      "sourceAccessStatus": "NOT_TESTED",
+      "embeddedPlaybackStatus": "NOT_TESTED",
+      "semanticStatus": "NEEDS_DEAF_ISL_USER_OR_QUALIFIED_INTERPRETER_REVIEW"
+    },
+    {
+      "gloss": "ALLERGEN",
+      "aliases": {
+        "en": [
+          "allergen"
+        ]
+      },
+      "category": "Health",
+      "videoId": "10qbW04afhZUjTcBYfXWDA84BEX0fRoml",
+      "sourceAttribution": "islrtc",
+      "previewUrl": "https://drive.google.com/file/d/10qbW04afhZUjTcBYfXWDA84BEX0fRoml/preview",
+      "sourceUrl": "https://drive.google.com/file/d/10qbW04afhZUjTcBYfXWDA84BEX0fRoml/view",
+      "structureStatus": "PASS_SCHEMA_ONLY",
+      "sourceAccessStatus": "NOT_TESTED",
+      "embeddedPlaybackStatus": "NOT_TESTED",
+      "semanticStatus": "NEEDS_DEAF_ISL_USER_OR_QUALIFIED_INTERPRETER_REVIEW"
+    },
+    {
+      "gloss": "ALLERGIST",
+      "aliases": {
+        "en": [
+          "allergist"
+        ]
+      },
+      "category": "Medical",
+      "videoId": "16mPZOOloHSfVYmmD-5hLYLNplFN8Jg8B",
+      "sourceAttribution": "islrtc",
+      "previewUrl": "https://drive.google.com/file/d/16mPZOOloHSfVYmmD-5hLYLNplFN8Jg8B/preview",
+      "sourceUrl": "https://drive.google.com/file/d/16mPZOOloHSfVYmmD-5hLYLNplFN8Jg8B/view",
+      "structureStatus": "PASS_SCHEMA_ONLY",
+      "sourceAccessStatus": "NOT_TESTED",
+      "embeddedPlaybackStatus": "NOT_TESTED",
+      "semanticStatus": "NEEDS_DEAF_ISL_USER_OR_QUALIFIED_INTERPRETER_REVIEW"
+    },
+    {
+      "gloss": "APHASIA",
+      "aliases": {
+        "en": [
+          "aphasia"
+        ]
+      },
+      "category": "Health",
+      "videoId": "1R68JQg-OwyffgBA8n7CRdUduUNAUuSPU",
+      "sourceAttribution": "islrtc",
+      "previewUrl": "https://drive.google.com/file/d/1R68JQg-OwyffgBA8n7CRdUduUNAUuSPU/preview",
+      "sourceUrl": "https://drive.google.com/file/d/1R68JQg-OwyffgBA8n7CRdUduUNAUuSPU/view",
+      "structureStatus": "PASS_SCHEMA_ONLY",
+      "sourceAccessStatus": "NOT_TESTED",
+      "embeddedPlaybackStatus": "NOT_TESTED",
+      "semanticStatus": "NEEDS_DEAF_ISL_USER_OR_QUALIFIED_INTERPRETER_REVIEW"
+    },
+    {
+      "gloss": "ARCTIC TERN",
+      "aliases": {
+        "en": [
+          "arctic tern"
+        ]
+      },
+      "category": "Animals",
+      "videoId": "1CiKbiYItctbwRO8m5_LnfUnf8vq5PpZ2",
+      "sourceAttribution": "islrtc",
+      "previewUrl": "https://drive.google.com/file/d/1CiKbiYItctbwRO8m5_LnfUnf8vq5PpZ2/preview",
+      "sourceUrl": "https://drive.google.com/file/d/1CiKbiYItctbwRO8m5_LnfUnf8vq5PpZ2/view",
+      "structureStatus": "PASS_SCHEMA_ONLY",
+      "sourceAccessStatus": "NOT_TESTED",
+      "embeddedPlaybackStatus": "NOT_TESTED",
+      "semanticStatus": "NEEDS_DEAF_ISL_USER_OR_QUALIFIED_INTERPRETER_REVIEW"
+    },
+    {
+      "gloss": "ARREST WARRANT",
+      "aliases": {
+        "en": [
+          "arrest warrant"
+        ]
+      },
+      "category": "Law and government",
+      "videoId": "16xMHO54cxHRah5WeXRklJG1rbqcC2GN1",
+      "sourceAttribution": "islrtc",
+      "previewUrl": "https://drive.google.com/file/d/16xMHO54cxHRah5WeXRklJG1rbqcC2GN1/preview",
+      "sourceUrl": "https://drive.google.com/file/d/16xMHO54cxHRah5WeXRklJG1rbqcC2GN1/view",
+      "structureStatus": "PASS_SCHEMA_ONLY",
+      "sourceAccessStatus": "NOT_TESTED",
+      "embeddedPlaybackStatus": "NOT_TESTED",
+      "semanticStatus": "NEEDS_DEAF_ISL_USER_OR_QUALIFIED_INTERPRETER_REVIEW"
+    },
+    {
+      "gloss": "ARSON",
+      "aliases": {
+        "en": [
+          "arson"
+        ]
+      },
+      "category": "Law and government",
+      "videoId": "1BeDudrzhz5tgBBczuIsgr-xHTfVD7jdu",
+      "sourceAttribution": "islrtc",
+      "previewUrl": "https://drive.google.com/file/d/1BeDudrzhz5tgBBczuIsgr-xHTfVD7jdu/preview",
+      "sourceUrl": "https://drive.google.com/file/d/1BeDudrzhz5tgBBczuIsgr-xHTfVD7jdu/view",
+      "structureStatus": "PASS_SCHEMA_ONLY",
+      "sourceAccessStatus": "NOT_TESTED",
+      "embeddedPlaybackStatus": "NOT_TESTED",
+      "semanticStatus": "NEEDS_DEAF_ISL_USER_OR_QUALIFIED_INTERPRETER_REVIEW"
+    },
+    {
+      "gloss": "ARTHRALGIA",
+      "aliases": {
+        "en": [
+          "arthralgia"
+        ]
+      },
+      "category": "Health",
+      "videoId": "1EexqNHPZoqbK8SYjib4Q_TaJSa97qfVy",
+      "sourceAttribution": "islrtc",
+      "previewUrl": "https://drive.google.com/file/d/1EexqNHPZoqbK8SYjib4Q_TaJSa97qfVy/preview",
+      "sourceUrl": "https://drive.google.com/file/d/1EexqNHPZoqbK8SYjib4Q_TaJSa97qfVy/view",
+      "structureStatus": "PASS_SCHEMA_ONLY",
+      "sourceAccessStatus": "NOT_TESTED",
+      "embeddedPlaybackStatus": "NOT_TESTED",
+      "semanticStatus": "NEEDS_DEAF_ISL_USER_OR_QUALIFIED_INTERPRETER_REVIEW"
+    },
+    {
+      "gloss": "ASSET",
+      "aliases": {
+        "en": [
+          "asset"
+        ]
+      },
+      "category": "Business and finance",
+      "videoId": "1C9Gbd4UHw7S1X7CGKhLlSR_tj8ZaTGFE",
+      "sourceAttribution": "islrtc",
+      "previewUrl": "https://drive.google.com/file/d/1C9Gbd4UHw7S1X7CGKhLlSR_tj8ZaTGFE/preview",
+      "sourceUrl": "https://drive.google.com/file/d/1C9Gbd4UHw7S1X7CGKhLlSR_tj8ZaTGFE/view",
+      "structureStatus": "PASS_SCHEMA_ONLY",
+      "sourceAccessStatus": "NOT_TESTED",
+      "embeddedPlaybackStatus": "NOT_TESTED",
+      "semanticStatus": "NEEDS_DEAF_ISL_USER_OR_QUALIFIED_INTERPRETER_REVIEW"
+    },
+    {
+      "gloss": "BACKLASH / ADVERSE REACTION",
+      "aliases": {
+        "en": [
+          "backlash adverse reaction"
+        ]
+      },
+      "category": "Everyday communication",
+      "videoId": "1WyvDw92wq6IbbjWExJHiavNs2uc3VCs9",
+      "sourceAttribution": "islrtc",
+      "previewUrl": "https://drive.google.com/file/d/1WyvDw92wq6IbbjWExJHiavNs2uc3VCs9/preview",
+      "sourceUrl": "https://drive.google.com/file/d/1WyvDw92wq6IbbjWExJHiavNs2uc3VCs9/view",
+      "structureStatus": "PASS_SCHEMA_ONLY",
+      "sourceAccessStatus": "NOT_TESTED",
+      "embeddedPlaybackStatus": "NOT_TESTED",
+      "semanticStatus": "NEEDS_DEAF_ISL_USER_OR_QUALIFIED_INTERPRETER_REVIEW"
+    },
+    {
+      "gloss": "BANK TELLER",
+      "aliases": {
+        "en": [
+          "bank teller"
+        ]
+      },
+      "category": "Business and finance",
+      "videoId": "1pCLV-azdXvyGw7lvxf7qbGKgJn9K_fIW",
+      "sourceAttribution": "islrtc",
+      "previewUrl": "https://drive.google.com/file/d/1pCLV-azdXvyGw7lvxf7qbGKgJn9K_fIW/preview",
+      "sourceUrl": "https://drive.google.com/file/d/1pCLV-azdXvyGw7lvxf7qbGKgJn9K_fIW/view",
+      "structureStatus": "PASS_SCHEMA_ONLY",
+      "sourceAccessStatus": "NOT_TESTED",
+      "embeddedPlaybackStatus": "NOT_TESTED",
+      "semanticStatus": "NEEDS_DEAF_ISL_USER_OR_QUALIFIED_INTERPRETER_REVIEW"
+    },
+    {
+      "gloss": "BARRIER",
+      "aliases": {
+        "en": [
+          "barrier"
+        ]
+      },
+      "category": "Everyday communication",
+      "videoId": "1P4n8Xw-P9xntQ1a7MSTtYNxo4BUd-6nG",
+      "sourceAttribution": "islrtc",
+      "previewUrl": "https://drive.google.com/file/d/1P4n8Xw-P9xntQ1a7MSTtYNxo4BUd-6nG/preview",
+      "sourceUrl": "https://drive.google.com/file/d/1P4n8Xw-P9xntQ1a7MSTtYNxo4BUd-6nG/view",
+      "structureStatus": "PASS_SCHEMA_ONLY",
+      "sourceAccessStatus": "NOT_TESTED",
+      "embeddedPlaybackStatus": "NOT_TESTED",
+      "semanticStatus": "NEEDS_DEAF_ISL_USER_OR_QUALIFIED_INTERPRETER_REVIEW"
+    },
+    {
+      "gloss": "BAT (ANIMAL)",
+      "aliases": {
+        "en": [
+          "bat (animal)",
+          "bat animal"
+        ]
+      },
+      "category": "Animals",
+      "videoId": "1ws55kJGL5C18uRM6FZ2xQ67HJSliSkxm",
+      "sourceAttribution": "islrtc",
+      "previewUrl": "https://drive.google.com/file/d/1ws55kJGL5C18uRM6FZ2xQ67HJSliSkxm/preview",
+      "sourceUrl": "https://drive.google.com/file/d/1ws55kJGL5C18uRM6FZ2xQ67HJSliSkxm/view",
+      "structureStatus": "PASS_SCHEMA_ONLY",
+      "sourceAccessStatus": "NOT_TESTED",
+      "embeddedPlaybackStatus": "NOT_TESTED",
+      "semanticStatus": "NEEDS_DEAF_ISL_USER_OR_QUALIFIED_INTERPRETER_REVIEW"
+    },
+    {
+      "gloss": "BAT (CRICKET)",
+      "aliases": {
+        "en": [
+          "cricket bat"
+        ]
+      },
+      "category": "Sports and recreation",
+      "videoId": "1UlqL19blBJYqgvlSeTTgbq-1355nBc_-",
+      "sourceAttribution": "islrtc",
+      "previewUrl": "https://drive.google.com/file/d/1UlqL19blBJYqgvlSeTTgbq-1355nBc_-/preview",
+      "sourceUrl": "https://drive.google.com/file/d/1UlqL19blBJYqgvlSeTTgbq-1355nBc_-/view",
+      "structureStatus": "PASS_SCHEMA_ONLY",
+      "sourceAccessStatus": "NOT_TESTED",
+      "embeddedPlaybackStatus": "NOT_TESTED",
+      "semanticStatus": "NEEDS_DEAF_ISL_USER_OR_QUALIFIED_INTERPRETER_REVIEW"
+    },
+    {
+      "gloss": "BATSMAN (CRICKET)",
+      "aliases": {
+        "en": [
+          "batsman",
+          "cricket batsman"
+        ]
+      },
+      "category": "Sports and recreation",
+      "videoId": "1baG9D5lt4EvJY_bzjS1E_6QgsU-sm9Ue",
+      "sourceAttribution": "islrtc",
+      "previewUrl": "https://drive.google.com/file/d/1baG9D5lt4EvJY_bzjS1E_6QgsU-sm9Ue/preview",
+      "sourceUrl": "https://drive.google.com/file/d/1baG9D5lt4EvJY_bzjS1E_6QgsU-sm9Ue/view",
+      "structureStatus": "PASS_SCHEMA_ONLY",
+      "sourceAccessStatus": "NOT_TESTED",
+      "embeddedPlaybackStatus": "NOT_TESTED",
+      "semanticStatus": "NEEDS_DEAF_ISL_USER_OR_QUALIFIED_INTERPRETER_REVIEW"
+    },
+    {
+      "gloss": "BATTER (BEAT)",
+      "aliases": {
+        "en": [
+          "batter",
+          "batter beat"
+        ]
+      },
+      "category": "Everyday communication",
+      "videoId": "1LFs6QUPtPcbu6pL2DukYXdOkCGAxf_iI",
+      "sourceAttribution": "islrtc",
+      "previewUrl": "https://drive.google.com/file/d/1LFs6QUPtPcbu6pL2DukYXdOkCGAxf_iI/preview",
+      "sourceUrl": "https://drive.google.com/file/d/1LFs6QUPtPcbu6pL2DukYXdOkCGAxf_iI/view",
+      "structureStatus": "PASS_SCHEMA_ONLY",
+      "sourceAccessStatus": "NOT_TESTED",
+      "embeddedPlaybackStatus": "NOT_TESTED",
+      "semanticStatus": "NEEDS_DEAF_ISL_USER_OR_QUALIFIED_INTERPRETER_REVIEW"
+    },
+    {
+      "gloss": "BATTLE OF BUXAR",
+      "aliases": {
+        "en": [
+          "battle of buxar"
+        ]
+      },
+      "category": "History",
+      "videoId": "1AA4QF3maQ3zySk9YuJt4fxyTjOv1YaBC",
+      "sourceAttribution": "islrtc",
+      "previewUrl": "https://drive.google.com/file/d/1AA4QF3maQ3zySk9YuJt4fxyTjOv1YaBC/preview",
+      "sourceUrl": "https://drive.google.com/file/d/1AA4QF3maQ3zySk9YuJt4fxyTjOv1YaBC/view",
+      "structureStatus": "PASS_SCHEMA_ONLY",
+      "sourceAccessStatus": "NOT_TESTED",
+      "embeddedPlaybackStatus": "NOT_TESTED",
+      "semanticStatus": "NEEDS_DEAF_ISL_USER_OR_QUALIFIED_INTERPRETER_REVIEW"
+    },
+    {
+      "gloss": "BEDPAN",
+      "aliases": {
+        "en": [
+          "bedpan"
+        ]
+      },
+      "category": "Medical",
+      "videoId": "1sIagm1W3cjbathC5420T_AHoG2RWm3or",
+      "sourceAttribution": "islrtc",
+      "previewUrl": "https://drive.google.com/file/d/1sIagm1W3cjbathC5420T_AHoG2RWm3or/preview",
+      "sourceUrl": "https://drive.google.com/file/d/1sIagm1W3cjbathC5420T_AHoG2RWm3or/view",
+      "structureStatus": "PASS_SCHEMA_ONLY",
+      "sourceAccessStatus": "NOT_TESTED",
+      "embeddedPlaybackStatus": "NOT_TESTED",
+      "semanticStatus": "NEEDS_DEAF_ISL_USER_OR_QUALIFIED_INTERPRETER_REVIEW"
+    },
+    {
+      "gloss": "BRAIN AND SPINAL CORD TUMORS",
+      "aliases": {
+        "en": [
+          "brain and spinal cord tumors",
+          "brain and spinal cord tumours"
+        ]
+      },
+      "category": "Medical",
+      "videoId": "1rP1snVMbMHfaN_pDwvJre6_VGI8Yr89A",
+      "sourceAttribution": "islrtc",
+      "previewUrl": "https://drive.google.com/file/d/1rP1snVMbMHfaN_pDwvJre6_VGI8Yr89A/preview",
+      "sourceUrl": "https://drive.google.com/file/d/1rP1snVMbMHfaN_pDwvJre6_VGI8Yr89A/view",
+      "structureStatus": "PASS_SCHEMA_ONLY",
+      "sourceAccessStatus": "NOT_TESTED",
+      "embeddedPlaybackStatus": "NOT_TESTED",
+      "semanticStatus": "NEEDS_DEAF_ISL_USER_OR_QUALIFIED_INTERPRETER_REVIEW"
+    },
+    {
+      "gloss": "BUREAUCRACY",
+      "aliases": {
+        "en": [
+          "bureaucracy"
+        ]
+      },
+      "category": "Law and government",
+      "videoId": "1lAhnaYYtif5HawK5-22IP96Af4XnnOtl",
+      "sourceAttribution": "islrtc",
+      "previewUrl": "https://drive.google.com/file/d/1lAhnaYYtif5HawK5-22IP96Af4XnnOtl/preview",
+      "sourceUrl": "https://drive.google.com/file/d/1lAhnaYYtif5HawK5-22IP96Af4XnnOtl/view",
+      "structureStatus": "PASS_SCHEMA_ONLY",
+      "sourceAccessStatus": "NOT_TESTED",
+      "embeddedPlaybackStatus": "NOT_TESTED",
+      "semanticStatus": "NEEDS_DEAF_ISL_USER_OR_QUALIFIED_INTERPRETER_REVIEW"
+    },
+    {
+      "gloss": "CARDIOGRAPHERS",
+      "aliases": {
+        "en": [
+          "cardiographers"
+        ]
+      },
+      "category": "Medical",
+      "videoId": "1IJYpDpRd4yTy1FHyVyipyX5bDMa_cilV",
+      "sourceAttribution": "islrtc",
+      "previewUrl": "https://drive.google.com/file/d/1IJYpDpRd4yTy1FHyVyipyX5bDMa_cilV/preview",
+      "sourceUrl": "https://drive.google.com/file/d/1IJYpDpRd4yTy1FHyVyipyX5bDMa_cilV/view",
+      "structureStatus": "PASS_SCHEMA_ONLY",
+      "sourceAccessStatus": "NOT_TESTED",
+      "embeddedPlaybackStatus": "NOT_TESTED",
+      "semanticStatus": "NEEDS_DEAF_ISL_USER_OR_QUALIFIED_INTERPRETER_REVIEW"
+    },
+    {
+      "gloss": "CARDIOLOGISTS",
+      "aliases": {
+        "en": [
+          "cardiologists"
+        ]
+      },
+      "category": "Medical",
+      "videoId": "16ViWW6XwFVMFRJz13k8NFxVu6Up8N1yi",
+      "sourceAttribution": "islrtc",
+      "previewUrl": "https://drive.google.com/file/d/16ViWW6XwFVMFRJz13k8NFxVu6Up8N1yi/preview",
+      "sourceUrl": "https://drive.google.com/file/d/16ViWW6XwFVMFRJz13k8NFxVu6Up8N1yi/view",
+      "structureStatus": "PASS_SCHEMA_ONLY",
+      "sourceAccessStatus": "NOT_TESTED",
+      "embeddedPlaybackStatus": "NOT_TESTED",
+      "semanticStatus": "NEEDS_DEAF_ISL_USER_OR_QUALIFIED_INTERPRETER_REVIEW"
+    },
+    {
+      "gloss": "CHILDREN'S NURSES",
+      "aliases": {
+        "en": [
+          "children's nurses",
+          "children nurses"
+        ]
+      },
+      "category": "Medical",
+      "videoId": "1ir1_VxHCH2iO-3OHvRrymOdDk60kio8l",
+      "sourceAttribution": "islrtc",
+      "previewUrl": "https://drive.google.com/file/d/1ir1_VxHCH2iO-3OHvRrymOdDk60kio8l/preview",
+      "sourceUrl": "https://drive.google.com/file/d/1ir1_VxHCH2iO-3OHvRrymOdDk60kio8l/view",
+      "structureStatus": "PASS_SCHEMA_ONLY",
+      "sourceAccessStatus": "NOT_TESTED",
+      "embeddedPlaybackStatus": "NOT_TESTED",
+      "semanticStatus": "NEEDS_DEAF_ISL_USER_OR_QUALIFIED_INTERPRETER_REVIEW"
+    },
+    {
+      "gloss": "CHIROPODISTS",
+      "aliases": {
+        "en": [
+          "chiropodists"
+        ]
+      },
+      "category": "Medical",
+      "videoId": "1WYMacjR8YYitGdQOm1JOAj-ItOB3UVeK",
+      "sourceAttribution": "islrtc",
+      "previewUrl": "https://drive.google.com/file/d/1WYMacjR8YYitGdQOm1JOAj-ItOB3UVeK/preview",
+      "sourceUrl": "https://drive.google.com/file/d/1WYMacjR8YYitGdQOm1JOAj-ItOB3UVeK/view",
+      "structureStatus": "PASS_SCHEMA_ONLY",
+      "sourceAccessStatus": "NOT_TESTED",
+      "embeddedPlaybackStatus": "NOT_TESTED",
+      "semanticStatus": "NEEDS_DEAF_ISL_USER_OR_QUALIFIED_INTERPRETER_REVIEW"
+    },
+    {
+      "gloss": "CLAIM OF TITLE",
+      "aliases": {
+        "en": [
+          "claim of title"
+        ]
+      },
+      "category": "Law and government",
+      "videoId": "1NXFImjIN_5kq8U4462w00_qbjRipSdsa",
+      "sourceAttribution": "islrtc",
+      "previewUrl": "https://drive.google.com/file/d/1NXFImjIN_5kq8U4462w00_qbjRipSdsa/preview",
+      "sourceUrl": "https://drive.google.com/file/d/1NXFImjIN_5kq8U4462w00_qbjRipSdsa/view",
+      "structureStatus": "PASS_SCHEMA_ONLY",
+      "sourceAccessStatus": "NOT_TESTED",
+      "embeddedPlaybackStatus": "NOT_TESTED",
+      "semanticStatus": "NEEDS_DEAF_ISL_USER_OR_QUALIFIED_INTERPRETER_REVIEW"
+    },
+    {
+      "gloss": "CONIFEROUS FOREST",
+      "aliases": {
+        "en": [
+          "coniferous forest"
+        ]
+      },
+      "category": "Nature",
+      "videoId": "1lwS60LQkyfEzgDyPMCO5NonpNnt1v6na",
+      "sourceAttribution": "islrtc",
+      "previewUrl": "https://drive.google.com/file/d/1lwS60LQkyfEzgDyPMCO5NonpNnt1v6na/preview",
+      "sourceUrl": "https://drive.google.com/file/d/1lwS60LQkyfEzgDyPMCO5NonpNnt1v6na/view",
+      "structureStatus": "PASS_SCHEMA_ONLY",
+      "sourceAccessStatus": "NOT_TESTED",
+      "embeddedPlaybackStatus": "NOT_TESTED",
+      "semanticStatus": "NEEDS_DEAF_ISL_USER_OR_QUALIFIED_INTERPRETER_REVIEW"
+    },
+    {
+      "gloss": "CONSUMER FORUM / COURT",
+      "aliases": {
+        "en": [
+          "consumer forum",
+          "consumer court"
+        ]
+      },
+      "category": "Law and government",
+      "videoId": "1q1wQHUZ-YxKmtWg8N2H5fNiMbE45yc4C",
+      "sourceAttribution": "islrtc",
+      "previewUrl": "https://drive.google.com/file/d/1q1wQHUZ-YxKmtWg8N2H5fNiMbE45yc4C/preview",
+      "sourceUrl": "https://drive.google.com/file/d/1q1wQHUZ-YxKmtWg8N2H5fNiMbE45yc4C/view",
+      "structureStatus": "PASS_SCHEMA_ONLY",
+      "sourceAccessStatus": "NOT_TESTED",
+      "embeddedPlaybackStatus": "NOT_TESTED",
+      "semanticStatus": "NEEDS_DEAF_ISL_USER_OR_QUALIFIED_INTERPRETER_REVIEW"
+    },
+    {
+      "gloss": "COPY / IMITATE",
+      "aliases": {
+        "en": [
+          "copy",
+          "imitate"
+        ]
+      },
+      "category": "Everyday communication",
+      "videoId": "1VSuh9EwUY3-vavYeppD4IoRBi0EQ6nGf",
+      "sourceAttribution": "islrtc",
+      "previewUrl": "https://drive.google.com/file/d/1VSuh9EwUY3-vavYeppD4IoRBi0EQ6nGf/preview",
+      "sourceUrl": "https://drive.google.com/file/d/1VSuh9EwUY3-vavYeppD4IoRBi0EQ6nGf/view",
+      "structureStatus": "PASS_SCHEMA_ONLY",
+      "sourceAccessStatus": "NOT_TESTED",
+      "embeddedPlaybackStatus": "NOT_TESTED",
+      "semanticStatus": "NEEDS_DEAF_ISL_USER_OR_QUALIFIED_INTERPRETER_REVIEW"
+    },
+    {
+      "gloss": "CORONARY ARTERY DISEASE",
+      "aliases": {
+        "en": [
+          "coronary artery disease"
+        ]
+      },
+      "category": "Medical",
+      "videoId": "1Nn2Py0rhGdYnw79acjvtmTd0Gs_2R-9a",
+      "sourceAttribution": "islrtc",
+      "previewUrl": "https://drive.google.com/file/d/1Nn2Py0rhGdYnw79acjvtmTd0Gs_2R-9a/preview",
+      "sourceUrl": "https://drive.google.com/file/d/1Nn2Py0rhGdYnw79acjvtmTd0Gs_2R-9a/view",
+      "structureStatus": "PASS_SCHEMA_ONLY",
+      "sourceAccessStatus": "NOT_TESTED",
+      "embeddedPlaybackStatus": "NOT_TESTED",
+      "semanticStatus": "NEEDS_DEAF_ISL_USER_OR_QUALIFIED_INTERPRETER_REVIEW"
+    },
+    {
+      "gloss": "COSTS AN ARM AND A LEG",
+      "aliases": {
+        "en": [
+          "costs an arm and a leg"
+        ]
+      },
+      "category": "Idioms",
+      "videoId": "1VwaiF8M55O8G9YRw5waBeKqwM_fjA_GD",
+      "sourceAttribution": "islrtc",
+      "previewUrl": "https://drive.google.com/file/d/1VwaiF8M55O8G9YRw5waBeKqwM_fjA_GD/preview",
+      "sourceUrl": "https://drive.google.com/file/d/1VwaiF8M55O8G9YRw5waBeKqwM_fjA_GD/view",
+      "structureStatus": "PASS_SCHEMA_ONLY",
+      "sourceAccessStatus": "NOT_TESTED",
+      "embeddedPlaybackStatus": "NOT_TESTED",
+      "semanticStatus": "NEEDS_DEAF_ISL_USER_OR_QUALIFIED_INTERPRETER_REVIEW"
+    },
+    {
+      "gloss": "COUNTER / DESK / BOOTH / WINDOW",
+      "aliases": {
+        "en": [
+          "counter desk booth window"
+        ]
+      },
+      "category": "Places and services",
+      "videoId": "17bfIwCDyt6EbBQqGH5X27Mj9j3rcEesb",
+      "sourceAttribution": "islrtc",
+      "previewUrl": "https://drive.google.com/file/d/17bfIwCDyt6EbBQqGH5X27Mj9j3rcEesb/preview",
+      "sourceUrl": "https://drive.google.com/file/d/17bfIwCDyt6EbBQqGH5X27Mj9j3rcEesb/view",
+      "structureStatus": "PASS_SCHEMA_ONLY",
+      "sourceAccessStatus": "NOT_TESTED",
+      "embeddedPlaybackStatus": "NOT_TESTED",
+      "semanticStatus": "NEEDS_DEAF_ISL_USER_OR_QUALIFIED_INTERPRETER_REVIEW"
+    },
+    {
+      "gloss": "COUSINS",
+      "aliases": {
+        "en": [
+          "cousins",
+          "cousin"
+        ]
+      },
+      "category": "People and relations",
+      "videoId": "1Uhp5wzLbvM9tGz6Q-_b88jwc9gyX7lEd",
+      "sourceAttribution": "islrtc",
+      "previewUrl": "https://drive.google.com/file/d/1Uhp5wzLbvM9tGz6Q-_b88jwc9gyX7lEd/preview",
+      "sourceUrl": "https://drive.google.com/file/d/1Uhp5wzLbvM9tGz6Q-_b88jwc9gyX7lEd/view",
+      "structureStatus": "PASS_SCHEMA_ONLY",
+      "sourceAccessStatus": "NOT_TESTED",
+      "embeddedPlaybackStatus": "NOT_TESTED",
+      "semanticStatus": "NEEDS_DEAF_ISL_USER_OR_QUALIFIED_INTERPRETER_REVIEW"
+    },
+    {
+      "gloss": "CRADLE",
+      "aliases": {
+        "en": [
+          "cradle"
+        ]
+      },
+      "category": "People and relations",
+      "videoId": "16ho54vfix159X4vQYu1BkQvv_KaCCz5K",
+      "sourceAttribution": "islrtc",
+      "previewUrl": "https://drive.google.com/file/d/16ho54vfix159X4vQYu1BkQvv_KaCCz5K/preview",
+      "sourceUrl": "https://drive.google.com/file/d/16ho54vfix159X4vQYu1BkQvv_KaCCz5K/view",
+      "structureStatus": "PASS_SCHEMA_ONLY",
+      "sourceAccessStatus": "NOT_TESTED",
+      "embeddedPlaybackStatus": "NOT_TESTED",
+      "semanticStatus": "NEEDS_DEAF_ISL_USER_OR_QUALIFIED_INTERPRETER_REVIEW"
+    },
+    {
+      "gloss": "CRIB / COT",
+      "aliases": {
+        "en": [
+          "crib",
+          "cot"
+        ]
+      },
+      "category": "People and relations",
+      "videoId": "1dvOoMFqE2oI3Vg72_7YhFn7RXKlQs447",
+      "sourceAttribution": "islrtc",
+      "previewUrl": "https://drive.google.com/file/d/1dvOoMFqE2oI3Vg72_7YhFn7RXKlQs447/preview",
+      "sourceUrl": "https://drive.google.com/file/d/1dvOoMFqE2oI3Vg72_7YhFn7RXKlQs447/view",
+      "structureStatus": "PASS_SCHEMA_ONLY",
+      "sourceAccessStatus": "NOT_TESTED",
+      "embeddedPlaybackStatus": "NOT_TESTED",
+      "semanticStatus": "NEEDS_DEAF_ISL_USER_OR_QUALIFIED_INTERPRETER_REVIEW"
+    },
+    {
+      "gloss": "CRICKET (GRASSHOPPER)",
+      "aliases": {
+        "en": [
+          "cricket grasshopper"
+        ]
+      },
+      "category": "Animals",
+      "videoId": "10VF_VQ2jQuJLcVnzwsVTGDGdbGq924Fc",
+      "sourceAttribution": "islrtc",
+      "previewUrl": "https://drive.google.com/file/d/10VF_VQ2jQuJLcVnzwsVTGDGdbGq924Fc/preview",
+      "sourceUrl": "https://drive.google.com/file/d/10VF_VQ2jQuJLcVnzwsVTGDGdbGq924Fc/view",
+      "structureStatus": "PASS_SCHEMA_ONLY",
+      "sourceAccessStatus": "NOT_TESTED",
+      "embeddedPlaybackStatus": "NOT_TESTED",
+      "semanticStatus": "NEEDS_DEAF_ISL_USER_OR_QUALIFIED_INTERPRETER_REVIEW"
+    },
+    {
+      "gloss": "CRICKET STADIUM",
+      "aliases": {
+        "en": [
+          "cricket stadium"
+        ]
+      },
+      "category": "Sports and recreation",
+      "videoId": "1Iuf_T2Nsy5U6yqvZfZDSqgIUdrkgff-0",
+      "sourceAttribution": "islrtc",
+      "previewUrl": "https://drive.google.com/file/d/1Iuf_T2Nsy5U6yqvZfZDSqgIUdrkgff-0/preview",
+      "sourceUrl": "https://drive.google.com/file/d/1Iuf_T2Nsy5U6yqvZfZDSqgIUdrkgff-0/view",
+      "structureStatus": "PASS_SCHEMA_ONLY",
+      "sourceAccessStatus": "NOT_TESTED",
+      "embeddedPlaybackStatus": "NOT_TESTED",
+      "semanticStatus": "NEEDS_DEAF_ISL_USER_OR_QUALIFIED_INTERPRETER_REVIEW"
+    },
+    {
+      "gloss": "CRIMINAL",
+      "aliases": {
+        "en": [
+          "criminal"
+        ]
+      },
+      "category": "Law and government",
+      "videoId": "1X40c6HKEQDj3HHtrsT7zg049eavMcRqp",
+      "sourceAttribution": "islrtc",
+      "previewUrl": "https://drive.google.com/file/d/1X40c6HKEQDj3HHtrsT7zg049eavMcRqp/preview",
+      "sourceUrl": "https://drive.google.com/file/d/1X40c6HKEQDj3HHtrsT7zg049eavMcRqp/view",
+      "structureStatus": "PASS_SCHEMA_ONLY",
+      "sourceAccessStatus": "NOT_TESTED",
+      "embeddedPlaybackStatus": "NOT_TESTED",
+      "semanticStatus": "NEEDS_DEAF_ISL_USER_OR_QUALIFIED_INTERPRETER_REVIEW"
+    },
+    {
+      "gloss": "CRITERIA",
+      "aliases": {
+        "en": [
+          "criteria"
+        ]
+      },
+      "category": "Education and work",
+      "videoId": "1pE3ob4JTENszrVDuhXFH9OxflQnT3VMu",
+      "sourceAttribution": "islrtc",
+      "previewUrl": "https://drive.google.com/file/d/1pE3ob4JTENszrVDuhXFH9OxflQnT3VMu/preview",
+      "sourceUrl": "https://drive.google.com/file/d/1pE3ob4JTENszrVDuhXFH9OxflQnT3VMu/view",
+      "structureStatus": "PASS_SCHEMA_ONLY",
+      "sourceAccessStatus": "NOT_TESTED",
+      "embeddedPlaybackStatus": "NOT_TESTED",
+      "semanticStatus": "NEEDS_DEAF_ISL_USER_OR_QUALIFIED_INTERPRETER_REVIEW"
+    },
+    {
+      "gloss": "CRITICAL PERIOD",
+      "aliases": {
+        "en": [
+          "critical period"
+        ]
+      },
+      "category": "Education and work",
+      "videoId": "1QsqiLD7hDfV4SxASuzXKouEhkgEiE6TP",
+      "sourceAttribution": "islrtc",
+      "previewUrl": "https://drive.google.com/file/d/1QsqiLD7hDfV4SxASuzXKouEhkgEiE6TP/preview",
+      "sourceUrl": "https://drive.google.com/file/d/1QsqiLD7hDfV4SxASuzXKouEhkgEiE6TP/view",
+      "structureStatus": "PASS_SCHEMA_ONLY",
+      "sourceAccessStatus": "NOT_TESTED",
+      "embeddedPlaybackStatus": "NOT_TESTED",
+      "semanticStatus": "NEEDS_DEAF_ISL_USER_OR_QUALIFIED_INTERPRETER_REVIEW"
+    },
+    {
+      "gloss": "CROREPATI",
+      "aliases": {
+        "en": [
+          "crorepati"
+        ]
+      },
+      "category": "Business and finance",
+      "videoId": "1MRe2ANtkK6Iuq1qUTx0YK0WPH3JDV7tK",
+      "sourceAttribution": "islrtc",
+      "previewUrl": "https://drive.google.com/file/d/1MRe2ANtkK6Iuq1qUTx0YK0WPH3JDV7tK/preview",
+      "sourceUrl": "https://drive.google.com/file/d/1MRe2ANtkK6Iuq1qUTx0YK0WPH3JDV7tK/view",
+      "structureStatus": "PASS_SCHEMA_ONLY",
+      "sourceAccessStatus": "NOT_TESTED",
+      "embeddedPlaybackStatus": "NOT_TESTED",
+      "semanticStatus": "NEEDS_DEAF_ISL_USER_OR_QUALIFIED_INTERPRETER_REVIEW"
+    },
+    {
+      "gloss": "CUBA",
+      "aliases": {
+        "en": [
+          "cuba"
+        ]
+      },
+      "category": "Countries and places",
+      "videoId": "16qr7-NNeZCu4KFWhdjS7GXz_OEYivJEV",
+      "sourceAttribution": "islrtc",
+      "previewUrl": "https://drive.google.com/file/d/16qr7-NNeZCu4KFWhdjS7GXz_OEYivJEV/preview",
+      "sourceUrl": "https://drive.google.com/file/d/16qr7-NNeZCu4KFWhdjS7GXz_OEYivJEV/view",
+      "structureStatus": "PASS_SCHEMA_ONLY",
+      "sourceAccessStatus": "NOT_TESTED",
+      "embeddedPlaybackStatus": "NOT_TESTED",
+      "semanticStatus": "NEEDS_DEAF_ISL_USER_OR_QUALIFIED_INTERPRETER_REVIEW"
+    },
+    {
+      "gloss": "CUCUMBER",
+      "aliases": {
+        "en": [
+          "cucumber"
+        ]
+      },
+      "category": "Food and drink",
+      "videoId": "1FV2XWy-uvYJBh_CzgcwA6AYyrdkz-yge",
+      "sourceAttribution": "islrtc",
+      "previewUrl": "https://drive.google.com/file/d/1FV2XWy-uvYJBh_CzgcwA6AYyrdkz-yge/preview",
+      "sourceUrl": "https://drive.google.com/file/d/1FV2XWy-uvYJBh_CzgcwA6AYyrdkz-yge/view",
+      "structureStatus": "PASS_SCHEMA_ONLY",
+      "sourceAccessStatus": "NOT_TESTED",
+      "embeddedPlaybackStatus": "NOT_TESTED",
+      "semanticStatus": "NEEDS_DEAF_ISL_USER_OR_QUALIFIED_INTERPRETER_REVIEW"
+    },
+    {
+      "gloss": "CURRICULUM",
+      "aliases": {
+        "en": [
+          "curriculum"
+        ]
+      },
+      "category": "Education and work",
+      "videoId": "1VH5SbaBAgvd0KfhAiAisvhf85GpvJ66E",
+      "sourceAttribution": "islrtc",
+      "previewUrl": "https://drive.google.com/file/d/1VH5SbaBAgvd0KfhAiAisvhf85GpvJ66E/preview",
+      "sourceUrl": "https://drive.google.com/file/d/1VH5SbaBAgvd0KfhAiAisvhf85GpvJ66E/view",
+      "structureStatus": "PASS_SCHEMA_ONLY",
+      "sourceAccessStatus": "NOT_TESTED",
+      "embeddedPlaybackStatus": "NOT_TESTED",
+      "semanticStatus": "NEEDS_DEAF_ISL_USER_OR_QUALIFIED_INTERPRETER_REVIEW"
+    },
+    {
+      "gloss": "CYTOLOGY",
+      "aliases": {
+        "en": [
+          "cytology"
+        ]
+      },
+      "category": "Medical",
+      "videoId": "1vw9WphzWU-Vp2dhPtQPGwvnOMMZzV0Yp",
+      "sourceAttribution": "islrtc",
+      "previewUrl": "https://drive.google.com/file/d/1vw9WphzWU-Vp2dhPtQPGwvnOMMZzV0Yp/preview",
+      "sourceUrl": "https://drive.google.com/file/d/1vw9WphzWU-Vp2dhPtQPGwvnOMMZzV0Yp/view",
+      "structureStatus": "PASS_SCHEMA_ONLY",
+      "sourceAccessStatus": "NOT_TESTED",
+      "embeddedPlaybackStatus": "NOT_TESTED",
+      "semanticStatus": "NEEDS_DEAF_ISL_USER_OR_QUALIFIED_INTERPRETER_REVIEW"
+    },
+    {
+      "gloss": "DEFENCE",
+      "aliases": {
+        "en": [
+          "defence",
+          "defense"
+        ]
+      },
+      "category": "Law and government",
+      "videoId": "18BO56xaRfYKD2H-hXxvLWc6oVfN8dxoA",
+      "sourceAttribution": "islrtc",
+      "previewUrl": "https://drive.google.com/file/d/18BO56xaRfYKD2H-hXxvLWc6oVfN8dxoA/preview",
+      "sourceUrl": "https://drive.google.com/file/d/18BO56xaRfYKD2H-hXxvLWc6oVfN8dxoA/view",
+      "structureStatus": "PASS_SCHEMA_ONLY",
+      "sourceAccessStatus": "NOT_TESTED",
+      "embeddedPlaybackStatus": "NOT_TESTED",
+      "semanticStatus": "NEEDS_DEAF_ISL_USER_OR_QUALIFIED_INTERPRETER_REVIEW"
+    },
+    {
+      "gloss": "DELTA",
+      "aliases": {
+        "en": [
+          "delta"
+        ]
+      },
+      "category": "Nature and geography",
+      "videoId": "1ePd7ILwLKUTJ3ENMZ6hLV0uvtL9Lv4Wf",
+      "sourceAttribution": "islrtc",
+      "previewUrl": "https://drive.google.com/file/d/1ePd7ILwLKUTJ3ENMZ6hLV0uvtL9Lv4Wf/preview",
+      "sourceUrl": "https://drive.google.com/file/d/1ePd7ILwLKUTJ3ENMZ6hLV0uvtL9Lv4Wf/view",
+      "structureStatus": "PASS_SCHEMA_ONLY",
+      "sourceAccessStatus": "NOT_TESTED",
+      "embeddedPlaybackStatus": "NOT_TESTED",
+      "semanticStatus": "NEEDS_DEAF_ISL_USER_OR_QUALIFIED_INTERPRETER_REVIEW"
+    },
+    {
+      "gloss": "DIAL",
+      "aliases": {
+        "en": [
+          "dial"
+        ]
+      },
+      "category": "Everyday communication",
+      "videoId": "1NGTUU37yjNJHcQ2tma8x3_fzLhG1p6Ig",
+      "sourceAttribution": "islrtc",
+      "previewUrl": "https://drive.google.com/file/d/1NGTUU37yjNJHcQ2tma8x3_fzLhG1p6Ig/preview",
+      "sourceUrl": "https://drive.google.com/file/d/1NGTUU37yjNJHcQ2tma8x3_fzLhG1p6Ig/view",
+      "structureStatus": "PASS_SCHEMA_ONLY",
+      "sourceAccessStatus": "NOT_TESTED",
+      "embeddedPlaybackStatus": "NOT_TESTED",
+      "semanticStatus": "NEEDS_DEAF_ISL_USER_OR_QUALIFIED_INTERPRETER_REVIEW"
+    },
+    {
+      "gloss": "DISPERSION",
+      "aliases": {
+        "en": [
+          "dispersion"
+        ]
+      },
+      "category": "Science",
+      "videoId": "12sN6asmkNS-1M9IZXRy-s_WeFNKCXp5h",
+      "sourceAttribution": "islrtc",
+      "previewUrl": "https://drive.google.com/file/d/12sN6asmkNS-1M9IZXRy-s_WeFNKCXp5h/preview",
+      "sourceUrl": "https://drive.google.com/file/d/12sN6asmkNS-1M9IZXRy-s_WeFNKCXp5h/view",
+      "structureStatus": "PASS_SCHEMA_ONLY",
+      "sourceAccessStatus": "NOT_TESTED",
+      "embeddedPlaybackStatus": "NOT_TESTED",
+      "semanticStatus": "NEEDS_DEAF_ISL_USER_OR_QUALIFIED_INTERPRETER_REVIEW"
+    },
+    {
+      "gloss": "DIVIDE AND RULE",
+      "aliases": {
+        "en": [
+          "divide and rule"
+        ]
+      },
+      "category": "History and government",
+      "videoId": "1hCftf2WYxm7WqbMtdQMaMsGz31kvXUGd",
+      "sourceAttribution": "islrtc",
+      "previewUrl": "https://drive.google.com/file/d/1hCftf2WYxm7WqbMtdQMaMsGz31kvXUGd/preview",
+      "sourceUrl": "https://drive.google.com/file/d/1hCftf2WYxm7WqbMtdQMaMsGz31kvXUGd/view",
+      "structureStatus": "PASS_SCHEMA_ONLY",
+      "sourceAccessStatus": "NOT_TESTED",
+      "embeddedPlaybackStatus": "NOT_TESTED",
+      "semanticStatus": "NEEDS_DEAF_ISL_USER_OR_QUALIFIED_INTERPRETER_REVIEW"
+    },
+    {
+      "gloss": "DNA",
+      "aliases": {
+        "en": [
+          "dna"
+        ]
+      },
+      "category": "Science and health",
+      "videoId": "1NBf8JYk1pf4VJKmkkCnpDx7LeouIWg57",
+      "sourceAttribution": "islrtc",
+      "previewUrl": "https://drive.google.com/file/d/1NBf8JYk1pf4VJKmkkCnpDx7LeouIWg57/preview",
+      "sourceUrl": "https://drive.google.com/file/d/1NBf8JYk1pf4VJKmkkCnpDx7LeouIWg57/view",
+      "structureStatus": "PASS_SCHEMA_ONLY",
+      "sourceAccessStatus": "NOT_TESTED",
+      "embeddedPlaybackStatus": "NOT_TESTED",
+      "semanticStatus": "NEEDS_DEAF_ISL_USER_OR_QUALIFIED_INTERPRETER_REVIEW"
+    },
+    {
+      "gloss": "DOWRY PRESENT",
+      "aliases": {
+        "en": [
+          "dowry present"
+        ]
+      },
+      "category": "Society and culture",
+      "videoId": "1sYE0OI14L4wuhXNtjLh3OiEl3R-R0zWX",
+      "sourceAttribution": "islrtc",
+      "previewUrl": "https://drive.google.com/file/d/1sYE0OI14L4wuhXNtjLh3OiEl3R-R0zWX/preview",
+      "sourceUrl": "https://drive.google.com/file/d/1sYE0OI14L4wuhXNtjLh3OiEl3R-R0zWX/view",
+      "structureStatus": "PASS_SCHEMA_ONLY",
+      "sourceAccessStatus": "NOT_TESTED",
+      "embeddedPlaybackStatus": "NOT_TESTED",
+      "semanticStatus": "NEEDS_DEAF_ISL_USER_OR_QUALIFIED_INTERPRETER_REVIEW"
+    },
+    {
+      "gloss": "DUCTILITY",
+      "aliases": {
+        "en": [
+          "ductility"
+        ]
+      },
+      "category": "Science",
+      "videoId": "16StdWYLdqSZMmUGwxRy-aXTXmZGmAMWa",
+      "sourceAttribution": "islrtc",
+      "previewUrl": "https://drive.google.com/file/d/16StdWYLdqSZMmUGwxRy-aXTXmZGmAMWa/preview",
+      "sourceUrl": "https://drive.google.com/file/d/16StdWYLdqSZMmUGwxRy-aXTXmZGmAMWa/view",
+      "structureStatus": "PASS_SCHEMA_ONLY",
+      "sourceAccessStatus": "NOT_TESTED",
+      "embeddedPlaybackStatus": "NOT_TESTED",
+      "semanticStatus": "NEEDS_DEAF_ISL_USER_OR_QUALIFIED_INTERPRETER_REVIEW"
+    },
+    {
+      "gloss": "EAR CANAL",
+      "aliases": {
+        "en": [
+          "ear canal"
+        ]
+      },
+      "category": "Health",
+      "videoId": "16sNyHXfLUIxy5zJZKKTCp4cQJkOAgFpU",
+      "sourceAttribution": "islrtc",
+      "previewUrl": "https://drive.google.com/file/d/16sNyHXfLUIxy5zJZKKTCp4cQJkOAgFpU/preview",
+      "sourceUrl": "https://drive.google.com/file/d/16sNyHXfLUIxy5zJZKKTCp4cQJkOAgFpU/view",
+      "structureStatus": "PASS_SCHEMA_ONLY",
+      "sourceAccessStatus": "NOT_TESTED",
+      "embeddedPlaybackStatus": "NOT_TESTED",
+      "semanticStatus": "NEEDS_DEAF_ISL_USER_OR_QUALIFIED_INTERPRETER_REVIEW"
+    },
+    {
+      "gloss": "ECONOMICAL MAP",
+      "aliases": {
+        "en": [
+          "economical map"
+        ]
+      },
+      "category": "Geography and economics",
+      "videoId": "1Bm9U7VbHuWV0SU9ZRCOLNLUO1jn3YyhN",
+      "sourceAttribution": "islrtc",
+      "previewUrl": "https://drive.google.com/file/d/1Bm9U7VbHuWV0SU9ZRCOLNLUO1jn3YyhN/preview",
+      "sourceUrl": "https://drive.google.com/file/d/1Bm9U7VbHuWV0SU9ZRCOLNLUO1jn3YyhN/view",
+      "structureStatus": "PASS_SCHEMA_ONLY",
+      "sourceAccessStatus": "NOT_TESTED",
+      "embeddedPlaybackStatus": "NOT_TESTED",
+      "semanticStatus": "NEEDS_DEAF_ISL_USER_OR_QUALIFIED_INTERPRETER_REVIEW"
+    },
+    {
+      "gloss": "ECONOMY",
+      "aliases": {
+        "en": [
+          "economy"
+        ]
+      },
+      "category": "Business and finance",
+      "videoId": "1KfdHDp8-S-nV1_vaN1TESNW0W7xApnLH",
+      "sourceAttribution": "islrtc",
+      "previewUrl": "https://drive.google.com/file/d/1KfdHDp8-S-nV1_vaN1TESNW0W7xApnLH/preview",
+      "sourceUrl": "https://drive.google.com/file/d/1KfdHDp8-S-nV1_vaN1TESNW0W7xApnLH/view",
+      "structureStatus": "PASS_SCHEMA_ONLY",
+      "sourceAccessStatus": "NOT_TESTED",
+      "embeddedPlaybackStatus": "NOT_TESTED",
+      "semanticStatus": "NEEDS_DEAF_ISL_USER_OR_QUALIFIED_INTERPRETER_REVIEW"
+    },
+    {
+      "gloss": "ENDOCRINOLOGIST",
+      "aliases": {
+        "en": [
+          "endocrinologist"
+        ]
+      },
+      "category": "Medical",
+      "videoId": "1oJERMw38fzv3wo8AljqDO1z0m0679rXw",
+      "sourceAttribution": "islrtc",
+      "previewUrl": "https://drive.google.com/file/d/1oJERMw38fzv3wo8AljqDO1z0m0679rXw/preview",
+      "sourceUrl": "https://drive.google.com/file/d/1oJERMw38fzv3wo8AljqDO1z0m0679rXw/view",
+      "structureStatus": "PASS_SCHEMA_ONLY",
+      "sourceAccessStatus": "NOT_TESTED",
+      "embeddedPlaybackStatus": "NOT_TESTED",
+      "semanticStatus": "NEEDS_DEAF_ISL_USER_OR_QUALIFIED_INTERPRETER_REVIEW"
+    },
+    {
+      "gloss": "ENDOCRINOLOGY",
+      "aliases": {
+        "en": [
+          "endocrinology"
+        ]
+      },
+      "category": "Medical",
+      "videoId": "1seBTlblhUBAzmfSR62TAkfdUIEBGQPEs",
+      "sourceAttribution": "islrtc",
+      "previewUrl": "https://drive.google.com/file/d/1seBTlblhUBAzmfSR62TAkfdUIEBGQPEs/preview",
+      "sourceUrl": "https://drive.google.com/file/d/1seBTlblhUBAzmfSR62TAkfdUIEBGQPEs/view",
+      "structureStatus": "PASS_SCHEMA_ONLY",
+      "sourceAccessStatus": "NOT_TESTED",
+      "embeddedPlaybackStatus": "NOT_TESTED",
+      "semanticStatus": "NEEDS_DEAF_ISL_USER_OR_QUALIFIED_INTERPRETER_REVIEW"
+    },
+    {
+      "gloss": "EPILEPTOLOGY",
+      "aliases": {
+        "en": [
+          "epileptology"
+        ]
+      },
+      "category": "Medical",
+      "videoId": "1T26t44eDM4AycVGfu1ppoo9anryRv-F-",
+      "sourceAttribution": "islrtc",
+      "previewUrl": "https://drive.google.com/file/d/1T26t44eDM4AycVGfu1ppoo9anryRv-F-/preview",
+      "sourceUrl": "https://drive.google.com/file/d/1T26t44eDM4AycVGfu1ppoo9anryRv-F-/view",
+      "structureStatus": "PASS_SCHEMA_ONLY",
+      "sourceAccessStatus": "NOT_TESTED",
+      "embeddedPlaybackStatus": "NOT_TESTED",
+      "semanticStatus": "NEEDS_DEAF_ISL_USER_OR_QUALIFIED_INTERPRETER_REVIEW"
+    },
+    {
+      "gloss": "EXCHANGE RATE",
+      "aliases": {
+        "en": [
+          "exchange rate"
+        ]
+      },
+      "category": "Business and finance",
+      "videoId": "1-Nou3aI-_r9TutvAqMeOs5fMq3X-435U",
+      "sourceAttribution": "islrtc",
+      "previewUrl": "https://drive.google.com/file/d/1-Nou3aI-_r9TutvAqMeOs5fMq3X-435U/preview",
+      "sourceUrl": "https://drive.google.com/file/d/1-Nou3aI-_r9TutvAqMeOs5fMq3X-435U/view",
+      "structureStatus": "PASS_SCHEMA_ONLY",
+      "sourceAccessStatus": "NOT_TESTED",
+      "embeddedPlaybackStatus": "NOT_TESTED",
+      "semanticStatus": "NEEDS_DEAF_ISL_USER_OR_QUALIFIED_INTERPRETER_REVIEW"
+    },
+    {
+      "gloss": "EXPENSIVE",
+      "aliases": {
+        "en": [
+          "expensive"
+        ]
+      },
+      "category": "Business and finance",
+      "videoId": "1eBfGCRIJ4oQy_pQNzJpOARTMdp-_6RJD",
+      "sourceAttribution": "islrtc",
+      "previewUrl": "https://drive.google.com/file/d/1eBfGCRIJ4oQy_pQNzJpOARTMdp-_6RJD/preview",
+      "sourceUrl": "https://drive.google.com/file/d/1eBfGCRIJ4oQy_pQNzJpOARTMdp-_6RJD/view",
+      "structureStatus": "PASS_SCHEMA_ONLY",
+      "sourceAccessStatus": "NOT_TESTED",
+      "embeddedPlaybackStatus": "NOT_TESTED",
+      "semanticStatus": "NEEDS_DEAF_ISL_USER_OR_QUALIFIED_INTERPRETER_REVIEW"
+    },
+    {
+      "gloss": "EXPONENT AND BASE",
+      "aliases": {
+        "en": [
+          "exponent and base"
+        ]
+      },
+      "category": "Mathematics",
+      "videoId": "1p0AvJyhEVcMkZ3nVNBC_keKDzrZh9C1X",
+      "sourceAttribution": "islrtc",
+      "previewUrl": "https://drive.google.com/file/d/1p0AvJyhEVcMkZ3nVNBC_keKDzrZh9C1X/preview",
+      "sourceUrl": "https://drive.google.com/file/d/1p0AvJyhEVcMkZ3nVNBC_keKDzrZh9C1X/view",
+      "structureStatus": "PASS_SCHEMA_ONLY",
+      "sourceAccessStatus": "NOT_TESTED",
+      "embeddedPlaybackStatus": "NOT_TESTED",
+      "semanticStatus": "NEEDS_DEAF_ISL_USER_OR_QUALIFIED_INTERPRETER_REVIEW"
+    },
+    {
+      "gloss": "FACEBOOK",
+      "aliases": {
+        "en": [
+          "facebook"
+        ]
+      },
+      "category": "Technology",
+      "videoId": "1DAxkqhDXTNx0JnXTioxQDV5cEhQM0GJB",
+      "sourceAttribution": "islrtc",
+      "previewUrl": "https://drive.google.com/file/d/1DAxkqhDXTNx0JnXTioxQDV5cEhQM0GJB/preview",
+      "sourceUrl": "https://drive.google.com/file/d/1DAxkqhDXTNx0JnXTioxQDV5cEhQM0GJB/view",
+      "structureStatus": "PASS_SCHEMA_ONLY",
+      "sourceAccessStatus": "NOT_TESTED",
+      "embeddedPlaybackStatus": "NOT_TESTED",
+      "semanticStatus": "NEEDS_DEAF_ISL_USER_OR_QUALIFIED_INTERPRETER_REVIEW"
+    },
+    {
+      "gloss": "FAIR / CARNIVAL",
+      "aliases": {
+        "en": [
+          "fair carnival"
+        ]
+      },
+      "category": "Events and celebrations",
+      "videoId": "1y3vHGZ8THuTpYjGgMpRCvpLZkTkTwJHJ",
+      "sourceAttribution": "islrtc",
+      "previewUrl": "https://drive.google.com/file/d/1y3vHGZ8THuTpYjGgMpRCvpLZkTkTwJHJ/preview",
+      "sourceUrl": "https://drive.google.com/file/d/1y3vHGZ8THuTpYjGgMpRCvpLZkTkTwJHJ/view",
+      "structureStatus": "PASS_SCHEMA_ONLY",
+      "sourceAccessStatus": "NOT_TESTED",
+      "embeddedPlaybackStatus": "NOT_TESTED",
+      "semanticStatus": "NEEDS_DEAF_ISL_USER_OR_QUALIFIED_INTERPRETER_REVIEW"
+    },
+    {
+      "gloss": "FALL",
+      "aliases": {
+        "en": [
+          "fall"
+        ]
+      },
+      "category": "Everyday communication",
+      "videoId": "1kqY27B_ei_fqJjg9LYPTME483FJEwzXk",
+      "sourceAttribution": "islrtc",
+      "previewUrl": "https://drive.google.com/file/d/1kqY27B_ei_fqJjg9LYPTME483FJEwzXk/preview",
+      "sourceUrl": "https://drive.google.com/file/d/1kqY27B_ei_fqJjg9LYPTME483FJEwzXk/view",
+      "structureStatus": "PASS_SCHEMA_ONLY",
+      "sourceAccessStatus": "NOT_TESTED",
+      "embeddedPlaybackStatus": "NOT_TESTED",
+      "semanticStatus": "NEEDS_DEAF_ISL_USER_OR_QUALIFIED_INTERPRETER_REVIEW"
+    },
+    {
+      "gloss": "FALSE",
+      "aliases": {
+        "en": [
+          "false"
+        ]
+      },
+      "category": "Everyday communication",
+      "videoId": "1_8lT5xrc6x6_4JVGXhyGfbkxxR-kAPB6",
+      "sourceAttribution": "islrtc",
+      "previewUrl": "https://drive.google.com/file/d/1_8lT5xrc6x6_4JVGXhyGfbkxxR-kAPB6/preview",
+      "sourceUrl": "https://drive.google.com/file/d/1_8lT5xrc6x6_4JVGXhyGfbkxxR-kAPB6/view",
+      "structureStatus": "PASS_SCHEMA_ONLY",
+      "sourceAccessStatus": "NOT_TESTED",
+      "embeddedPlaybackStatus": "NOT_TESTED",
+      "semanticStatus": "NEEDS_DEAF_ISL_USER_OR_QUALIFIED_INTERPRETER_REVIEW"
+    },
+    {
+      "gloss": "FIANCE",
+      "aliases": {
+        "en": [
+          "fiance"
+        ]
+      },
+      "category": "People and relations",
+      "videoId": "1cZBBVMBFrgARygVUUWvRIcFv9Pfob0e4",
+      "sourceAttribution": "islrtc",
+      "previewUrl": "https://drive.google.com/file/d/1cZBBVMBFrgARygVUUWvRIcFv9Pfob0e4/preview",
+      "sourceUrl": "https://drive.google.com/file/d/1cZBBVMBFrgARygVUUWvRIcFv9Pfob0e4/view",
+      "structureStatus": "PASS_SCHEMA_ONLY",
+      "sourceAccessStatus": "NOT_TESTED",
+      "embeddedPlaybackStatus": "NOT_TESTED",
+      "semanticStatus": "NEEDS_DEAF_ISL_USER_OR_QUALIFIED_INTERPRETER_REVIEW"
+    },
+    {
+      "gloss": "FIANCEE",
+      "aliases": {
+        "en": [
+          "fiancee"
+        ]
+      },
+      "category": "People and relations",
+      "videoId": "1hs9C-6png1h56lVv8gfYOeYPY671D67t",
+      "sourceAttribution": "islrtc",
+      "previewUrl": "https://drive.google.com/file/d/1hs9C-6png1h56lVv8gfYOeYPY671D67t/preview",
+      "sourceUrl": "https://drive.google.com/file/d/1hs9C-6png1h56lVv8gfYOeYPY671D67t/view",
+      "structureStatus": "PASS_SCHEMA_ONLY",
+      "sourceAccessStatus": "NOT_TESTED",
+      "embeddedPlaybackStatus": "NOT_TESTED",
+      "semanticStatus": "NEEDS_DEAF_ISL_USER_OR_QUALIFIED_INTERPRETER_REVIEW"
+    },
+    {
+      "gloss": "FIGHT",
+      "aliases": {
+        "en": [
+          "fight"
+        ]
+      },
+      "category": "Everyday communication",
+      "videoId": "1DlkRgyPRosl9AAMKVsFZL7QcpwzOShyJ",
+      "sourceAttribution": "islrtc",
+      "previewUrl": "https://drive.google.com/file/d/1DlkRgyPRosl9AAMKVsFZL7QcpwzOShyJ/preview",
+      "sourceUrl": "https://drive.google.com/file/d/1DlkRgyPRosl9AAMKVsFZL7QcpwzOShyJ/view",
+      "structureStatus": "PASS_SCHEMA_ONLY",
+      "sourceAccessStatus": "NOT_TESTED",
+      "embeddedPlaybackStatus": "NOT_TESTED",
+      "semanticStatus": "NEEDS_DEAF_ISL_USER_OR_QUALIFIED_INTERPRETER_REVIEW"
+    },
+    {
+      "gloss": "FIJI",
+      "aliases": {
+        "en": [
+          "fiji"
+        ]
+      },
+      "category": "Countries and places",
+      "videoId": "14h4DEYwVj13Y5554AClzBX8ksUPAZzGE",
+      "sourceAttribution": "islrtc",
+      "previewUrl": "https://drive.google.com/file/d/14h4DEYwVj13Y5554AClzBX8ksUPAZzGE/preview",
+      "sourceUrl": "https://drive.google.com/file/d/14h4DEYwVj13Y5554AClzBX8ksUPAZzGE/view",
+      "structureStatus": "PASS_SCHEMA_ONLY",
+      "sourceAccessStatus": "NOT_TESTED",
+      "embeddedPlaybackStatus": "NOT_TESTED",
+      "semanticStatus": "NEEDS_DEAF_ISL_USER_OR_QUALIFIED_INTERPRETER_REVIEW"
+    },
+    {
+      "gloss": "FILM CITY",
+      "aliases": {
+        "en": [
+          "film city"
+        ]
+      },
+      "category": "Places and entertainment",
+      "videoId": "1wWHALCR9xJ0IK825GP4X5eoGjbtBiNuR",
+      "sourceAttribution": "islrtc",
+      "previewUrl": "https://drive.google.com/file/d/1wWHALCR9xJ0IK825GP4X5eoGjbtBiNuR/preview",
+      "sourceUrl": "https://drive.google.com/file/d/1wWHALCR9xJ0IK825GP4X5eoGjbtBiNuR/view",
+      "structureStatus": "PASS_SCHEMA_ONLY",
+      "sourceAccessStatus": "NOT_TESTED",
+      "embeddedPlaybackStatus": "NOT_TESTED",
+      "semanticStatus": "NEEDS_DEAF_ISL_USER_OR_QUALIFIED_INTERPRETER_REVIEW"
+    },
+    {
+      "gloss": "FINLAND",
+      "aliases": {
+        "en": [
+          "finland"
+        ]
+      },
+      "category": "Countries and places",
+      "videoId": "10FE9evnf4yv_gE-hdtfLrVpdMLlUtXsL",
+      "sourceAttribution": "islrtc",
+      "previewUrl": "https://drive.google.com/file/d/10FE9evnf4yv_gE-hdtfLrVpdMLlUtXsL/preview",
+      "sourceUrl": "https://drive.google.com/file/d/10FE9evnf4yv_gE-hdtfLrVpdMLlUtXsL/view",
+      "structureStatus": "PASS_SCHEMA_ONLY",
+      "sourceAccessStatus": "NOT_TESTED",
+      "embeddedPlaybackStatus": "NOT_TESTED",
+      "semanticStatus": "NEEDS_DEAF_ISL_USER_OR_QUALIFIED_INTERPRETER_REVIEW"
+    },
+    {
+      "gloss": "FIRE EXTINGUISHER",
+      "aliases": {
+        "en": [
+          "fire extinguisher"
+        ]
+      },
+      "category": "Safety",
+      "videoId": "1Jm08qOQ9HVtd7eRV66x3vOxUxt5N-s3U",
+      "sourceAttribution": "islrtc",
+      "previewUrl": "https://drive.google.com/file/d/1Jm08qOQ9HVtd7eRV66x3vOxUxt5N-s3U/preview",
+      "sourceUrl": "https://drive.google.com/file/d/1Jm08qOQ9HVtd7eRV66x3vOxUxt5N-s3U/view",
+      "structureStatus": "PASS_SCHEMA_ONLY",
+      "sourceAccessStatus": "NOT_TESTED",
+      "embeddedPlaybackStatus": "NOT_TESTED",
+      "semanticStatus": "NEEDS_DEAF_ISL_USER_OR_QUALIFIED_INTERPRETER_REVIEW"
+    },
+    {
+      "gloss": "FLIPKART",
+      "aliases": {
+        "en": [
+          "flipkart"
+        ]
+      },
+      "category": "Technology and business",
+      "videoId": "1PP9i57Ow1zPwrhnnBoPC_zmrjUGeKPPG",
+      "sourceAttribution": "islrtc",
+      "previewUrl": "https://drive.google.com/file/d/1PP9i57Ow1zPwrhnnBoPC_zmrjUGeKPPG/preview",
+      "sourceUrl": "https://drive.google.com/file/d/1PP9i57Ow1zPwrhnnBoPC_zmrjUGeKPPG/view",
+      "structureStatus": "PASS_SCHEMA_ONLY",
+      "sourceAccessStatus": "NOT_TESTED",
+      "embeddedPlaybackStatus": "NOT_TESTED",
+      "semanticStatus": "NEEDS_DEAF_ISL_USER_OR_QUALIFIED_INTERPRETER_REVIEW"
+    },
+    {
+      "gloss": "FLOAT (FLOATING DATA TYPE)",
+      "aliases": {
+        "en": [
+          "float floating data type",
+          "floating data type"
+        ]
+      },
+      "category": "Technology",
+      "videoId": "162Sg5S-XGlBb0cP2_vh237AFf64H6hWw",
+      "sourceAttribution": "islrtc",
+      "previewUrl": "https://drive.google.com/file/d/162Sg5S-XGlBb0cP2_vh237AFf64H6hWw/preview",
+      "sourceUrl": "https://drive.google.com/file/d/162Sg5S-XGlBb0cP2_vh237AFf64H6hWw/view",
+      "structureStatus": "PASS_SCHEMA_ONLY",
+      "sourceAccessStatus": "NOT_TESTED",
+      "embeddedPlaybackStatus": "NOT_TESTED",
+      "semanticStatus": "NEEDS_DEAF_ISL_USER_OR_QUALIFIED_INTERPRETER_REVIEW"
+    },
+    {
+      "gloss": "FLOOD",
+      "aliases": {
+        "en": [
+          "flood"
+        ]
+      },
+      "category": "Nature and weather",
+      "videoId": "114MfOx_0esaL54HRV2xOBqAfujbL9PmY",
+      "sourceAttribution": "islrtc",
+      "previewUrl": "https://drive.google.com/file/d/114MfOx_0esaL54HRV2xOBqAfujbL9PmY/preview",
+      "sourceUrl": "https://drive.google.com/file/d/114MfOx_0esaL54HRV2xOBqAfujbL9PmY/view",
+      "structureStatus": "PASS_SCHEMA_ONLY",
+      "sourceAccessStatus": "NOT_TESTED",
+      "embeddedPlaybackStatus": "NOT_TESTED",
+      "semanticStatus": "NEEDS_DEAF_ISL_USER_OR_QUALIFIED_INTERPRETER_REVIEW"
+    },
+    {
+      "gloss": "FLOUR",
+      "aliases": {
+        "en": [
+          "flour"
+        ]
+      },
+      "category": "Food and drink",
+      "videoId": "1ZXimpa3YDqYrDkERvZg9FnRYoFEi8xB_",
+      "sourceAttribution": "islrtc",
+      "previewUrl": "https://drive.google.com/file/d/1ZXimpa3YDqYrDkERvZg9FnRYoFEi8xB_/preview",
+      "sourceUrl": "https://drive.google.com/file/d/1ZXimpa3YDqYrDkERvZg9FnRYoFEi8xB_/view",
+      "structureStatus": "PASS_SCHEMA_ONLY",
+      "sourceAccessStatus": "NOT_TESTED",
+      "embeddedPlaybackStatus": "NOT_TESTED",
+      "semanticStatus": "NEEDS_DEAF_ISL_USER_OR_QUALIFIED_INTERPRETER_REVIEW"
+    },
+    {
+      "gloss": "FOOTBALL",
+      "aliases": {
+        "en": [
+          "football"
+        ]
+      },
+      "category": "Sports and recreation",
+      "videoId": "13VM-pcGeO4SJ7VwsR7que_BY6tU_GrHq",
+      "sourceAttribution": "islrtc",
+      "previewUrl": "https://drive.google.com/file/d/13VM-pcGeO4SJ7VwsR7que_BY6tU_GrHq/preview",
+      "sourceUrl": "https://drive.google.com/file/d/13VM-pcGeO4SJ7VwsR7que_BY6tU_GrHq/view",
+      "structureStatus": "PASS_SCHEMA_ONLY",
+      "sourceAccessStatus": "NOT_TESTED",
+      "embeddedPlaybackStatus": "NOT_TESTED",
+      "semanticStatus": "NEEDS_DEAF_ISL_USER_OR_QUALIFIED_INTERPRETER_REVIEW"
+    },
+    {
+      "gloss": "FOREIGN DIRECT INVESTMENT",
+      "aliases": {
+        "en": [
+          "foreign direct investment"
+        ]
+      },
+      "category": "Business and finance",
+      "videoId": "1tmkQtzrU6fCnQxsUTALKmmWZNbvy91S-",
+      "sourceAttribution": "islrtc",
+      "previewUrl": "https://drive.google.com/file/d/1tmkQtzrU6fCnQxsUTALKmmWZNbvy91S-/preview",
+      "sourceUrl": "https://drive.google.com/file/d/1tmkQtzrU6fCnQxsUTALKmmWZNbvy91S-/view",
+      "structureStatus": "PASS_SCHEMA_ONLY",
+      "sourceAccessStatus": "NOT_TESTED",
+      "embeddedPlaybackStatus": "NOT_TESTED",
+      "semanticStatus": "NEEDS_DEAF_ISL_USER_OR_QUALIFIED_INTERPRETER_REVIEW"
+    },
+    {
+      "gloss": "FIRST INFORMATION REPORT / NON-COGNIZABLE REPORT",
+      "aliases": {
+        "en": [
+          "first information report",
+          "fir",
+          "non-cognizable report",
+          "ncr"
+        ]
+      },
+      "category": "Law and government",
+      "videoId": "1fVWdTi0mGgJVR-iVn5FAkj01SjkB3YAr",
+      "sourceAttribution": "islrtc",
+      "previewUrl": "https://drive.google.com/file/d/1fVWdTi0mGgJVR-iVn5FAkj01SjkB3YAr/preview",
+      "sourceUrl": "https://drive.google.com/file/d/1fVWdTi0mGgJVR-iVn5FAkj01SjkB3YAr/view",
+      "structureStatus": "PASS_SCHEMA_ONLY",
+      "sourceAccessStatus": "NOT_TESTED",
+      "embeddedPlaybackStatus": "NOT_TESTED",
+      "semanticStatus": "NEEDS_DEAF_ISL_USER_OR_QUALIFIED_INTERPRETER_REVIEW"
+    },
+    {
+      "gloss": "GAIN",
+      "aliases": {
+        "en": [
+          "gain"
+        ]
+      },
+      "category": "Everyday communication",
+      "videoId": "1Zam3BBxKG4Yuqn-DZoYVXFNNuHy7D4eO",
+      "sourceAttribution": "islrtc",
+      "previewUrl": "https://drive.google.com/file/d/1Zam3BBxKG4Yuqn-DZoYVXFNNuHy7D4eO/preview",
+      "sourceUrl": "https://drive.google.com/file/d/1Zam3BBxKG4Yuqn-DZoYVXFNNuHy7D4eO/view",
+      "structureStatus": "PASS_SCHEMA_ONLY",
+      "sourceAccessStatus": "NOT_TESTED",
+      "embeddedPlaybackStatus": "NOT_TESTED",
+      "semanticStatus": "NEEDS_DEAF_ISL_USER_OR_QUALIFIED_INTERPRETER_REVIEW"
+    },
+    {
+      "gloss": "GANDHI JAYANTI",
+      "aliases": {
+        "en": [
+          "gandhi jayanti"
+        ]
+      },
+      "category": "Events and history",
+      "videoId": "16J5Xz9CF1yZvysund6ug-Rmw-XM0LS-b",
+      "sourceAttribution": "islrtc",
+      "previewUrl": "https://drive.google.com/file/d/16J5Xz9CF1yZvysund6ug-Rmw-XM0LS-b/preview",
+      "sourceUrl": "https://drive.google.com/file/d/16J5Xz9CF1yZvysund6ug-Rmw-XM0LS-b/view",
+      "structureStatus": "PASS_SCHEMA_ONLY",
+      "sourceAccessStatus": "NOT_TESTED",
+      "embeddedPlaybackStatus": "NOT_TESTED",
+      "semanticStatus": "NEEDS_DEAF_ISL_USER_OR_QUALIFIED_INTERPRETER_REVIEW"
+    },
+    {
+      "gloss": "GARBAGE",
+      "aliases": {
+        "en": [
+          "garbage"
+        ]
+      },
+      "category": "Everyday communication",
+      "videoId": "1lRI1IUPQl3omeCuUnqT5azkdrEJImnd3",
+      "sourceAttribution": "islrtc",
+      "previewUrl": "https://drive.google.com/file/d/1lRI1IUPQl3omeCuUnqT5azkdrEJImnd3/preview",
+      "sourceUrl": "https://drive.google.com/file/d/1lRI1IUPQl3omeCuUnqT5azkdrEJImnd3/view",
+      "structureStatus": "PASS_SCHEMA_ONLY",
+      "sourceAccessStatus": "NOT_TESTED",
+      "embeddedPlaybackStatus": "NOT_TESTED",
+      "semanticStatus": "NEEDS_DEAF_ISL_USER_OR_QUALIFIED_INTERPRETER_REVIEW"
+    },
+    {
+      "gloss": "GAUTAM BUDDHA",
+      "aliases": {
+        "en": [
+          "gautam buddha"
+        ]
+      },
+      "category": "People and history",
+      "videoId": "1_N-uCLo9lM2X8uQLakBX7cDDsn3ASYRt",
+      "sourceAttribution": "islrtc",
+      "previewUrl": "https://drive.google.com/file/d/1_N-uCLo9lM2X8uQLakBX7cDDsn3ASYRt/preview",
+      "sourceUrl": "https://drive.google.com/file/d/1_N-uCLo9lM2X8uQLakBX7cDDsn3ASYRt/view",
+      "structureStatus": "PASS_SCHEMA_ONLY",
+      "sourceAccessStatus": "NOT_TESTED",
+      "embeddedPlaybackStatus": "NOT_TESTED",
+      "semanticStatus": "NEEDS_DEAF_ISL_USER_OR_QUALIFIED_INTERPRETER_REVIEW"
+    },
+    {
+      "gloss": "GENIE",
+      "aliases": {
+        "en": [
+          "genie"
+        ]
+      },
+      "category": "Stories and culture",
+      "videoId": "1-QZjCsXuNyoZYyURKQuuNaKIilV-f4sc",
+      "sourceAttribution": "islrtc",
+      "previewUrl": "https://drive.google.com/file/d/1-QZjCsXuNyoZYyURKQuuNaKIilV-f4sc/preview",
+      "sourceUrl": "https://drive.google.com/file/d/1-QZjCsXuNyoZYyURKQuuNaKIilV-f4sc/view",
+      "structureStatus": "PASS_SCHEMA_ONLY",
+      "sourceAccessStatus": "NOT_TESTED",
+      "embeddedPlaybackStatus": "NOT_TESTED",
+      "semanticStatus": "NEEDS_DEAF_ISL_USER_OR_QUALIFIED_INTERPRETER_REVIEW"
+    },
+    {
+      "gloss": "GERONTOLOGY",
+      "aliases": {
+        "en": [
+          "gerontology"
+        ]
+      },
+      "category": "Health and science",
+      "videoId": "1_EnyHZWKH9eK_nsSpK8tMW667FIL2H9H",
+      "sourceAttribution": "islrtc",
+      "previewUrl": "https://drive.google.com/file/d/1_EnyHZWKH9eK_nsSpK8tMW667FIL2H9H/preview",
+      "sourceUrl": "https://drive.google.com/file/d/1_EnyHZWKH9eK_nsSpK8tMW667FIL2H9H/view",
+      "structureStatus": "PASS_SCHEMA_ONLY",
+      "sourceAccessStatus": "NOT_TESTED",
+      "embeddedPlaybackStatus": "NOT_TESTED",
+      "semanticStatus": "NEEDS_DEAF_ISL_USER_OR_QUALIFIED_INTERPRETER_REVIEW"
+    },
+    {
+      "gloss": "GLACIER",
+      "aliases": {
+        "en": [
+          "glacier"
+        ]
+      },
+      "category": "Nature and geography",
+      "videoId": "1Y8p92wBt0dr2crl8nHyUfAdXCEiaWLAU",
+      "sourceAttribution": "islrtc",
+      "previewUrl": "https://drive.google.com/file/d/1Y8p92wBt0dr2crl8nHyUfAdXCEiaWLAU/preview",
+      "sourceUrl": "https://drive.google.com/file/d/1Y8p92wBt0dr2crl8nHyUfAdXCEiaWLAU/view",
+      "structureStatus": "PASS_SCHEMA_ONLY",
+      "sourceAccessStatus": "NOT_TESTED",
+      "embeddedPlaybackStatus": "NOT_TESTED",
+      "semanticStatus": "NEEDS_DEAF_ISL_USER_OR_QUALIFIED_INTERPRETER_REVIEW"
+    },
+    {
+      "gloss": "GMAIL",
+      "aliases": {
+        "en": [
+          "gmail"
+        ]
+      },
+      "category": "Technology",
+      "videoId": "1ZFQpFMPdaFn3Ma9DgsnczPRJa7uNb23_",
+      "sourceAttribution": "islrtc",
+      "previewUrl": "https://drive.google.com/file/d/1ZFQpFMPdaFn3Ma9DgsnczPRJa7uNb23_/preview",
+      "sourceUrl": "https://drive.google.com/file/d/1ZFQpFMPdaFn3Ma9DgsnczPRJa7uNb23_/view",
+      "structureStatus": "PASS_SCHEMA_ONLY",
+      "sourceAccessStatus": "NOT_TESTED",
+      "embeddedPlaybackStatus": "NOT_TESTED",
+      "semanticStatus": "NEEDS_DEAF_ISL_USER_OR_QUALIFIED_INTERPRETER_REVIEW"
+    },
+    {
+      "gloss": "GOOD EVENING",
+      "aliases": {
+        "en": [
+          "good evening"
+        ]
+      },
+      "category": "Greeting",
+      "videoId": "16LoSD7ZBGdU3v_o1s0dJlg85N6k3f_8v",
+      "sourceAttribution": "islrtc",
+      "previewUrl": "https://drive.google.com/file/d/16LoSD7ZBGdU3v_o1s0dJlg85N6k3f_8v/preview",
+      "sourceUrl": "https://drive.google.com/file/d/16LoSD7ZBGdU3v_o1s0dJlg85N6k3f_8v/view",
+      "structureStatus": "PASS_SCHEMA_ONLY",
+      "sourceAccessStatus": "NOT_TESTED",
+      "embeddedPlaybackStatus": "NOT_TESTED",
+      "semanticStatus": "NEEDS_DEAF_ISL_USER_OR_QUALIFIED_INTERPRETER_REVIEW"
+    },
+    {
+      "gloss": "GOOD FRIDAY",
+      "aliases": {
+        "en": [
+          "good friday"
+        ]
+      },
+      "category": "Festivals",
+      "videoId": "1TVWU_ZmLyLmf0SlzAjLv61B87RPhFxED",
+      "sourceAttribution": "islrtc",
+      "previewUrl": "https://drive.google.com/file/d/1TVWU_ZmLyLmf0SlzAjLv61B87RPhFxED/preview",
+      "sourceUrl": "https://drive.google.com/file/d/1TVWU_ZmLyLmf0SlzAjLv61B87RPhFxED/view",
+      "structureStatus": "PASS_SCHEMA_ONLY",
+      "sourceAccessStatus": "NOT_TESTED",
+      "embeddedPlaybackStatus": "NOT_TESTED",
+      "semanticStatus": "NEEDS_DEAF_ISL_USER_OR_QUALIFIED_INTERPRETER_REVIEW"
+    },
+    {
+      "gloss": "GOOGLE",
+      "aliases": {
+        "en": [
+          "google"
+        ]
+      },
+      "category": "Technology",
+      "videoId": "1K-yapgqw9ym91AHI6-D29ZKQfZaJzRLc",
+      "sourceAttribution": "islrtc",
+      "previewUrl": "https://drive.google.com/file/d/1K-yapgqw9ym91AHI6-D29ZKQfZaJzRLc/preview",
+      "sourceUrl": "https://drive.google.com/file/d/1K-yapgqw9ym91AHI6-D29ZKQfZaJzRLc/view",
+      "structureStatus": "PASS_SCHEMA_ONLY",
+      "sourceAccessStatus": "NOT_TESTED",
+      "embeddedPlaybackStatus": "NOT_TESTED",
+      "semanticStatus": "NEEDS_DEAF_ISL_USER_OR_QUALIFIED_INTERPRETER_REVIEW"
+    },
+    {
+      "gloss": "GANAPATI POOJA",
+      "aliases": {
+        "en": [
+          "ganapati pooja"
+        ]
+      },
+      "category": "Festivals",
+      "videoId": "1LQaeCLicpyTQjRX0_BMx4gb1vV-1EQw8",
+      "sourceAttribution": "islrtc",
+      "previewUrl": "https://drive.google.com/file/d/1LQaeCLicpyTQjRX0_BMx4gb1vV-1EQw8/preview",
+      "sourceUrl": "https://drive.google.com/file/d/1LQaeCLicpyTQjRX0_BMx4gb1vV-1EQw8/view",
+      "structureStatus": "PASS_SCHEMA_ONLY",
+      "sourceAccessStatus": "NOT_TESTED",
+      "embeddedPlaybackStatus": "NOT_TESTED",
+      "semanticStatus": "NEEDS_DEAF_ISL_USER_OR_QUALIFIED_INTERPRETER_REVIEW"
+    },
+    {
+      "gloss": "GET BENT OUT OF SHAPE",
+      "aliases": {
+        "en": [
+          "get bent out of shape"
+        ]
+      },
+      "category": "Idioms",
+      "videoId": "1FZOhh_drxamdacpyOWF0iyVesosSxDgW",
+      "sourceAttribution": "islrtc",
+      "previewUrl": "https://drive.google.com/file/d/1FZOhh_drxamdacpyOWF0iyVesosSxDgW/preview",
+      "sourceUrl": "https://drive.google.com/file/d/1FZOhh_drxamdacpyOWF0iyVesosSxDgW/view",
+      "structureStatus": "PASS_SCHEMA_ONLY",
+      "sourceAccessStatus": "NOT_TESTED",
+      "embeddedPlaybackStatus": "NOT_TESTED",
+      "semanticStatus": "NEEDS_DEAF_ISL_USER_OR_QUALIFIED_INTERPRETER_REVIEW"
+    },
+    {
+      "gloss": "GIRAFFE",
+      "aliases": {
+        "en": [
+          "giraffe"
+        ]
+      },
+      "category": "Animals",
+      "videoId": "1CBkae5Ci_s3FUsN3RXD4giuKLqC9UOlU",
+      "sourceAttribution": "islrtc",
+      "previewUrl": "https://drive.google.com/file/d/1CBkae5Ci_s3FUsN3RXD4giuKLqC9UOlU/preview",
+      "sourceUrl": "https://drive.google.com/file/d/1CBkae5Ci_s3FUsN3RXD4giuKLqC9UOlU/view",
+      "structureStatus": "PASS_SCHEMA_ONLY",
+      "sourceAccessStatus": "NOT_TESTED",
+      "embeddedPlaybackStatus": "NOT_TESTED",
+      "semanticStatus": "NEEDS_DEAF_ISL_USER_OR_QUALIFIED_INTERPRETER_REVIEW"
+    },
+    {
+      "gloss": "GREECE",
+      "aliases": {
+        "en": [
+          "greece"
+        ]
+      },
+      "category": "Countries and places",
+      "videoId": "1QzdZRPjyMgzoP4E_ORVZmh0H6MQVhaMm",
+      "sourceAttribution": "islrtc",
+      "previewUrl": "https://drive.google.com/file/d/1QzdZRPjyMgzoP4E_ORVZmh0H6MQVhaMm/preview",
+      "sourceUrl": "https://drive.google.com/file/d/1QzdZRPjyMgzoP4E_ORVZmh0H6MQVhaMm/view",
+      "structureStatus": "PASS_SCHEMA_ONLY",
+      "sourceAccessStatus": "NOT_TESTED",
+      "embeddedPlaybackStatus": "NOT_TESTED",
+      "semanticStatus": "NEEDS_DEAF_ISL_USER_OR_QUALIFIED_INTERPRETER_REVIEW"
+    }
+  ]
+}

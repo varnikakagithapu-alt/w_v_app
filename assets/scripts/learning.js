@@ -45,9 +45,10 @@ function signForWord(word) {
   }
 
   return window.SIGN_LIBRARY.find(sign => sign.gloss === word) || {
-    kind: 'match',
+    kind: 'search',
     gloss: word,
-    category: selectedCategory.name,
+    category: 'Search this word in the official dictionary',
+    fallback: true,
   };
 }
 
@@ -64,7 +65,7 @@ function setPracticeMode(enabled) {
     prompt.textContent = selectedCategory.name === 'Alphabet'
       ? 'ISL fingerspelling handshape'
       : 'Explore this sign, then try it yourself.';
-    watchButton.textContent = selectedCategory.name === 'Alphabet' ? 'View handshape' : '▶ Watch sign';
+    watchButton.textContent = selectedCategory.name === 'Alphabet' ? 'View handshape' : 'Look up sign';
     watchButton.hidden = false;
     practiceButton.textContent = 'Practice';
   }
@@ -102,26 +103,34 @@ function renderCategories() {
 }
 
 document.querySelector('#learnModeButton').addEventListener('click', () => {
+  learningReturnFocus = document.querySelector('#learnModeButton');
   document.querySelector('#top').hidden = true;
   document.querySelector('#chat').hidden = true;
   document.querySelector('#practiceMode').hidden = true;
   learningMode.hidden = false;
   renderCategories();
   renderLesson();
-  learningMode.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  document.querySelector('#learning-title').focus({ preventScroll: true });
+  const behavior = window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth';
+  learningMode.scrollIntoView({ behavior, block: 'start', inline: 'nearest' });
+  window.scrollTo({ left: 0, behavior: 'instant' });
 });
+
+let learningReturnFocus = null;
 
 document.querySelector('#learningExitButton').addEventListener('click', () => {
   learningMode.hidden = true;
   document.querySelector('#top').hidden = false;
   document.querySelector('#chat').hidden = false;
+  learningReturnFocus?.focus({ preventScroll: true });
+  window.scrollTo({ left: 0, behavior: 'instant' });
 });
 
 watchButton.addEventListener('click', () => {
   signContainer.replaceChildren(createSignCard(signForWord(selectedWord()), 0));
   prompt.textContent = selectedCategory.name === 'Alphabet'
     ? 'A community-sourced fingerspelling handshape reference. Check regional variations with an ISL teacher.'
-    : 'Video preview or official dictionary lookup for this word.';
+    : 'Open the source link or search the official dictionary for this word.';
 });
 
 practiceButton.addEventListener('click', () => {

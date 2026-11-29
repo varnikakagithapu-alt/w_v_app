@@ -27,6 +27,14 @@ service-worker.js offline app-shell cache
 
 Serve the repository with any static web server, then open the local URL in a modern browser. Speech input uses the browser's Web Speech API and may require HTTPS or localhost.
 
+### Optional Connect API
+
+The separate FastAPI service currently provides health checks only; it does not upload camera or microphone data, run sign recognition, or translate sentences. The frontend remains usable when the service is not configured or unavailable.
+
+For local development, from `backend/` create and activate a virtual environment, install `requirements.txt`, then run `uvicorn app.main:app --reload --host 127.0.0.1 --port 8001`. To test the optional connection from a locally served frontend, set `window.SIGNBRIDGE_API_BASE_URL = 'http://127.0.0.1:8001'` before loading `assets/scripts/app.js`. Do not commit a loopback URL into `index.html`.
+
+The frontend checks `GET /api/v1/health`; the legacy `GET /health` route remains available. See [`backend/README.md`](backend/README.md) for API and CORS configuration. A root `render.yaml` Blueprint prepares an optional Render web service; it does not create or deploy a service by itself. After an HTTPS API is deployed, configure the repository variable `SIGNBRIDGE_API_BASE_URL` to its origin so the Pages workflow injects it into the published HTML. Leave it unset for frontend-only deployment.
+
 ## Publish for phone access
 
 The site is a static app and can be published with GitHub Pages:

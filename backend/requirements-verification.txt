@@ -1,0 +1,5 @@
+# Optional local browser-verification tooling. Unit-test dependencies are shared,
+# while browser automation and pytest remain outside production requirements.
+-r requirements-test.txt
+playwright>=1.55,<2
+pytest>=8,<10

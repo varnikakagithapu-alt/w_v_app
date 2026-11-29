@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: signbridge-connect-api
+    runtime: python
+    plan: free
+    rootDir: backend
+    buildCommand: python -m pip install -r requirements.txt
+    startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /api/v1/health
+    autoDeploy: false
+    envVars:
+      - key: SIGNBRIDGE_ALLOWED_ORIGINS
+        value: https://varnikakagithapu-alt.github.io
