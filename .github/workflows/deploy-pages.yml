@@ -71,6 +71,7 @@ jobs:
           cp -R animations/. _site/animations/
           cp docs/SIGN_SOURCES.md _site/docs/
           rm -f \
+            _site/library-verification.html \
             _site/assets/icons/app-icon.png \
             _site/assets/scripts/library-audit.js \
             _site/assets/scripts/library-verification.js \
