@@ -63,24 +63,26 @@ jobs:
         run: python tools/configure_api_base.py
       - name: Configure Pages
         uses: actions/configure-pages@v5
+      - name: Prepare Pages artifact
+        run: |
+          mkdir -p _site/assets _site/animations _site/docs
+          cp index.html manifest.json service-worker.js _site/
+          cp -R assets/. _site/assets/
+          cp -R animations/. _site/animations/
+          cp docs/SIGN_SOURCES.md _site/docs/
+          rm -f \
+            _site/library-verification.html \
+            _site/assets/icons/app-icon.png \
+            _site/assets/scripts/library-audit.js \
+            _site/assets/scripts/library-verification.js \
+            _site/assets/styles/manifest.json \
+            _site/assets/styles/library-verification.css \
+            _site/docs/sign-library-audit.csv \
+            _site/docs/sign-library-audit.json
       - name: Upload site
         uses: actions/upload-pages-artifact@v3
         with:
-          path: |
-            index.html
-            manifest.json
-            service-worker.js
-            assets/**
-            !assets/icons/app-icon.png
-            !assets/scripts/library-audit.js
-            !assets/scripts/library-verification.js
-            !assets/styles/manifest.json
-            !assets/styles/library-verification.css
-            animations/**
-            docs/SIGN_SOURCES.md
-            !docs/sign-library-audit.csv
-            !docs/sign-library-audit.json
-            !library-verification.html
+          path: _site
       - name: Deploy
         id: deployment
         uses: actions/deploy-pages@v4

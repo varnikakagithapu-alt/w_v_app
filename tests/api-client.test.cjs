@@ -160,15 +160,18 @@ test('the optional connection check is wired without replacing existing app beha
   assert.match(testRequirements, /-r requirements\.txt/);
   assert.match(testRequirements, /httpx>=0\.28/);
   assert.doesNotMatch(productionRequirements, /httpx|playwright|pytest/);
-  assert.match(workflow, /path: \|[\s\S]*\n\s+index\.html/);
+  assert.match(workflow, /path: _site/);
+  assert.match(workflow, /cp index\.html manifest\.json service-worker\.js _site\//);
+  assert.match(workflow, /cp docs\/SIGN_SOURCES\.md _site\/docs\//);
   assert.doesNotMatch(workflow, /\n\s+backend\/\*\*/);
   for (const developerArtifact of [
-    '!library-verification.html',
-    '!assets/scripts/library-audit.js',
-    '!assets/scripts/library-verification.js',
-    '!assets/styles/library-verification.css',
-    '!docs/sign-library-audit.csv',
-    '!docs/sign-library-audit.json',
+    '_site/library-verification.html',
+    '_site/assets/scripts/library-audit.js',
+    '_site/assets/scripts/library-verification.js',
+    '_site/assets/styles/manifest.json',
+    '_site/assets/styles/library-verification.css',
+    '_site/docs/sign-library-audit.csv',
+    '_site/docs/sign-library-audit.json',
   ]) {
     assert.ok(workflow.includes(developerArtifact), `Pages artifact must exclude ${developerArtifact}`);
   }
