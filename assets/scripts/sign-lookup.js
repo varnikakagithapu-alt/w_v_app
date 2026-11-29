@@ -63,6 +63,7 @@ function findFuzzyMatches(normalized) {
   }
 
   candidates.sort((a, b) => a.distance - b.distance);
+  if (!candidates.length) return [];
   const closest = candidates.filter(sign => sign.distance === candidates[0].distance);
   if (closest.length > 1) return [];
 

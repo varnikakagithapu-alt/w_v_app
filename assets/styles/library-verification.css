@@ -1,0 +1,329 @@
+:root {
+  color-scheme: light;
+  font-family: "DM Sans", "Segoe UI", sans-serif;
+  color: #172033;
+  background: #f3f6fb;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+button,
+select {
+  font: inherit;
+}
+
+button {
+  min-height: 42px;
+  padding: 0.6rem 0.85rem;
+  border: 1px solid #c8d2e1;
+  border-radius: 0.55rem;
+  background: #fff;
+  color: #172033;
+  cursor: pointer;
+}
+
+button:hover,
+button:focus-visible,
+select:focus-visible,
+a:focus-visible {
+  outline: 3px solid #83aaff;
+  outline-offset: 2px;
+}
+
+.dashboard {
+  width: min(1120px, calc(100% - 2rem));
+  margin: 0 auto;
+  padding: 1.5rem 0 4rem;
+}
+
+.dashboard-header,
+.progress-panel,
+.navigation-panel,
+.audit-panel,
+.sign-card {
+  border: 1px solid #dce3ed;
+  border-radius: 0.9rem;
+  background: #fff;
+  box-shadow: 0 5px 20px rgb(23 32 51 / 5%);
+}
+
+.dashboard-header,
+.progress-panel,
+.navigation-panel {
+  padding: 1.25rem;
+  margin-bottom: 1rem;
+}
+
+.audit-panel {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 0.75rem 1rem;
+  padding: 1.25rem;
+  margin-bottom: 1rem;
+}
+
+.audit-panel h2 {
+  margin-bottom: 0.45rem;
+}
+
+.audit-panel p {
+  margin-bottom: 0;
+  color: #53647d;
+  line-height: 1.5;
+}
+
+.audit-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 0.5rem;
+}
+
+.audit-panel progress {
+  grid-column: 1 / -1;
+  width: 100%;
+  height: 1rem;
+  accent-color: #244da4;
+}
+
+.audit-panel #auditStatus {
+  grid-column: 1 / -1;
+  color: #172033;
+}
+
+.audit-panel .progress-stats {
+  grid-column: 1 / -1;
+}
+
+.back-link {
+  color: #244da4;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.eyebrow {
+  margin: 1.25rem 0 0.25rem;
+  color: #53647d;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin-top: 0;
+}
+
+h1 {
+  margin-bottom: 0.8rem;
+  font-size: clamp(1.8rem, 5vw, 2.6rem);
+}
+
+h2 {
+  margin-bottom: 1rem;
+  font-size: 1.25rem;
+}
+
+.warning {
+  margin-bottom: 0;
+  padding: 0.9rem 1rem;
+  border-left: 4px solid #d28a16;
+  border-radius: 0.3rem;
+  background: #fff7e6;
+  line-height: 1.55;
+}
+
+.notice {
+  margin: 0.75rem 0 0;
+  color: #8b321b;
+}
+
+.notice:empty {
+  display: none;
+}
+
+.progress-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(145px, 1fr));
+  gap: 0.7rem;
+  margin: 0;
+}
+
+.stat {
+  padding: 0.75rem;
+  border-radius: 0.6rem;
+  background: #f2f5fa;
+}
+
+.stat dt {
+  color: #53647d;
+  font-size: 0.85rem;
+}
+
+.stat dd {
+  margin: 0.2rem 0 0;
+  font-size: 1.45rem;
+  font-weight: 700;
+}
+
+.navigation-panel {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.65rem;
+}
+
+.navigation-panel select {
+  min-height: 42px;
+  max-width: 100%;
+  padding: 0.5rem;
+  border: 1px solid #c8d2e1;
+  border-radius: 0.55rem;
+  background: #fff;
+}
+
+.navigation-panel #position {
+  color: #53647d;
+  font-variant-numeric: tabular-nums;
+}
+
+.export-button {
+  margin-left: auto;
+  border-color: #244da4;
+  background: #244da4;
+  color: #fff;
+}
+
+.list-note {
+  color: #53647d;
+}
+
+.sign-list {
+  display: grid;
+  gap: 1rem;
+}
+
+.sign-card {
+  scroll-margin-top: 1rem;
+  padding: 1rem;
+}
+
+.sign-card.is-current {
+  border-color: #4775d1;
+  box-shadow: 0 0 0 3px rgb(71 117 209 / 15%);
+}
+
+.sign-card h3 {
+  margin-bottom: 0.35rem;
+  font-size: 1.2rem;
+}
+
+.sign-meta,
+.sign-status {
+  color: #53647d;
+  line-height: 1.5;
+}
+
+.sign-preview {
+  overflow: hidden;
+  width: min(100%, 640px);
+  margin: 0.8rem 0;
+  border: 1px solid #dce3ed;
+  border-radius: 0.6rem;
+  background: #111827;
+}
+
+.sign-preview iframe {
+  display: block;
+  width: 100%;
+  height: clamp(220px, 48vw, 360px);
+  border: 0;
+}
+
+.load-preview {
+  margin: 0.75rem;
+  background: #fff;
+}
+
+.sign-links {
+  margin: 0.6rem 0 1rem;
+}
+
+.sign-links a {
+  color: #244da4;
+  font-weight: 700;
+}
+
+.verification-controls {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.control-group {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.control-group strong {
+  flex-basis: 100%;
+}
+
+.control-group button[aria-pressed="true"] {
+  border-color: #244da4;
+  background: #eaf0ff;
+  color: #173c88;
+  font-weight: 700;
+}
+
+@media (max-width: 620px) {
+  .dashboard {
+    width: min(100% - 1rem, 1120px);
+    padding-top: 0.5rem;
+  }
+
+  .dashboard-header,
+  .progress-panel,
+  .navigation-panel,
+  .audit-panel {
+    padding: 0.9rem;
+  }
+
+  .audit-panel {
+    grid-template-columns: 1fr;
+  }
+
+  .audit-actions {
+    align-items: stretch;
+  }
+
+  .navigation-panel > * {
+    flex: 1 1 auto;
+  }
+
+  .navigation-panel label {
+    flex-basis: 100%;
+  }
+
+  .navigation-panel select {
+    flex-basis: 100%;
+  }
+
+  .export-button {
+    margin-left: 0;
+  }
+
+  .sign-card {
+    padding: 0.75rem;
+  }
+}

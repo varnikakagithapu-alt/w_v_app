@@ -3,32 +3,84 @@ name: Deploy to GitHub Pages
 on:
   push:
     branches: [main]
+  pull_request:
+    branches: [main]
   workflow_dispatch:
 
 permissions:
   contents: read
-  pages: write
-  id-token: write
 
 concurrency:
-  group: pages
+  group: pages-${{ github.workflow }}-${{ github.event.pull_request.number || github.ref }}
   cancel-in-progress: true
 
 jobs:
+  validate:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Run frontend tests and JavaScript syntax checks
+        run: |
+          node --test
+          find assets/scripts tests tools -type f \( -name '*.js' -o -name '*.cjs' \) -print0 | xargs -0 -r -n1 node --check
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Install backend test dependencies
+        run: python -m pip install -r backend/requirements-test.txt
+      - name: Run backend tests
+        run: python -m unittest discover -s backend/tests -p 'test_*.py' -v
+
   deploy:
+    if: github.event_name != 'pull_request'
+    needs: validate
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+      - name: Set up Python for API configuration
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Configure optional production API URL
+        env:
+          SIGNBRIDGE_API_BASE_URL: ${{ vars.SIGNBRIDGE_API_BASE_URL }}
+        run: python tools/configure_api_base.py
       - name: Configure Pages
         uses: actions/configure-pages@v5
       - name: Upload site
         uses: actions/upload-pages-artifact@v3
         with:
-          path: .
+          path: |
+            index.html
+            manifest.json
+            service-worker.js
+            assets/**
+            !assets/icons/app-icon.png
+            !assets/scripts/library-audit.js
+            !assets/scripts/library-verification.js
+            !assets/styles/manifest.json
+            !assets/styles/library-verification.css
+            animations/**
+            docs/SIGN_SOURCES.md
+            !docs/sign-library-audit.csv
+            !docs/sign-library-audit.json
+            !library-verification.html
       - name: Deploy
         id: deployment
         uses: actions/deploy-pages@v4

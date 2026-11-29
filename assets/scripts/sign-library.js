@@ -8,24 +8,24 @@
  * given language, not just substring-matched. Each key holds one or more
  * accepted variants for that language.
  *
- * driveVideoId: file ID of a specific matching video in a public dictionary
- * Drive folder (see docs/SIGN_SOURCES.md). Match each ID to the exact filename;
- * a filename match does not validate the sign with an ISL interpreter.
- * driveSource identifies the source collection when it needs distinct labeling.
+ * driveVideoId: candidate file ID supplied for a matching video in a Drive
+ * collection (see docs/SIGN_SOURCES.md). Availability depends on its sharing
+ * settings; a filename match does not validate the sign with an interpreter.
+ * driveSource is either 'islrtc' or 'community' and records supplied source metadata.
  */
 window.SIGN_LIBRARY = [
-  { aliases: { en: ['hello', 'hi', 'namaste'], hi: ['नमस्ते'], te: ['హలో'], kn: ['ನಮಸ್ಕಾರ'], ta: ['வணக்கம்'] }, gloss: 'HELLO', category: 'Greeting', driveVideoId: '1q25_z8OFiFiWlSAKuESn4mw9Cytpxmr3' },
-  { aliases: { en: ['thank you', 'thanks', 'thank'], hi: ['धन्यवाद'], te: ['ధన్యవాదాలు'], kn: ['ಧನ್ಯವಾದ'], ta: ['நன்றி'] }, gloss: 'THANK-YOU', category: 'Courtesy', driveVideoId: '1cZR2VpPZqc_DUKYBQAk2VBi_nkv9RcKG' },
-  { aliases: { en: ['please'], hi: ['कृपया'], te: ['దయచేసి'], kn: ['ದಯವಿಟ್ಟು'], ta: ['தயவுசெய்து'] }, gloss: 'PLEASE', category: 'Courtesy', driveVideoId: '12PBqhCNHBw2uG8UArKmyoMeNFGjor3mH' },
-  { aliases: { en: ['help'], hi: ['मदद'], te: ['సహాయం'], kn: ['ಸಹಾಯ'], ta: ['உதவி'] }, gloss: 'HELP', category: 'Everyday communication', driveVideoId: '1gOcGWvH7K9KADpVCQL27auAbzFl3OrG8' },
-  { aliases: { en: ['wait'], hi: ['रुको', 'रुकिए'], te: ['వేచి ఉండండి'], kn: ['ನಿರೀಕ್ಷಿಸಿ'], ta: ['காத்திருங்கள்'] }, gloss: 'WAIT', category: 'Everyday communication', driveVideoId: '1qqlZY5T1veySKq7r2P6biwplUyg_iPJx' },
-  { aliases: { en: ['yes'], hi: ['हाँ', 'हां'], te: ['అవును'], kn: ['ಹೌದು'], ta: ['ஆம்'] }, gloss: 'YES', category: 'Response', driveVideoId: '1ToFfcA-AgdD_oqMiehMzCqBVJaByymfh' },
-  { aliases: { en: ['no'], hi: ['नहीं'], te: ['లేదు'], kn: ['ಇಲ್ಲ'], ta: ['இல்லை'] }, gloss: 'NO', category: 'Response', driveVideoId: '1agT05yoJYmPO1i1X4pH_5Xc8rJUBK4mR' },
-  { aliases: { en: ['sorry'], hi: ['माफ़', 'माफ'], te: ['క్షమించండి'], kn: ['ಕ್ಷಮಿಸಿ'], ta: ['மன்னிக்கவும்'] }, gloss: 'SORRY', category: 'Courtesy', driveVideoId: '11Rg-S5AWw_6tiFSW-vysz8D-uVJBiSkM' },
-  { aliases: { en: ['name'], hi: ['नाम'], te: ['పేరు'], kn: ['ಹೆಸರು'], ta: ['பெயர்'] }, gloss: 'NAME', category: 'People and relations', driveVideoId: '1A3IyV8n35GhQVGO04vOesYpKUEwHV24C' },
-  { aliases: { en: ['water'], hi: ['पानी'], te: ['నీరు'], kn: ['ನೀರು'], ta: ['தண்ணீர்'] }, gloss: 'WATER', category: 'Food and drink', driveVideoId: '1TXFmAS2vWOZNcWepZ6CcaEXtslDWc_El' },
-  { aliases: { en: ['food'], hi: ['खाना', 'भोजन'], te: ['ఆహారం'], kn: ['ಆಹಾರ'], ta: ['உணவு'] }, gloss: 'FOOD', category: 'Food and drink', driveVideoId: '1w9fTPt3KklYVD9U0Xjk1yJ5-zPxB-w4j' },
-  { aliases: { en: ['doctor'], hi: ['डॉक्टर'], te: ['వైద్యుడు'], kn: ['ಡಾಕ್ಟರ್'], ta: ['மருத்துவர்'] }, gloss: 'DOCTOR', category: 'Medical', driveVideoId: '1vv8ufp1Egd_YymtXKaRsJp8lV_31K6c1' },
+  { aliases: { en: ['hello', 'hi', 'namaste'], hi: ['नमस्ते'], te: ['హలో'], kn: ['ನಮಸ್ಕಾರ'], ta: ['வணக்கம்'] }, gloss: 'HELLO', category: 'Greeting', driveVideoId: '1q25_z8OFiFiWlSAKuESn4mw9Cytpxmr3', driveSource: 'community' },
+  { aliases: { en: ['thank you', 'thankyou', 'thanks', 'thank'], hi: ['धन्यवाद'], te: ['ధన్యవాదాలు'], kn: ['ಧನ್ಯವಾದ'], ta: ['நன்றி'] }, gloss: 'THANK-YOU', category: 'Courtesy', driveVideoId: '1cZR2VpPZqc_DUKYBQAk2VBi_nkv9RcKG', driveSource: 'community' },
+  { aliases: { en: ['please'], hi: ['कृपया'], te: ['దయచేసి'], kn: ['ದಯವಿಟ್ಟು'], ta: ['தயவுசெய்து'] }, gloss: 'PLEASE', category: 'Courtesy', driveVideoId: '12PBqhCNHBw2uG8UArKmyoMeNFGjor3mH', driveSource: 'community' },
+  { aliases: { en: ['help'], hi: ['मदद'], te: ['సహాయం'], kn: ['ಸಹಾಯ'], ta: ['உதவி'] }, gloss: 'HELP', category: 'Everyday communication', driveVideoId: '1gOcGWvH7K9KADpVCQL27auAbzFl3OrG8', driveSource: 'community' },
+  { aliases: { en: ['wait'], hi: ['रुको', 'रुकिए'], te: ['వేచి ఉండండి'], kn: ['ನಿರೀಕ್ಷಿಸಿ'], ta: ['காத்திருங்கள்'] }, gloss: 'WAIT', category: 'Everyday communication', driveVideoId: '1qqlZY5T1veySKq7r2P6biwplUyg_iPJx', driveSource: 'community' },
+  { aliases: { en: ['yes'], hi: ['हाँ', 'हां'], te: ['అవును'], kn: ['ಹೌದು'], ta: ['ஆம்'] }, gloss: 'YES', category: 'Response', driveVideoId: '1ToFfcA-AgdD_oqMiehMzCqBVJaByymfh', driveSource: 'community' },
+  { aliases: { en: ['no'], hi: ['नहीं'], te: ['లేదు'], kn: ['ಇಲ್ಲ'], ta: ['இல்லை'] }, gloss: 'NO', category: 'Response', driveVideoId: '1agT05yoJYmPO1i1X4pH_5Xc8rJUBK4mR', driveSource: 'community' },
+  { aliases: { en: ['sorry'], hi: ['माफ़', 'माफ'], te: ['క్షమించండి'], kn: ['ಕ್ಷಮಿಸಿ'], ta: ['மன்னிக்கவும்'] }, gloss: 'SORRY', category: 'Courtesy', driveVideoId: '11Rg-S5AWw_6tiFSW-vysz8D-uVJBiSkM', driveSource: 'community' },
+  { aliases: { en: ['name'], hi: ['नाम'], te: ['పేరు'], kn: ['ಹೆಸರು'], ta: ['பெயர்'] }, gloss: 'NAME', category: 'People and relations', driveVideoId: '1A3IyV8n35GhQVGO04vOesYpKUEwHV24C', driveSource: 'community' },
+  { aliases: { en: ['water'], hi: ['पानी'], te: ['నీరు'], kn: ['ನೀರು'], ta: ['தண்ணீர்'] }, gloss: 'WATER', category: 'Food and drink', driveVideoId: '1TXFmAS2vWOZNcWepZ6CcaEXtslDWc_El', driveSource: 'community' },
+  { aliases: { en: ['food'], hi: ['खाना', 'भोजन'], te: ['ఆహారం'], kn: ['ಆಹಾರ'], ta: ['உணவு'] }, gloss: 'FOOD', category: 'Food and drink', driveVideoId: '1w9fTPt3KklYVD9U0Xjk1yJ5-zPxB-w4j', driveSource: 'community' },
+  { aliases: { en: ['doctor'], hi: ['डॉक्टर'], te: ['వైద్యుడు'], kn: ['ಡಾಕ್ಟರ್'], ta: ['மருத்துவர்'] }, gloss: 'DOCTOR', category: 'Medical', driveVideoId: '1vv8ufp1Egd_YymtXKaRsJp8lV_31K6c1', driveSource: 'community' },
   { aliases: { en: ['accommodation'], hi: ['आवास'], te: ['వసతి'], kn: ['ವಸತಿ'], ta: ['தங்குமிடம்'] }, gloss: 'ACCOMMODATION', category: 'Everyday communication', driveVideoId: '1GqkD5PGX7scEax6DjMlIJ9gS9uvjKt-9', driveSource: 'islrtc' },
   { aliases: { en: ['agent'], hi: ['एजेंट'], te: ['ఏజెంట్'], kn: ['ಏಜೆಂಟ್'], ta: ['முகவர்'] }, gloss: 'AGENT', category: 'People and relations', driveVideoId: '10S-AELxDuBE8Yi0dw9V7HD6sRujgwTeC', driveSource: 'islrtc' },
   { aliases: { en: ['banyan'], hi: ['बरगद'], te: ['మర్రి చెట్టు'], kn: ['ಆಲದ ಮರ'], ta: ['ஆலமரம்'] }, gloss: 'BANYAN', category: 'Nature', driveVideoId: '12L_XhudKNAe1WaJoGx4V5yKYj2WvV-hf', driveSource: 'islrtc' },

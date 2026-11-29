@@ -1,5 +1,7 @@
 import { findSignLookups, findSituationPhraseLookups, officialSearch } from './sign-lookup.js';
 import { createSignCard } from './sign-render.js';
+import { driveVideoSourceUrl } from './video-source.js';
+import { checkBackendHealth } from './api-client.js';
 
 const textInput = document.querySelector('#textInput');
 const languageSelect = document.querySelector('#languageSelect');
@@ -9,12 +11,15 @@ const micButton = document.querySelector('#micButton');
 const micLabel = document.querySelector('#micLabel');
 const replayAudioButton = document.querySelector('#replayAudioButton');
 const clearTextButton = document.querySelector('#clearTextButton');
+const speakTextButton = document.querySelector('#speakTextButton');
 const transcript = document.querySelector('#transcript');
 const greetingClone = document.querySelector('#greetingMsg').cloneNode(true);
 const phraseSuggestions = document.querySelector('#phraseSuggestions');
 const wordSuggestions = document.querySelector('#wordSuggestions');
 const favoriteSigns = document.querySelector('#favoriteSigns');
 const favoritesStatus = document.querySelector('#favoritesStatus');
+const backendHealthButton = document.querySelector('#backendHealthButton');
+const backendHealthStatus = document.querySelector('#backendHealthStatus');
 const listeningSessions = new WeakMap();
 const FAVORITES_STORAGE_KEY = 'signbridge-favorites-v1';
 let favoriteGlosses = new Set();
@@ -22,11 +27,38 @@ let favoritesAvailable = true;
 
 function updateCount() {
   wordCount.textContent = `${textInput.value.length} / 280`;
+  speakTextButton.disabled = !textInput.value.trim();
+}
+
+function speakMessage() {
+  const message = textInput.value.trim();
+  if (!message) {
+    inputStatus.textContent = 'Type or speak a message first.';
+    textInput.focus();
+    return;
+  }
+  if (!('speechSynthesis' in window) || !('SpeechSynthesisUtterance' in window)) {
+    inputStatus.textContent = 'Text-to-speech is unavailable in this browser. You can still send the message for sign lookup.';
+    return;
+  }
+
+  window.speechSynthesis.cancel();
+  const utterance = new window.SpeechSynthesisUtterance(message);
+  utterance.lang = languageSelect.value;
+  utterance.onerror = () => {
+    inputStatus.textContent = 'The message could not be spoken. You can still send it for sign lookup.';
+  };
+  utterance.onend = () => {
+    inputStatus.textContent = 'Finished speaking your message. Review it or press Send for sign lookup.';
+  };
+  inputStatus.textContent = 'Speaking your message aloud.';
+  window.speechSynthesis.speak(utterance);
 }
 
 function scrollResultsIntoView(target) {
   requestAnimationFrame(() => {
-    target.scrollIntoView({ block: 'start', behavior: 'smooth' });
+    const behavior = window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth';
+    target.scrollIntoView({ block: 'start', behavior });
   });
 }
 
@@ -68,11 +100,13 @@ function createFavoriteItem(sign) {
     : sign.category;
   link.className = 'source-link';
   link.href = sign.driveVideoId
-    ? `https://drive.google.com/file/d/${sign.driveVideoId}/view`
+    ? driveVideoSourceUrl(sign.driveVideoId)
     : officialSearch(sign.gloss);
   link.target = '_blank';
   link.rel = 'noopener noreferrer';
-  link.textContent = sign.driveVideoId ? 'Open sign video ↗' : 'Search official dictionary ↗';
+  link.textContent = sign.driveVideoId
+    ? 'Watch on source website (Google Drive) ↗'
+    : 'Search official ISLRTC dictionary ↗';
   removeButton.className = 'favorite-toggle';
   removeButton.type = 'button';
   removeButton.dataset.favoriteGloss = sign.gloss;
@@ -140,6 +174,8 @@ function appendTurn(message, signLookups) {
     resultsNote.textContent = `Matched signs: ${curatedLookups.map(sign => sign.gloss).join(', ')}. Search the dictionary for: ${dictionaryLookups.map(sign => sign.gloss).join(', ')}.`;
   } else if (signLookups.length > 1) {
     resultsNote.textContent = `Results: ${signLookups.map(sign => sign.gloss).join(', ')}. View each card for its sign video, fingerspelling, or dictionary search.`;
+  } else if (signLookups[0].kind === 'fingerspell') {
+    resultsNote.textContent = `No curated whole-word sign match for "${signLookups[0].word}". The card below shows letter-by-letter references.`;
   } else if (signLookups[0].fallback) {
     resultsNote.textContent = `No curated sign match for "${signLookups[0].gloss}". Search the official dictionary using the link below.`;
   } else {
@@ -178,15 +214,18 @@ function showSigns(useSituationPhraseLookup = false) {
     ? findSituationPhraseLookups(message)
     : findSignLookups(message);
   appendTurn(message, signLookups);
-  const matchedWords = signLookups.map(sign => sign.gloss).join(', ');
+  const matchedWords = signLookups.map(sign => sign.gloss || sign.word).join(', ');
   const curatedLookups = signLookups.filter(sign => sign.kind === 'match' || sign.kind === 'fuzzy');
   const dictionaryLookups = signLookups.filter(sign => sign.fallback);
+  const fingerspellingLookups = signLookups.filter(sign => sign.kind === 'fingerspell');
   if (curatedLookups.length && dictionaryLookups.length) {
-    inputStatus.textContent = `Sign videos ready: ${curatedLookups.map(sign => sign.gloss).join(', ')}. Dictionary searches ready: ${dictionaryLookups.map(sign => sign.gloss).join(', ')}.`;
+    inputStatus.textContent = `Sign lookups ready: ${curatedLookups.map(sign => sign.gloss).join(', ')}. Dictionary searches ready: ${dictionaryLookups.map(sign => sign.gloss).join(', ')}. Review each card for its source and access notes.`;
   } else if (dictionaryLookups.length) {
     inputStatus.textContent = `No curated sign match for "${matchedWords}". Open the result link to search the official dictionary.`;
+  } else if (fingerspellingLookups.length) {
+    inputStatus.textContent = `No curated sign match for "${matchedWords}". Showing fingerspelling letter references, not a whole-word sign.`;
   } else {
-    inputStatus.textContent = `${signLookups.length} ISL ${signLookups.length === 1 ? 'result' : 'results'} ready: ${matchedWords}. Review the result card for its sign video or fingerspelling.`;
+    inputStatus.textContent = `${signLookups.length} ISL ${signLookups.length === 1 ? 'result' : 'results'} ready: ${matchedWords}. Review each card for source links, fingerspelling, or dictionary searches.`;
   }
   textInput.value = '';
   updateCount();
@@ -471,7 +510,13 @@ function clearResults() {
 }
 
 function registerServiceWorker() {
-  if ('serviceWorker' in navigator) navigator.serviceWorker.register('./service-worker.js').catch(() => {});
+  if (!('serviceWorker' in navigator)) {
+    inputStatus.textContent = 'Offline support is unavailable in this browser session. Sign lookup remains available while online.';
+    return;
+  }
+  navigator.serviceWorker.register('./service-worker.js').catch(() => {
+    inputStatus.textContent = 'Offline support could not be enabled. Sign lookup remains available while online.';
+  });
 }
 
 document.addEventListener('click', event => {
@@ -499,8 +544,23 @@ textInput.addEventListener('input', updateCount);
 textInput.addEventListener('keydown', event => {
   if ((event.ctrlKey || event.metaKey) && event.key === 'Enter') showSigns();
 });
-document.querySelector('#showButton').addEventListener('click', showSigns);
+document.querySelector('#showButton').addEventListener('click', () => showSigns());
 document.querySelector('#clearButton').addEventListener('click', clearResults);
+speakTextButton.addEventListener('click', speakMessage);
+backendHealthButton.addEventListener('click', async () => {
+  backendHealthButton.disabled = true;
+  backendHealthStatus.textContent = 'Checking backend…';
+  try {
+    const result = await checkBackendHealth();
+    backendHealthStatus.textContent = result.ok
+      ? `Connected to ${result.data.application} (API ${result.data.api_version}).`
+      : result.reason === 'not_configured'
+        ? 'No backend URL is configured; frontend features work without it.'
+        : `Backend unavailable (${result.reason}): ${result.error}`;
+  } finally {
+    backendHealthButton.disabled = false;
+  }
+});
 micButton.addEventListener('click', () => startListening({
   input: textInput,
   micButton,

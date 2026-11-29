@@ -4,12 +4,9 @@
  * both the main chat flow (app.js) and practice mode (practice.js).
  */
 import { officialSearch } from './sign-lookup.js';
+import { driveVideoPreviewUrl, driveVideoSourceUrl } from './video-source.js';
 
 const PREVIEW_TIMEOUT_MS = 15000;
-
-function driveVideoEmbedUrl(driveVideoId) {
-  return `https://drive.google.com/file/d/${driveVideoId}/preview`;
-}
 
 function createPreviewFrame(sign) {
   const wrap = document.createElement('div');
@@ -17,17 +14,28 @@ function createPreviewFrame(sign) {
 
   const status = document.createElement('p');
   status.className = 'sign-preview-status';
-  status.textContent = sign.driveVideoId ? 'Loading ISL video…' : 'Loading official ISL preview…';
+  status.setAttribute('role', 'status');
+  status.setAttribute('aria-live', 'polite');
+  status.textContent = sign.driveVideoId
+    ? 'Loading Google Drive ISL video preview…'
+    : sign.fallback
+      ? 'Loading official dictionary search…'
+      : 'Loading official ISL preview…';
 
   const frame = document.createElement('iframe');
   frame.className = 'sign-preview-frame';
-  frame.src = sign.driveVideoId ? driveVideoEmbedUrl(sign.driveVideoId) : officialSearch(sign.gloss);
-  frame.loading = sign.driveVideoId ? 'eager' : 'lazy';
+  frame.src = sign.driveVideoId
+    ? driveVideoPreviewUrl(sign.driveVideoId)
+    : officialSearch(sign.gloss);
+  frame.loading = 'lazy';
   frame.title = sign.driveVideoId
-    ? `ISL sign video for ${sign.gloss}`
-    : `Official ISLRTC preview for ${sign.gloss}`;
+    ? `Google Drive ISL sign video preview for ${sign.gloss}`
+    : sign.fallback
+      ? `Official ISLRTC dictionary search for ${sign.gloss}`
+      : `Official ISLRTC preview for ${sign.gloss}`;
   frame.referrerPolicy = 'no-referrer';
   frame.allow = 'autoplay; fullscreen; picture-in-picture';
+  frame.allowFullscreen = true;
   frame.hidden = true;
 
   let settled = false;
@@ -35,7 +43,11 @@ function createPreviewFrame(sign) {
     if (settled) return;
     settled = true;
     frame.remove();
-    status.textContent = 'Preview unavailable right now. Use the link below to watch it directly.';
+    status.textContent = sign.driveVideoId
+      ? 'The Google Drive preview did not load in time. Use the source link or dictionary search below.'
+      : sign.fallback
+        ? 'The official dictionary search did not load in time. Use the search link below to continue.'
+        : 'The official preview did not load in time. Use the source link below to continue.';
   }, PREVIEW_TIMEOUT_MS);
 
   frame.addEventListener('load', () => {
@@ -43,16 +55,25 @@ function createPreviewFrame(sign) {
     settled = true;
     clearTimeout(timeout);
     frame.hidden = false;
-    status.remove();
+    // Cross-origin frame load does not confirm that its nested video is playing.
+    status.textContent = sign.fallback
+      ? 'Official dictionary search page loaded. If it stays blank or loading, use the search link below.'
+      : 'Preview page loaded. If it stays blank or loading, use the source link below.';
+  });
+
+  frame.addEventListener('error', () => {
+    if (settled) return;
+    settled = true;
+    clearTimeout(timeout);
+    frame.remove();
+    status.textContent = sign.driveVideoId
+      ? 'The Google Drive preview could not be loaded. Use the source link or dictionary search below.'
+      : sign.fallback
+        ? 'The official dictionary search could not be loaded. Use the search link below to continue.'
+        : 'The official preview could not be loaded. Use the source link below to continue.';
   });
 
   wrap.append(status, frame);
-  if (sign.driveVideoId) {
-    const playbackHint = document.createElement('p');
-    playbackHint.className = 'sign-preview-hint';
-    playbackHint.textContent = 'Press Play in the video to start it. If it does not respond, use "Open video in Drive" below.';
-    wrap.append(playbackHint);
-  }
   return wrap;
 }
 
@@ -93,7 +114,7 @@ function createFingerspellCard(entry, index) {
   link.href = officialSearch(entry.word);
   link.target = '_blank';
   link.rel = 'noopener noreferrer';
-  link.textContent = 'Search official ISL dictionary ↗';
+  link.textContent = 'Search official ISLRTC dictionary ↗';
 
   card.append(number, title, description, row, link);
   return card;
@@ -122,11 +143,11 @@ export function createSignCard(sign, index) {
   link.target = '_blank';
   link.rel = 'noopener noreferrer';
   if (sign.driveVideoId) {
-    link.href = `https://drive.google.com/file/d/${sign.driveVideoId}/view`;
-    link.textContent = 'Open video in Drive ↗';
+    link.href = driveVideoSourceUrl(sign.driveVideoId);
+    link.textContent = 'Open Google Drive source (access may vary) ↗';
   } else {
     link.href = officialSearch(sign.gloss);
-    link.textContent = 'Watch official ISL sign ↗';
+    link.textContent = 'Search official ISLRTC dictionary ↗';
   }
 
   card.append(number, title, createPreviewFrame(sign), description);
@@ -144,11 +165,19 @@ export function createSignCard(sign, index) {
   card.append(link);
 
   if (sign.driveVideoId) {
+    const dictionaryLink = document.createElement('a');
+    dictionaryLink.className = 'source-link';
+    dictionaryLink.href = officialSearch(sign.gloss);
+    dictionaryLink.target = '_blank';
+    dictionaryLink.rel = 'noopener noreferrer';
+    dictionaryLink.textContent = `Search official ISLRTC dictionary for ${sign.gloss} ↗`;
+    card.append(dictionaryLink);
+
     const note = document.createElement('p');
     note.className = 'sign-card-note';
     note.textContent = sign.driveSource === 'islrtc'
-      ? 'Video from the ISLRTC 300 collection in the ISL Dictionary Google Drive folder.'
-      : 'Video from a community-shared ISL dictionary, not the official ISLRTC source.';
+      ? 'Project metadata labels this as an ISLRTC 300 video; sign accuracy has not been independently reviewed.'
+      : 'Community-shared video, not the official ISLRTC source; sign accuracy has not been independently reviewed.';
     card.append(note);
   }
 
