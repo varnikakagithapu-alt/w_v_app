@@ -7,6 +7,7 @@ from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import JSONResponse
 
 from .config import API_VERSION, APP_NAME, get_allowed_origins
+from .recognition.status import recognition_status
 from .verification.api import router as verification_admin_router
 
 logger = logging.getLogger(__name__)
@@ -55,3 +56,9 @@ async def health_check() -> dict[str, str]:
 async def versioned_health_check() -> dict[str, str]:
     """Report the versioned API's basic availability and version."""
     return await health_check()
+
+
+@app.get("/api/v1/recognition/status", tags=["recognition"])
+async def recognition_status_check() -> dict[str, object]:
+    """Report whether validated recognition is available without fabricating a model."""
+    return recognition_status()

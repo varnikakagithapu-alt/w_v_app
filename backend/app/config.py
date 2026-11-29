@@ -4,7 +4,7 @@ import os
 from urllib.parse import urlsplit
 
 APP_NAME = "SignBridge Connect API"
-API_VERSION = "0.1.0"
+API_VERSION = "0.2.0"
 
 DEFAULT_ALLOWED_ORIGINS = (
     "http://localhost:8000",

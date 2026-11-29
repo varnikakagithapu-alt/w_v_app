@@ -20,6 +20,7 @@ The equivalent startup command on a hosted service is `uvicorn app.main:app --ho
 - `GET /health` — legacy health endpoint.
 - `GET /api/v1/health` — versioned health endpoint used by the frontend.
 - `/docs` — FastAPI's interactive API documentation.
+- `GET /api/v1/recognition/status` — honest capability metadata; reports recognition disabled until a validated model and dataset are configured.
 
 Both health routes return the service name, `status: "ok"`, and API version. They do not validate any inference or communication feature.
 

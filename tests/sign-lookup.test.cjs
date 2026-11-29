@@ -73,3 +73,21 @@ test('the four reported Drive links retain their exact IDs and community source 
     assert.equal(entries.get(gloss).driveSource, 'community', `${gloss} is documented as community-sourced`);
   }
 });
+
+test('every curated gloss and alias resolves to the exact corresponding library entry', async () => {
+  const context = { window: {} };
+  vm.runInNewContext(signLibrarySource, context);
+  global.window = context.window;
+
+  const { findSignLookups } = await import(lookupModuleUrl);
+  for (const sign of context.window.SIGN_LIBRARY) {
+    const queries = new Set([sign.gloss, ...Object.values(sign.aliases).flat()]);
+    for (const query of queries) {
+      const matches = findSignLookups(query).filter(result =>
+        result.kind === 'match' && result.gloss === sign.gloss
+      );
+      assert.equal(matches.length, 1, `${sign.gloss} must resolve once for query "${query}"`);
+      assert.equal(matches[0].driveVideoId, sign.driveVideoId, `${sign.gloss} must preserve its Drive ID`);
+    }
+  }
+});

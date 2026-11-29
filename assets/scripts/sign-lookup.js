@@ -107,7 +107,7 @@ function findExactMatches(message) {
   const candidates = [];
 
   for (const sign of window.SIGN_LIBRARY) {
-    for (const alias of flattenAliases(sign.aliases)) {
+    for (const alias of [sign.gloss, ...flattenAliases(sign.aliases)]) {
       const aliasWords = tokenize(alias);
       if (!aliasWords.length) continue;
 
