@@ -56,6 +56,7 @@ The integrated sign library, lookup, renderer, video helper, application module,
 - **Release branch push:** Successfully pushed to `origin/codex/signbridge-release-candidate`; remote write access was verified with a noninteractive dry-run before the push.
 - **Pull request:** Not created. The integrated browser session is signed out, and no GitHub PR-creation write operation is available in this environment. Create the PR targeting `main` at https://github.com/varnikakagithapu-alt/w_v_app/pull/new/codex/signbridge-release-candidate after signing in through GitHub.
 - **GitHub Actions:** No release PR checks have run because no PR exists yet. The workflow now triggers read-only validation on PRs to `main` and restricts deployment to `main` pushes or manual dispatch. Hosted clean CI and Pages artifact contents remain unverified.
+- **Branch protection:** GitHub reports `main` as `protected: false`; repository rulesets were not inspected. Require the `validate` job to pass and confirm applicable review/protection requirements before any merge.
 - **Merge/deployment:** No merge or deployment performed. Do not merge until required repository checks pass and normal review/protection requirements permit it.
 - **Live HTTPS site:** The public URL is reachable, but the currently served service worker and manifest still identify the older v39 app. No claim is made that this release is live. Post-release interactive checks for search, videos, lessons, practice, favourites, installation, and offline behavior remain pending a successful Pages deployment.
 
