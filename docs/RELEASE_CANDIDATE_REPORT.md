@@ -6,7 +6,7 @@
 - **Release branch:** `codex/signbridge-release-candidate`
 - **Release workspace:** `C:\Users\VARNIKA0926\Documents\Codex\2026-10-20\https-varnikakagithapu-alt-github-io-w\work\signbridge-release-candidate`
 - **Branch base:** Clean checkout of the freshly fetched and independently checked `origin/main`. The source workspace, original project, and backup were not modified.
-- **Release commit SHA:** Recorded in the final handoff after this report is committed.
+- **Release commit SHA:** `f7d38db3139389abb3dc2286c07971997c3d129f` (release implementation; a follow-up report-only commit may update deployment status).
 
 ## Integrated changes
 
@@ -53,8 +53,9 @@ The integrated sign library, lookup, renderer, video helper, application module,
 ## Deployment, pull request, and live-site status
 
 - **Backend hosting:** The Render Blueprint is optional, uses `autoDeploy: false`, and has no verified live service/API URL. The current backend is a health-check foundation, not AI-based ISL recognition or continuous two-way translation. If the optional API is needed, an authorized operator must create and manually deploy the service, verify HTTPS health and exact CORS origin, then configure `SIGNBRIDGE_API_BASE_URL` as a repository variable. Leaving it unset keeps the frontend-only app usable.
-- **Pull request:** Not created yet; release branch push and PR creation are pending final diff review and available repository authorization.
-- **GitHub Actions:** Release-branch checks have not run. The local frontend/backend suites pass as listed above; hosted clean CI and Pages artifact contents remain unverified.
+- **Release branch push:** Successfully pushed to `origin/codex/signbridge-release-candidate`; remote write access was verified with a noninteractive dry-run before the push.
+- **Pull request:** Not created. The integrated browser session is signed out, and no GitHub PR-creation write operation is available in this environment. Create the PR targeting `main` at https://github.com/varnikakagithapu-alt/w_v_app/pull/new/codex/signbridge-release-candidate after signing in through GitHub.
+- **GitHub Actions:** No release PR checks have run because no PR exists yet. The workflow now triggers read-only validation on PRs to `main` and restricts deployment to `main` pushes or manual dispatch. Hosted clean CI and Pages artifact contents remain unverified.
 - **Merge/deployment:** No merge or deployment performed. Do not merge until required repository checks pass and normal review/protection requirements permit it.
 - **Live HTTPS site:** The public URL is reachable, but the currently served service worker and manifest still identify the older v39 app. No claim is made that this release is live. Post-release interactive checks for search, videos, lessons, practice, favourites, installation, and offline behavior remain pending a successful Pages deployment.
 
