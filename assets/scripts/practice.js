@@ -1,5 +1,4 @@
 import { findSignLookups, getAliasForLanguage, officialSearch } from './sign-lookup.js';
-import { driveVideoSourceUrl } from './video-source.js';
 import { createSignCard } from './sign-render.js';
 import { clearSpeechInput, replaySpeechAudio, startListening } from './app.js?v=55';
 import { addSample, clearSamples, getAllSamples, getCalibrationStatus } from './calibration-store.js';
@@ -192,26 +191,19 @@ function renderQuizQuestion() {
   } else if (sign.driveVideoId) {
     quizQuestion.textContent = 'Watch the sign demonstration, then choose its meaning:';
 
-    const cardHead = document.createElement('div');
-    cardHead.className = 'quiz-card-head';
-    cardHead.textContent = 'External video demonstration';
-
-    const instruction = document.createElement('p');
-    instruction.className = 'quiz-card-instruction';
-    instruction.textContent = 'No sign visual is shown in this card. This demonstration is hosted on Google Drive; open the source and watch it before selecting your answer below.';
-
-    const externalBtn = document.createElement('a');
-    externalBtn.className = 'quiz-external-btn';
-    externalBtn.href = driveVideoSourceUrl(sign.driveVideoId);
-    externalBtn.target = '_blank';
-    externalBtn.rel = 'noopener noreferrer';
-    externalBtn.textContent = '▶ Open sign video on Google Drive ↗';
+    const videoCard = createSignCard({ ...sign, kind: 'match' }, quizQuestionIndex);
+    videoCard.querySelector('.card-number').remove();
+    videoCard.querySelector('h3').remove();
+    videoCard.querySelectorAll(':scope > p').forEach(paragraph => {
+      if (!paragraph.classList.contains('sign-card-note')) paragraph.remove();
+    });
+    const frame = videoCard.querySelector('iframe');
+    if (frame) frame.title = `ISL sign video for quiz question ${quizQuestionIndex + 1}`;
 
     const viewedConfirm = document.createElement('button');
     viewedConfirm.type = 'button';
     viewedConfirm.className = 'quiz-viewed-confirm';
     viewedConfirm.textContent = 'I watched the sign video — show answer choices';
-    viewedConfirm.setAttribute('aria-describedby', 'quizExternalNote');
     viewedConfirm.addEventListener('click', () => {
       currentQuestionConfirmed = true;
       quizOptions.hidden = false;
@@ -219,20 +211,7 @@ function renderQuizQuestion() {
       quizOptions.querySelector('.quiz-option')?.focus();
     });
 
-    const dictFallback = document.createElement('a');
-    dictFallback.className = 'quiz-dict-fallback';
-    dictFallback.href = officialSearch(sign.gloss);
-    dictFallback.target = '_blank';
-    dictFallback.rel = 'noopener noreferrer';
-    dictFallback.textContent = 'Search official ISLRTC dictionary ↗';
-
-    const note = document.createElement('p');
-    note.className = 'quiz-card-note';
-    note.id = 'quizExternalNote';
-    const sourceLabel = sign.driveSource === 'islrtc' ? 'ISLRTC collection metadata' : 'Community dictionary';
-    note.textContent = `The app cannot verify playback. Confirm only after watching the source. Project metadata: ${sourceLabel}; sign accuracy has not been independently reviewed.`;
-
-    card.append(cardHead, instruction, externalBtn, viewedConfirm, dictFallback, note);
+    card.append(videoCard, viewedConfirm);
   } else {
     quizQuestion.textContent = 'Content unavailable';
     const msg = document.createElement('p');

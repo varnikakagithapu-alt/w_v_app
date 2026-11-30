@@ -8,6 +8,18 @@ const practice = fs.readFileSync(path.join(root, 'assets/scripts/practice.js'), 
 const html = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
 const app = fs.readFileSync(path.join(root, 'assets/scripts/app.js'), 'utf8');
 
+test('quiz questions embed the shared sign video card and keep answer confirmation', () => {
+  const driveQuestion = practice.match(/} else if \(sign\.driveVideoId\) \{([\s\S]*?)\n  \} else \{/);
+  assert.ok(driveQuestion);
+  assert.match(driveQuestion[1], /createSignCard\(\{ \.\.\.sign, kind: 'match' \}, quizQuestionIndex\)/);
+  assert.match(driveQuestion[1], /videoCard\.querySelector\('iframe'\)/);
+  assert.match(driveQuestion[1], /frame\.title = `ISL sign video for quiz question/);
+  assert.match(driveQuestion[1], /currentQuestionConfirmed = true/);
+  assert.match(driveQuestion[1], /quizOptions\.hidden = false/);
+  assert.doesNotMatch(driveQuestion[1], /driveVideoSourceUrl|quiz-external-btn/);
+  assert.match(practice, /function answerQuizQuestion[\s\S]*?if \(!currentQuestionConfirmed/);
+});
+
 test('panel selection does not request the camera; Start camera is the explicit action', () => {
   const selectorHandler = practice.match(/toggleU1\.addEventListener\('click',[\s\S]*?toggleU2\.addEventListener\('click',[^\n]+/);
   const startHandler = practice.match(/startCameraButton\.addEventListener\('click', async \(\) => \{[\s\S]*?\n\}\);/);
