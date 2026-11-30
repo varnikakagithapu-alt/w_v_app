@@ -182,28 +182,6 @@
       </section>
 
       <div id="practiceConversationPanel" role="tabpanel" aria-labelledby="conversationTab" hidden>
-      <p class="msg-disclaimer practice-disclaimer">
-        <span aria-hidden="true">i</span>
-        <span>Experimental, same-device test mode. Sign recognition only works for the curated words in this app, requires you to record your own reference samples first, only reads a single held hand pose (not motion or two-handed signs), and can misread poses it hasn't seen. Manual word selection always works without the camera. See <a href="docs/SIGN_RECOGNITION.md" target="_blank" rel="noopener noreferrer">how this works and its limits</a>.</span>
-      </p>
-
-      <ol class="u1-steps" aria-label="U1 sign recognition steps">
-        <li>Start camera</li>
-        <li>Record reference signs</li>
-        <li>Select a word</li>
-        <li>Capture five samples</li>
-        <li>Repeat for other words</li>
-        <li>Press Start camera again to recognize; hold a calibrated pose</li>
-        <li>Review the candidate</li>
-        <li>Press Use this word to send</li>
-      </ol>
-      <p class="privacy-note">Video is processed in this browser only. Frames are never uploaded or saved; calibration stores only numeric hand landmarks in this browser and device.</p>
-      <div class="calibration-overview">
-        <span class="helper" id="calibrationStatus" aria-live="polite">Checking local calibration…</span>
-        <progress id="calibrationProgressBar" max="135" value="0" aria-label="Calibrated words"></progress>
-        <span class="helper" id="calibrationProgressLabel">Loading calibration progress…</span>
-      </div>
-
       <div class="practice-camera-row">
         <div class="video-wrap" id="videoWrap" hidden>
           <video id="sharedCameraVideo" autoplay muted playsinline aria-label="Live U1 camera preview; processed only on this device"></video>
@@ -211,11 +189,16 @@
         </div>
         <div class="practice-controls">
           <div class="radiogroup" id="activePanelToggle" role="group" aria-label="Select conversation panel">
-            <button type="button" class="button button-quiet is-active" id="toggleU1" data-panel="u1" aria-pressed="true">Select U1 signing</button>
-            <button type="button" class="button button-quiet" id="toggleU2" data-panel="u2" aria-pressed="false">Select U2 speaking</button>
+            <button type="button" class="button button-quiet is-active" id="toggleU1" data-panel="u1" aria-pressed="true">U1 camera active</button>
+            <button type="button" class="button button-quiet" id="toggleU2" data-panel="u2" aria-pressed="false">U2 camera active</button>
           </div>
           <button class="button button-quiet" id="calibrateButton" type="button">Record my signs</button>
-          <span class="helper">Panel selection does not start the camera. Use the separate Start camera button when ready.</span>
+          <span class="helper" id="calibrationStatus" aria-live="polite">Calibrated: 0 words</span>
+          <span class="helper">Panel selection does not start the camera.</span>
+          <div class="calibration-overview" hidden>
+            <progress id="calibrationProgressBar" max="135" value="0" aria-label="Calibrated words"></progress>
+            <span class="helper" id="calibrationProgressLabel">Loading calibration progress…</span>
+          </div>
         </div>
       </div>
 

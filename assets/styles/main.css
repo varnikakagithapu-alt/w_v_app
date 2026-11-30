@@ -172,20 +172,12 @@ textarea{border:0;outline:0;width:100%;min-height:64px;resize:vertical;padding:1
 .quiz-final-score{font-size:18px;color:var(--blue)}
 .quiz-actions{display:flex;justify-content:flex-end;margin-top:8px}
 .quiz-actions button:disabled{cursor:not-allowed;opacity:.5}
-.practice-disclaimer{margin-top:16px}
-.practice-disclaimer a{color:inherit;text-decoration:underline}
 .practice-camera-row{display:flex;flex-wrap:wrap;align-items:flex-start;gap:16px;margin-top:20px}
 .video-wrap{position:relative;width:240px;height:180px;border-radius:10px;overflow:hidden;background:#000;flex:0 0 auto}
 .video-wrap video,.video-wrap canvas{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .video-wrap canvas{pointer-events:none}
 .practice-controls{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
-.u1-steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;list-style:none;padding:0;margin:18px 0 8px;counter-reset:u1-step}
-.u1-steps li{counter-increment:u1-step;display:flex;align-items:center;gap:8px;min-height:40px;padding:8px 10px;border:1px solid var(--line);border-radius:10px;background:#fbfcff;color:var(--ink);font-size:12px;line-height:1.35}
-.u1-steps li::before{content:counter(u1-step);display:grid;place-items:center;flex:0 0 22px;height:22px;border-radius:50%;background:var(--soft);color:var(--blue);font-size:11px;font-weight:700}
 .privacy-note{color:var(--muted);font-size:12px;line-height:1.5;margin:8px 0}
-.calibration-overview{display:grid;grid-template-columns:minmax(160px,auto) minmax(100px,1fr);align-items:center;gap:4px 12px;margin:12px 0}
-.calibration-overview progress{width:100%;height:12px;accent-color:var(--blue)}
-.calibration-overview .helper:last-child{grid-column:1/-1}
 .radiogroup{display:inline-flex;border:1px solid var(--line);border-radius:999px;padding:3px;gap:2px}
 .radiogroup button{border-radius:999px;padding:8px 14px;font-size:13px;background:transparent;color:var(--muted)}
 .radiogroup button.is-active{background:var(--blue);color:#fff}
@@ -241,7 +233,6 @@ footer a{color:var(--blue)}
   .quiz-heading{flex-direction:column;gap:8px}
   .quiz-score-wrap{text-align:left}
   .practice-grid{grid-template-columns:1fr}
-  .u1-steps{grid-template-columns:repeat(2,minmax(0,1fr))}
   .quiz-options{grid-template-columns:1fr}
   .language-note{gap:5px;font-size:12px}
 }
