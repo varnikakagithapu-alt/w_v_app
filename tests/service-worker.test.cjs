@@ -28,7 +28,7 @@ function loadServiceWorker(overrides = {}) {
   return listeners;
 }
 
-test('install caches the v55 app shell and waits for activation', async () => {
+test('install caches the v56 app shell and waits for activation', async () => {
   let cachedUrls;
   let waited;
   let skippedWaiting = false;
@@ -38,7 +38,7 @@ test('install caches the v55 app shell and waits for activation', async () => {
     },
     caches: {
       open: async name => {
-        assert.equal(name, 'signbridge-v55');
+        assert.equal(name, 'signbridge-v56');
         return { addAll: async urls => { cachedUrls = urls; } };
       },
       keys: async () => [],
@@ -49,15 +49,17 @@ test('install caches the v55 app shell and waits for activation', async () => {
   listeners.get('install')({ waitUntil: promise => { waited = promise; } });
   await waited;
 
-  assert.ok(cachedUrls.includes('./index.html?v=55'));
-  assert.ok(cachedUrls.includes('./assets/scripts/app.js?v=55'));
-  assert.ok(cachedUrls.includes('./assets/scripts/api-client.js?v=55'));
-  assert.ok(cachedUrls.includes('./assets/scripts/video-source.js?v=55'));
-  assert.ok(cachedUrls.includes('./assets/scripts/camera-controller.js?v=55'));
-  assert.ok(cachedUrls.includes('./assets/datasets/fingerspelling/a1.jpg?v=55'));
-  assert.ok(cachedUrls.includes('./assets/datasets/fingerspelling/z1.jpg?v=55'));
-  assert.ok(cachedUrls.includes('./assets/icons/app-icon-192.png?v=55'));
-  assert.ok(cachedUrls.includes('./assets/icons/app-icon-512.png?v=55'));
+  assert.ok(cachedUrls.includes('./index.html?v=56'));
+  assert.ok(cachedUrls.includes('./assets/scripts/practice.js?v=56'));
+  assert.ok(cachedUrls.includes('./assets/scripts/sign-render.js?v=56'));
+  assert.ok(cachedUrls.includes('./assets/scripts/app.js?v=56'));
+  assert.ok(cachedUrls.includes('./assets/scripts/api-client.js?v=56'));
+  assert.ok(cachedUrls.includes('./assets/scripts/video-source.js?v=56'));
+  assert.ok(cachedUrls.includes('./assets/scripts/camera-controller.js?v=56'));
+  assert.ok(cachedUrls.includes('./assets/datasets/fingerspelling/a1.jpg?v=56'));
+  assert.ok(cachedUrls.includes('./assets/datasets/fingerspelling/z1.jpg?v=56'));
+  assert.ok(cachedUrls.includes('./assets/icons/app-icon-192.png?v=56'));
+  assert.ok(cachedUrls.includes('./assets/icons/app-icon-512.png?v=56'));
   for (const cachedUrl of cachedUrls) {
     const localPath = cachedUrl.replace(/^\.\//, '').replace(/\?.*$/, '') || 'index.html';
     const resolvedPath = path.join(__dirname, '..', localPath);
@@ -69,7 +71,7 @@ test('install caches the v55 app shell and waits for activation', async () => {
   for (const letter of 'abcdefghijklmnopqrstuvwxyz') {
     const assetPath = `assets/datasets/fingerspelling/${letter}1.jpg`;
     assert.ok(fs.existsSync(path.join(__dirname, '..', assetPath)), `Missing cached asset: ${assetPath}`);
-    assert.ok(cachedUrls.includes(`./${assetPath}?v=55`), `Not cached: ${assetPath}`);
+    assert.ok(cachedUrls.includes(`./${assetPath}?v=56`), `Not cached: ${assetPath}`);
   }
   assert.equal(skippedWaiting, true);
 });
@@ -100,7 +102,7 @@ test('navigation requests use a cached document when the network is offline', as
     fetch: async () => { throw new Error('offline'); },
     caches: {
       open: async name => {
-        assert.equal(name, 'signbridge-v55');
+        assert.equal(name, 'signbridge-v56');
         return { match: async (actualRequest, options) => {
           assert.equal(actualRequest, request);
           matchedOptions = options;

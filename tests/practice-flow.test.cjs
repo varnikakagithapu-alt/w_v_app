@@ -20,6 +20,15 @@ test('quiz questions embed the shared sign video card and keep answer confirmati
   assert.match(practice, /function answerQuizQuestion[\s\S]*?if \(!currentQuestionConfirmed/);
 });
 
+test('Drive-backed quiz videos use the same preview iframe at every viewport size', () => {
+  const renderer = fs.readFileSync(path.join(root, 'assets/scripts/sign-render.js'), 'utf8');
+  const source = fs.readFileSync(path.join(root, 'assets/scripts/video-source.js'), 'utf8');
+  assert.match(renderer, /frame\.src = sign\.driveVideoId\s*\? driveVideoPreviewUrl\(sign\.driveVideoId\)/);
+  assert.match(source, /return `\$\{GOOGLE_DRIVE_FILE_URL\}\$\{encodeURIComponent\(fileId\)\}\/preview`/);
+  assert.match(renderer, /frame\.hidden = true/);
+  assert.match(renderer, /frame\.hidden = false/);
+});
+
 test('panel selection does not request the camera; Start camera is the explicit action', () => {
   const selectorHandler = practice.match(/toggleU1\.addEventListener\('click',[\s\S]*?toggleU2\.addEventListener\('click',[^\n]+/);
   const startHandler = practice.match(/startCameraButton\.addEventListener\('click', async \(\) => \{[\s\S]*?\n\}\);/);

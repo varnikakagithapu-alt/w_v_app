@@ -1,22 +1,22 @@
-const CACHE_NAME = 'signbridge-v55';
+const CACHE_NAME = 'signbridge-v56';
 const APP_SHELL = [
-  './?v=55',
-  './index.html?v=55',
-  './assets/styles/main.css?v=55',
-  './assets/scripts/sign-library.js?v=55',
-  './assets/scripts/sign-lookup.js?v=55',
-  './assets/scripts/sign-render.js?v=55',
-  './assets/scripts/video-source.js?v=55',
-  './assets/scripts/api-client.js?v=55',
-  './assets/scripts/app.js?v=55',
-  './assets/scripts/learning.js?v=55',
-  './assets/scripts/practice.js?v=55',
-  './assets/scripts/calibration-store.js?v=55',
-  './assets/scripts/camera-controller.js?v=55',
-  ...Array.from('abcdefghijklmnopqrstuvwxyz', letter => `./assets/datasets/fingerspelling/${letter}1.jpg?v=55`),
-  './assets/icons/app-icon-192.png?v=55',
-  './assets/icons/app-icon-512.png?v=55',
-  './manifest.json?v=55'
+  './?v=56',
+  './index.html?v=56',
+  './assets/styles/main.css?v=56',
+  './assets/scripts/sign-library.js?v=56',
+  './assets/scripts/sign-lookup.js?v=56',
+  './assets/scripts/sign-render.js?v=56',
+  './assets/scripts/video-source.js?v=56',
+  './assets/scripts/api-client.js?v=56',
+  './assets/scripts/app.js?v=56',
+  './assets/scripts/learning.js?v=56',
+  './assets/scripts/practice.js?v=56',
+  './assets/scripts/calibration-store.js?v=56',
+  './assets/scripts/camera-controller.js?v=56',
+  ...Array.from('abcdefghijklmnopqrstuvwxyz', letter => `./assets/datasets/fingerspelling/${letter}1.jpg?v=56`),
+  './assets/icons/app-icon-192.png?v=56',
+  './assets/icons/app-icon-512.png?v=56',
+  './manifest.json?v=56'
 ];
 
 self.addEventListener('install', event => {
